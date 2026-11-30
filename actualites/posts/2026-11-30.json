@@ -1,0 +1,156 @@
+{
+ "id": "2026-11-30",
+ "type": "quotidien",
+ "date": "2026-11-30",
+ "titre": "Nvidia renforce ses contrôles à l'export pendant que Jensen Huang monte au Congrès",
+ "chapeau": "Nvidia durcit ses garde-fous sur les puces IA, le Brent décroche de près de 7 %, et Binance lorgne la finance traditionnelle.",
+ "sujet": "tech",
+ "photo": {
+  "src": "actualites/photos/2026-11-30.jpg",
+  "v": "b54388c4",
+  "legende": "Rear of rack at NERSC data center - closeup",
+  "credit": "Derrick Coetzee from Berkeley, CA, USA",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+  "fichier": "Rear of rack at NERSC data center - closeup.jpg",
+  "requete": "data center server racks"
+ },
+ "marches": {
+  "ref": "2026-11-30",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7347.91015625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.6909214025048744,
+    "ref": "2026-11-30"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 24461.439453125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 1.3756582321432271,
+    "ref": "2026-11-30"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6092.08984375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.047455303567198646,
+    "ref": "2026-11-30"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 4.9679999351501465,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": 0.032000064849853516,
+    "ref": "2026-11-30"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3664.199951171875,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.6758944075055464,
+    "ref": "2026-11-30"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 88.93000030517578,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -6.8210414602903775,
+    "ref": "2026-11-30"
+   }
+  ],
+  "mouvement": {
+   "libelle": "Micron Technology, Inc",
+   "valeur": 699.1688232421875,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 8.07153722078386,
+   "ref": "2026-11-30",
+   "ticker": "MU",
+   "nom": "Micron Technology, Inc"
+  }
+ },
+ "marches_texte": "Le Nasdaq termine en hausse de +1,38 % à 24 461 points, le S&P 500 gagne +0,69 % à 7 347 points : la tech reprend des couleurs, portée notamment par Micron Technology qui bondit de +8,07 %. L'Euro Stoxx 50 finit lui quasiment à l'arrêt (+0,05 %). Le grand mouvement du jour vient du Brent, qui lâche -6,82 % à 88,93 dollars, tandis que l'or progresse légèrement à 3 664 dollars. Le taux du Treasury 10 ans monte encore d'un cran à 4,968 %.",
+ "sections": [
+  {
+   "titre": "Nvidia resserre la vis sur ses puces IA",
+   "texte": "Alors que Jensen Huang se rend au Congrès américain, Nvidia annonce un renforcement de ses contrôles à l'exportation sur ses puces d'intelligence artificielle. L'objectif affiché : étendre les garde-fous de sécurité dans un contexte de surveillance croissante autour de l'accès de la Chine à ces technologies. La séquence est notable : le patron de Nvidia témoigne à Washington le jour même où la société formalise ces nouvelles mesures.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "titre": "Le Brent décroche, Téhéran coupe le courant",
+   "texte": "Le baril de Brent recule de près de 7 % à 88,93 dollars à la clôture. Du côté de l'Iran, Téhéran annonce des coupures de courant quotidiennes face à des pénuries d'énergie. La capitale iranienne se prépare à rationner l'électricité, signe des tensions persistantes sur l'approvisionnement énergétique du pays.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "titre": "Binance à l'assaut de la finance traditionnelle",
+   "texte": "Binance élargit son offre de trading d'actions dans ce que Bloomberg décrit comme une poussée vers les marchés financiers classiques. La plateforme crypto profite d'une période de ralentissement prolongé sur les actifs numériques pour diversifier ses activités. L'ambition reflète un mouvement plus large de l'industrie crypto vers la finance conventionnelle.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "titre": "Gaza : des casques bleus étrangers attendus dès janvier",
+   "texte": "Selon des sources citées par Reuters, des forces de maintien de la paix étrangères pourraient entrer à Gaza dès le mois de janvier. L'information est rapportée au conditionnel par l'agence, qui s'appuie sur des sources non identifiées.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+   "resume": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+   "date": "2026-11-30 15:57"
+  },
+  {
+   "titre": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+   "resume": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
+   "date": "2026-11-30 15:41"
+  },
+  {
+   "titre": "Tehran plans daily power cuts as Iran faces energy shortages - Reuters",
+   "resume": "Tehran plans daily power cuts as Iran faces energy shortages  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDgwWk5vNzh2WFBPb3hTTjdsTkZkd3ZuYVctSjNzUXpfQmpYM3hsVGYybGFMZGMwbjltNGdiOUY1X2hBd2pvbnUzV0k3aEUtQkl3QkNoV0RVZHNxdGtyOU8wVThtUUZ4Q0NOd0N3UmgyVnlHNDFiTjM1MU9xbVhyS1owVTJTMC04TFdwdDRJSEZaQUJRMDBPTkgzWm9RSDRvYlAtNTlkTHF5Q2Vmb2c?oc=5",
+   "date": "2026-11-30 13:23"
+  },
+  {
+   "titre": "Binance widens stock trading in push into traditional finance",
+   "resume": "Binance’s ambitions reflect a growing push across the crypto industry into mainstream financial markets amid a prolonged downturn in digital assets",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+   "date": "2026-11-29 06:34"
+  }
+ ],
+ "genere_le": "2026-11-30 17:26 UTC"
+}
