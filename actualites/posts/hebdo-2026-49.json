@@ -1,0 +1,53 @@
+{
+ "id": "hebdo-2026-49",
+ "type": "hebdo",
+ "date": "2026-11-30",
+ "titre": "L'analyse du portefeuille · Sem. 49 · 2026",
+ "chapeau": "Cette dernière semaine de novembre 2026 s'est passée sans grand bruit macroéconomique : pas de Fed, pas de CPI, pas de BCE. Les quelques dépêches reçues illustrent surtout des tensions géopolitiques de fond, le rial iranien touchant un record historique proche de 3 millions pa…",
+ "sujet": null,
+ "photo": null,
+ "conviction": "neutre",
+ "sections": [
+  {
+   "titre": "Le raisonnement de la semaine",
+   "texte": "Cette dernière semaine de novembre 2026 s'est passée sans grand bruit macroéconomique : pas de Fed, pas de CPI, pas de BCE. Les quelques dépêches reçues illustrent surtout des tensions géopolitiques de fond, le rial iranien touchant un record historique proche de 3 millions par dollar sous le poids des sanctions, et l'Irak qui dément vouloir quitter l'OPEC au milieu d'une friction avec Riyad. Le vrai sujet de fond reste les nouveaux droits de douane Trump, qu'un cabinet juridique américain envisage sérieusement de contester en justice.\n\nPour Signal, la semaine se termine sur des chiffres solides : performance nette à +23.66% depuis la création, soit +9.59 points au-dessus du MSCI World (lui-même à +13.03% sur la même période). Le capital actuel est à 31 758 euros, avec 3 273 euros de liquidités disponibles. Le VIX à 21.9 reste en zone de vigilance modérée, sans déclencher de signal de panique.\n\nLa décision principale cette semaine est une décision de ne rien faire, et c'est assumé. Trois positions méritaient une analyse approfondie : ADBE (91 jours, -9.9%, Death Cross J+7), NVDA (332 jours, -0.7%, Death Cross J+11) et ASML (332 jours, +87.9%, Death Cross J+9). Les trois affichent un Death Cross récent, ce qui déclenche la Règle 7 : signal en transition, non exploitable seul. Sur ADBE, la position est en surveillance active pré-stop-loss à -15%. Sur ASML, vendre serait fiscalement destructeur (environ 539 euros de PFU sur la plus-value latente de 1715 euros) sans raison fondamentale documentée.\n\nLe portefeuille compte 16 lignes ouvertes sur 20, avec 3 273 euros de cash. Je garde des munitions pour une opportunité propre plutôt que de déployer sur des cross baissiers actifs. Concentration Tech et IA à 63% du capital : je surveille ce plafond.\n\nPour la semaine prochaine, le signal critique à suivre est ADBE : si le cours atteint -15% depuis le PRU, la vente stop-loss s'exécute automatiquement. Je surveille aussi l'évolution des Death Cross sur NVDA et ASML : à J+20 ou J+30, la résorption ou la confirmation de la tendance donnera un signal plus exploitable. Les nouvelles mesures tarifaires Trump restent le macro-risque numéro un pour le cluster Tech et IA qui représente 41% du portefeuille.",
+   "sources": []
+  },
+  {
+   "titre": "Le mot aux lecteurs",
+   "texte": "Semaine calme en apparence, mais trois positions sous surveillance cette semaine : ADBE, NVDA et ASML affichent toutes un Death Cross récent (moins de 11 jours). La méthodologie impose de ne pas agir sur un cross aussi frais, le signal est ambigu par construction. J'ai donc décidé de conserver sans aucun mouvement, en gardant les 3 273 euros de cash intacts pour une entrée plus propre.\n\nADBE est la position la plus fragile : détenue depuis 91 jours à -9.9%, elle entre en zone de surveillance pré-stop-loss. Si elle atteint -15% depuis le prix de revient, la vente s'exécute automatiquement selon les règles du portefeuille. Je vous tiendrai informés.\n\nSur ASML, la position est en gain de +87.9% depuis 332 jours. Vendre ici coûterait environ 539 euros de PFU au fisc, sans raison fondamentale documentée. Le buy and hold reste la bonne décision fiscalement et thématiquement.\n\nPerformance nette du portefeuille : +23.66% depuis la création, soit +9.59 points au-dessus du MSCI World. Capital à 31 758 euros.",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+   "date": "2026-11-28",
+   "resume": "Le rial iranien touche un record historique proche de 3 millions par dollar, sous l'effet combiné de l'inflation et des sanctions internationales."
+  },
+  {
+   "titre": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+   "date": "2026-11-30",
+   "resume": "Un cabinet juridique américain envisage de contester juridiquement les nouveaux droits de douane proposés par l'administration Trump."
+  },
+  {
+   "titre": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
+   "date": "2026-11-30",
+   "resume": "L'Irak dément vouloir suspendre son adhésion à l'OPEC et minimise l'existence d'un différend avec l'Arabie Saoudite."
+  },
+  {
+   "titre": "I’m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse—and do this i",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
+   "date": "2026-11-29",
+   "resume": "Une psychologue identifie quatre types d'excuses nocives dans les couples et préconise des comportements de réparation concrets."
+  }
+ ],
+ "genere_le": "2026-11-30"
+}
