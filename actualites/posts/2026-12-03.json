@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-03",
+ "type": "quotidien",
+ "date": "2026-12-03",
+ "titre": "Le pétrole grimpe trois jours de suite, les attaques en mer du Golfe s'intensifient",
+ "chapeau": "Le brut poursuit sa remontée sur fond de nouvelles attaques contre le trafic maritime dans le Golfe. En Europe, le CAC 40 et l'Euro Stoxx 50 terminent nettement dans le vert.",
+ "sujet": "energie",
+ "photo": {
+  "src": "actualites/photos/2026-12-03.jpg",
+  "v": "097bbcd4",
+  "legende": "High-voltage power line",
+  "credit": "Tiraspolsky",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:High-voltage_power_line.jpg",
+  "fichier": "High-voltage power line.jpg",
+  "requete": "high voltage transmission lines"
+ },
+ "marches": {
+  "ref": "2026-12-02",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7401.259765625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.039712995461164684,
+    "ref": "2026-12-02"
+   },
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8359.08984375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 1.7206709752861438,
+    "ref": "2026-12-02"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 24689.009765625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.4477451139291707,
+    "ref": "2026-12-02"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6210.58984375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 1.1931837483878394,
+    "ref": "2026-12-02"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 5.075999736785889,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": 0.021999835968017578,
+    "ref": "2026-12-02"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3679.5,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 1.4279033416584457,
+    "ref": "2026-12-02"
+   }
+  ],
+  "mouvement": {
+   "libelle": "NetApp, Inc.",
+   "valeur": 167.5500030517578,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": -6.782019622153547,
+   "ref": "2026-12-02",
+   "ticker": "NTAP",
+   "nom": "NetApp, Inc."
+  }
+ },
+ "marches_texte": "Wall Street termine quasi-à-plat : le S&P 500 cède un symbolique -0,04 % à 7 401,26 points, tandis que le Nasdaq recule un peu plus franchement à -0,45 %. L'Europe affiche une tout autre humeur, avec un CAC 40 en hausse de +1,72 % à 8 359,09 points et un Euro Stoxx 50 à +1,19 %. L'or continue sa course à 3 679,50 $, en progression de +1,43 %, et le rendement du Treasury à dix ans monte à 5,076 %. Côté valeurs individuelles, NetApp encaisse la plus forte secousse de notre liste avec -6,78 %.",
+ "sections": [
+  {
+   "titre": "Pétrole : trois jours de hausse, le Golfe sous tension",
+   "texte": "Le baril enregistre une troisième séance consécutive de hausse, selon Reuters, alimentée par les craintes sur l'approvisionnement liées à la multiplication des attaques contre la navigation dans le Golfe. Le contexte géopolitique continue donc de peser directement sur les prix de l'énergie.",
+   "sources": [
+    0
+   ]
+  },
+  {
+   "titre": "Missile houthi sur Riyad : quatre blessés",
+   "texte": "Un missile houthi intercepté au-dessus de Riyad a provoqué des blessures à quatre personnes touchées par des éclats d'obus, selon Reuters. Les débris ont atteint une tour de bureaux de la capitale saoudienne. L'incident s'inscrit dans un contexte de tensions persistantes dans la région.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "titre": "Syrie : Washington ouvre la porte à une aide militaire",
+   "texte": "L'administration Trump a autorisé la Syrie à recevoir une assistance militaire américaine, selon Reuters, dans ce qui est présenté comme une nouvelle étape vers une normalisation des relations entre les deux pays.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "titre": "Boeing de retour dans les radars",
+   "texte": "Boeing retrouve des couleurs en Bourse. Selon CNBC, Jim Cramer souligne que les investisseurs commencent à prendre la mesure du carnet de commandes du constructeur, qu'il qualifie d'« énorme ». Après une période difficile pour le titre, ce regain d'intérêt accompagne une remontée progressive de l'action.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "titre": "Après Buffett, Cramer passe en revue le portefeuille Berkshire",
+   "texte": "Dans l'émission Mad Money, Jim Cramer s'est penché sur les cinq principales participations de Berkshire Hathaway ainsi que sur les actions du conglomérat lui-même, au lendemain du décès de Warren Buffett. CNBC précise que l'analyse porte sur l'ensemble du portefeuille actions du groupe.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Oil rises for a third day as Gulf shipping attacks increase supply worries - Reuters",
+   "resume": "Oil rises for a third day as Gulf shipping attacks increase supply worries  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
+   "date": "2026-12-03 02:13"
+  },
+  {
+   "titre": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+   "resume": "The \"Mad Money\" host analyzed Berkshire Hathaway's equity portfolio in the wake of Warren Buffett's death.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
+   "date": "2026-12-02 23:34"
+  },
+  {
+   "titre": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower - Reuters",
+   "resume": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi?oc=5",
+   "date": "2026-12-02 23:29"
+  },
+  {
+   "titre": "Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters",
+   "resume": "Trump clears Syria to receive US military assistance in latest step towards normalising ties  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenkxb3FYTU9Ddk1lVWdVWjhDVEpIRjhSb2drbmEwZEJOaUVUN2FSN09nbnhhYk13TGRBR0tzNl95bS0yS1JuZzVLYUh0NEFYZEZIUWZnS3JRNm1sN2JRb3BmbHFDSGc5WlFVZzhvSTFoV1dmMXFOR0xWM1A2aVFfZVUyTllqSzFWa01fbzRkeFF2UmxJdnd0VkJGS2hlekFEclNDdk9ucWVDbEcwTjdQbmlXZVFsa2phbXdRVy0tcG0?oc=5",
+   "date": "2026-12-02 23:13"
+  },
+  {
+   "titre": "Why Boeing is rising again — and what could drive its next leg higher",
+   "resume": "After a bruising stretch for the stock, it has started to dawn on investors \"that the orders are huge,\" Jim Cramer said.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/02/why-boeing-is-rising-again-and-what-could-drive-its-next-leg-higher.html",
+   "date": "2026-12-02 21:04"
+  }
+ ],
+ "genere_le": "2026-12-03 05:35 UTC"
+}
