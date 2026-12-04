@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-04",
+ "type": "quotidien",
+ "date": "2026-12-04",
+ "titre": "YouTube s'offre les Oscars, Tesla dit non à SpaceX",
+ "chapeau": "YouTube décroche les droits de la cérémonie pour 415 millions de dollars. Tesla déclare n'avoir conclu aucun accord de fusion avec SpaceX. Pendant ce temps, les indices somnolent.",
+ "sujet": "marches",
+ "photo": {
+  "src": "actualites/photos/2026-12-04.jpg",
+  "v": "0af4ef49",
+  "legende": "No Known Restrictions Trading Floor, New York Stock Exchange",
+  "credit": "Carol M. Highsmith",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:No_Known_Restrictions_Trading_Floor,_New_York_Stock_Exchange_(Highsmith_LOC)_(6718386525).jpg",
+  "fichier": "No Known Restrictions Trading Floor, New York Stock Exchange (Highsmith LOC) (6718386525).jpg",
+  "requete": "New York Stock Exchange trading floor"
+ },
+ "marches": {
+  "ref": "2026-12-03",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7405.97998046875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.06377582996982409,
+    "ref": "2026-12-03"
+   },
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8365.58984375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.07775966189500857,
+    "ref": "2026-12-03"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 24773.01953125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.3402719121686625,
+    "ref": "2026-12-03"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6221.009765625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.1677766868711519,
+    "ref": "2026-12-03"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 5.076000213623047,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": 0.0,
+    "ref": "2026-12-03"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3770.89990234375,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 2.4840305026158447,
+    "ref": "2026-12-03"
+   }
+  ],
+  "mouvement": {
+   "libelle": "Fortinet, Inc.",
+   "valeur": 164.5800018310547,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 11.323055944146885,
+   "ref": "2026-12-03",
+   "ticker": "FTNT",
+   "nom": "Fortinet, Inc."
+  }
+ },
+ "marches_texte": "Les indices ont terminé mercredi dans un mouchoir de poche : le S&P 500 à 7 405,98 (+0,06 %), le CAC 40 à 8 365,59 (+0,08 %), le Nasdaq un poil plus vaillant à 24 773,02 (+0,34 %). Le taux du Treasury 10 ans est resté cloué à 5,076 %, sans bouger d'un point de base. La vraie animation est venue de Fortinet, qui s'est envolé de +11,32 %, et de l'or, qui a progressé de +2,48 % pour atteindre 3 770,90 $.",
+ "sections": [
+  {
+   "titre": "YouTube rachète la soirée des statuettes",
+   "texte": "YouTube a conclu un accord pluriannuel avec l'Academy of Motion Picture Arts and Sciences pour diffuser la cérémonie des Oscars, pour un montant total de 415 millions de dollars. Selon CNBC, la moyenne annuelle payée par YouTube est inférieure à ce que Disney versait pour ces mêmes droits. Le glissement de la grand-messe hollywoodienne vers une plateforme numérique marque un changement de propriétaire pour l'un des rendez-vous télévisés les plus regardés au monde.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "titre": "Tesla-SpaceX : pas de mariage annoncé",
+   "texte": "Lors de l'assemblée générale annuelle des actionnaires de Tesla, la présidente du conseil d'administration Robyn Denholm a déclaré que la société n'avait conclu aucun accord de fusion avec SpaceX. La mise au point intervient alors que la question d'un rapprochement entre les deux entreprises circulait. Denholm n'a pas davantage précisé la nature des discussions en cours, si tant est qu'il y en ait.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "titre": "BP tourne la page Deepwater Horizon avec un fonds de 6 milliards",
+   "texte": "BP a annoncé la création d'un fonds de 6 milliards de dollars investi en bons du Trésor américain, destiné à solder définitivement les engagements liés à la catastrophe de Deepwater Horizon. La compagnie pétrolière présente cette structure comme une façon de « tracer une ligne » sous ce passif de long terme. Le montage en Treasuries vise à sécuriser la disponibilité des fonds face aux échéances restantes.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "titre": "Washington joue la montre pour éviter un shutdown",
+   "texte": "Des sénateurs américains indiquaient mercredi soir entrevoir un chemin vers un accord pour éviter une fermeture administrative du gouvernement fédéral, selon Reuters. L'horloge tourne : les deux chambres doivent s'entendre avant l'expiration du délai budgétaire en cours. Aucun texte définitif n'avait été annoncé au moment de la dépêche.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Clock ticking, US senators see path to deal to avoid government shutdown - Reuters",
+   "resume": "Clock ticking, US senators see path to deal to avoid government shutdown  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5",
+   "date": "2026-12-03 22:00"
+  },
+  {
+   "titre": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+   "resume": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+   "date": "2026-12-03 21:37"
+  },
+  {
+   "titre": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+   "resume": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the award show media rights.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+   "date": "2026-12-03 21:22"
+  },
+  {
+   "titre": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon - Reuters",
+   "resume": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWRkd3JGczR0UzN3cVhEcXNTRVR0WWJNTlY3d2VhUFMzR3pST1EwSXZBRmlVREhnQmVoVWtFWF96QTJKMUd5ekdCMUVwVlg1SmVmTHVhUkt1ZVpFZ0VHRmlZczVHckdKU2theklYMjdCV2x0dmFXZ0M1UlFoS01RQmotVHM2T0wwQ2xpb0NobGpid2xPeWNuOUtTU2dxanJ2MEZnNHdsUEEtWm5maTVXblJkSGdPWGhmbVh4NHp3?oc=5",
+   "date": "2026-12-03 21:21"
+  }
+ ],
+ "genere_le": "2026-12-04 06:20 UTC"
+}
