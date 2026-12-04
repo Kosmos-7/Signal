@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "week": "Sem. 49 · 2026",
   "injections": [
     {
@@ -16,31 +16,31 @@
     }
   ],
   "capital_initial": 30000.0,
-  "capital_actuel": 31793.29,
-  "performance": 23.8,
-  "performance_brute": 24.19,
+  "capital_actuel": 31823.38,
+  "performance": 23.91,
+  "performance_brute": 24.31,
   "total_frais_payes": 43.55,
   "total_impots_payes": 58.9,
   "total_pertes_reportables": 1771.43,
   "total_investi": 25092.57,
-  "valeur_positions": 28519.86,
-  "plus_value_latente_totale": 3427.29,
+  "valeur_positions": 28549.95,
+  "plus_value_latente_totale": 3457.38,
   "total_resultat_realise": -1634.0,
   "ecart_tresorerie": 0.0,
   "pfu_rate": 0.314,
-  "capital_post_liquidation": 31258.68,
-  "performance_post_liquidation": 21.71,
-  "frais_si_liquidation": 21.39,
-  "pfu_latent_si_liquidation": 513.22,
-  "pertes_si_liquidation": 793.5,
-  "plus_value_nette_si_liquidation": 3405.9,
+  "capital_post_liquidation": 31279.3,
+  "performance_post_liquidation": 21.79,
+  "frais_si_liquidation": 21.41,
+  "pfu_latent_si_liquidation": 522.67,
+  "pertes_si_liquidation": 768.8,
+  "plus_value_nette_si_liquidation": 3435.97,
   "pertes_imputees_si_liquidation": 1771.43,
-  "last_known_vix": 18.46,
+  "last_known_vix": 20.5,
   "last_known_vix_source": "live",
-  "last_known_vix_updated_at": "2026-12-03",
-  "benchmark_cac40": 2.08,
-  "benchmark_msci": 17.65,
-  "vs_benchmark": 6.15,
+  "last_known_vix_updated_at": "2026-12-04",
+  "benchmark_cac40": 2.19,
+  "benchmark_msci": 17.13,
+  "vs_benchmark": 6.78,
   "mode_panique": false,
   "perf_cac_semaine": 1.31,
   "positions": [
@@ -52,14 +52,14 @@
       "currency": "EUR",
       "date_achat": "2026-01-02",
       "prix_achat": 650.0,
-      "prix_actuel": 1263.8,
+      "prix_actuel": 1242.6,
       "quantite": 3,
       "montant_investi": 1951.46,
-      "valeur_actuelle": 3791.4,
-      "performance": 94.29,
+      "valeur_actuelle": 3727.8,
+      "performance": 91.03,
       "score_entree": 88,
-      "poids": 11.9,
-      "plus_value_latente_eur": 1839.94
+      "poids": 11.7,
+      "plus_value_latente_eur": 1776.34
     },
     {
       "ticker": "LLY",
@@ -72,11 +72,11 @@
       "prix_actuel": 1390.95,
       "quantite": 1,
       "montant_investi": 828.41,
-      "valeur_actuelle": 1285.18,
-      "performance": 55.14,
+      "valeur_actuelle": 1288.16,
+      "performance": 55.5,
       "score_entree": 89,
       "poids": 4.0,
-      "plus_value_latente_eur": 456.77
+      "plus_value_latente_eur": 459.75
     },
     {
       "ticker": "AMD",
@@ -89,11 +89,11 @@
       "prix_actuel": 490.43,
       "quantite": 3,
       "montant_investi": 876.48,
-      "valeur_actuelle": 1359.41,
-      "performance": 55.1,
+      "valeur_actuelle": 1362.56,
+      "performance": 55.46,
       "score_entree": 85,
       "poids": 4.3,
-      "plus_value_latente_eur": 482.93
+      "plus_value_latente_eur": 486.08
     },
     {
       "ticker": "V",
@@ -106,11 +106,28 @@
       "prix_actuel": 430.33,
       "quantite": 2,
       "montant_investi": 569.91,
-      "valeur_actuelle": 795.21,
-      "performance": 39.53,
+      "valeur_actuelle": 797.06,
+      "performance": 39.86,
       "score_entree": 93,
       "poids": 2.5,
-      "plus_value_latente_eur": 225.3
+      "plus_value_latente_eur": 227.15
+    },
+    {
+      "ticker": "DB1.DE",
+      "nom": "Deutsche Boerse AG",
+      "market": "GER",
+      "sector": "Finance",
+      "currency": "EUR",
+      "date_achat": "2026-05-05",
+      "prix_achat": 261.9,
+      "prix_actuel": 315.2,
+      "quantite": 4,
+      "montant_investi": 1048.39,
+      "valeur_actuelle": 1260.8,
+      "performance": 20.26,
+      "score_entree": 84,
+      "poids": 4.0,
+      "plus_value_latente_eur": 212.41
     },
     {
       "ticker": "SPGI",
@@ -124,29 +141,30 @@
       "quantite": 3,
       "montant_investi": 1078.08,
       "frais_achat_eur": 0.808,
-      "valeur_actuelle": 1278.03,
-      "performance": 18.55,
+      "valeur_actuelle": 1280.99,
+      "performance": 18.82,
       "score_entree": 77,
       "raison_achat": "SPGI affiche un Golden Cross frais à J+1 avec confirmation volume : c'est la fenêtre signal optimale selon la méthodologie (cross récent, momentum naissant). Score 77/100, z=-1.4σ sous sa droite de régression (décote de 35% sur tendance) et val=4/5 avec DD-21.8% : le timing d'entrée est propre, on est dans une zone Fibo acceptable, pas au top 52w. Secteur Finance (hors cluster Tech&IA saturé à 62%), pas de restriction sectorielle. Consensus +25% d'upside analystes. Le contexte macro de taux stables (Fed hold cette semaine) est favorable aux plateformes de données financières comme SPGI dont les revenus d'indices et de ratings sont structurellement résistants. Liquidités disponibles : 1430€, position initiale modeste (1 titre ~env. 400-500€ range estimé) pour rester au-dessus du plancher de 5% cash. Conviction modérée : Golden Cross J+1 est le meilleur signal timing de la semaine hors cluster saturé.",
       "poids": 4.0,
-      "plus_value_latente_eur": 199.95
+      "plus_value_latente_eur": 202.91
     },
     {
-      "ticker": "DB1.DE",
-      "nom": "Deutsche Boerse AG",
-      "market": "GER",
+      "ticker": "LSEG.L",
+      "nom": "London Stock Exchange Group",
+      "market": "LSE",
       "sector": "Finance",
-      "currency": "EUR",
-      "date_achat": "2026-05-05",
-      "prix_achat": 261.9,
-      "prix_actuel": 310.4,
-      "quantite": 4,
-      "montant_investi": 1048.39,
-      "valeur_actuelle": 1241.6,
-      "performance": 18.43,
-      "score_entree": 84,
-      "poids": 3.9,
-      "plus_value_latente_eur": 193.21
+      "currency": "GBP",
+      "date_achat": "2026-05-07",
+      "prix_achat": 92.16,
+      "prix_actuel": 104.8,
+      "quantite": 14,
+      "montant_investi": 1492.64,
+      "valeur_actuelle": 1757.76,
+      "performance": 17.76,
+      "score_entree": 83,
+      "raison_achat": "Score 83/100 avec Golden Cross frais (9j), fenêtre signal optimale, et prix sous régression (-1.1σ), offrant un point d'entrée encore favorable avant retour à la moyenne. Secteur financier infrastructure de marché défensif, non représenté dans le portefeuille. Les liquidités disponibles (3173€) permettent une entrée initiale mesurée.",
+      "poids": 5.5,
+      "plus_value_latente_eur": 265.12
     },
     {
       "ticker": "BLK",
@@ -159,29 +177,11 @@
       "prix_actuel": 1158.36,
       "quantite": 1,
       "montant_investi": 914.17,
-      "valeur_actuelle": 1070.28,
-      "performance": 17.08,
+      "valeur_actuelle": 1072.75,
+      "performance": 17.35,
       "score_entree": 93,
       "poids": 3.4,
-      "plus_value_latente_eur": 156.11
-    },
-    {
-      "ticker": "LSEG.L",
-      "nom": "London Stock Exchange Group",
-      "market": "LSE",
-      "sector": "Finance",
-      "currency": "GBP",
-      "date_achat": "2026-05-07",
-      "prix_achat": 92.16,
-      "prix_actuel": 103.3,
-      "quantite": 14,
-      "montant_investi": 1492.64,
-      "valeur_actuelle": 1733.64,
-      "performance": 16.15,
-      "score_entree": 83,
-      "raison_achat": "Score 83/100 avec Golden Cross frais (9j), fenêtre signal optimale, et prix sous régression (-1.1σ), offrant un point d'entrée encore favorable avant retour à la moyenne. Secteur financier infrastructure de marché défensif, non représenté dans le portefeuille. Les liquidités disponibles (3173€) permettent une entrée initiale mesurée.",
-      "poids": 5.5,
-      "plus_value_latente_eur": 241.0
+      "plus_value_latente_eur": 158.58
     },
     {
       "ticker": "ANET",
@@ -195,11 +195,11 @@
       "quantite": 4,
       "montant_investi": 658.89,
       "frais_achat_eur": 0.4938,
-      "valeur_actuelle": 743.42,
-      "performance": 12.83,
+      "valeur_actuelle": 745.14,
+      "performance": 13.09,
       "score_entree": 84,
       "raison_achat": "Je mobilise le produit de la vente ADYEN.AS (environ 823€ libérés) pour ouvrir une position sur ANET. Score 84/100, Golden Cross actif depuis 155 jours, z=+0.7sigma (légère surcote régression, acceptable), spread +7.8%, pente +0.7%, consensus +40%. Le timing est 'acceptable' selon la fiche (val=3/5, DD-17.5% sous top 52w en zone Fibo 23.6%): pas une entrée parfaite, mais propre. La thèse: ANET est un acteur de premier plan de l'infrastructure réseau IA (thème infra-ia), titre non détenu en portefeuille, qui ouvre une nouvelle ligne (je passe à 17/20). Le VIX à 27 et les futures Nasdaq en hausse ce lundi indiquent une normalisation possible après le spike de vendredi, ce qui rend l'entrée moins risquée qu'en plein stress. J'engage environ 820€ soit 2.6% du capital, conviction modérée compte tenu du Golden Cross non frais (155j, signal mature) et de la légère surcote régression. Je n'engage PAS toute la liquidité disponible: je conserve environ 2300€ de réserve pour optionalité, notamment si ADBE déclenche un stop-loss à J+90 dans 6 jours. Montant 820€, poids portefeuille 2.6%.",
-      "plus_value_latente_eur": 84.53,
+      "plus_value_latente_eur": 86.25,
       "poids": 2.3
     },
     {
@@ -213,11 +213,11 @@
       "prix_actuel": 627.51,
       "quantite": 2,
       "montant_investi": 1044.92,
-      "valeur_actuelle": 1159.59,
-      "performance": 10.97,
+      "valeur_actuelle": 1162.27,
+      "performance": 11.23,
       "score_entree": 84,
-      "poids": 3.6,
-      "plus_value_latente_eur": 114.67
+      "poids": 3.7,
+      "plus_value_latente_eur": 117.35
     },
     {
       "ticker": "JPM",
@@ -230,11 +230,11 @@
       "prix_actuel": 320.91,
       "quantite": 2,
       "montant_investi": 540.75,
-      "valeur_actuelle": 593.01,
-      "performance": 9.66,
+      "valeur_actuelle": 594.39,
+      "performance": 9.92,
       "score_entree": 95,
       "poids": 1.9,
-      "plus_value_latente_eur": 52.26
+      "plus_value_latente_eur": 53.64
     },
     {
       "ticker": "CRM",
@@ -247,12 +247,12 @@
       "prix_actuel": 182.88,
       "quantite": 7,
       "montant_investi": 1080.07,
-      "valeur_actuelle": 1182.81,
-      "performance": 9.51,
+      "valeur_actuelle": 1185.55,
+      "performance": 9.77,
       "score_entree": 80,
       "raison_achat": "CRM score 80/100, z=-2.4σ sous régression avec Death Cross mais RSI favorable et croissance CA modérée, profil similaire à NOW/INTU mais avec moins d'écart de régression. Les liquidités disponibles (3375€) permettent l'achat d'environ 1-2 titres à ~200-250€ estimé. La semaine macro est haussière (+2.1% MSCI World) et le portefeuille surperforme largement le benchmark (+11.4pp YTD), ce qui autorise une prise de risque mesurée sur une décote fondamentale documentée. Achat de 2 titres recommandé pour conserver des liquidités de sécurité.",
       "poids": 3.7,
-      "plus_value_latente_eur": 102.74
+      "plus_value_latente_eur": 105.48
     },
     {
       "ticker": "AMZN",
@@ -265,11 +265,11 @@
       "prix_actuel": 258.78,
       "quantite": 2,
       "montant_investi": 446.82,
-      "valeur_actuelle": 478.2,
-      "performance": 7.02,
+      "valeur_actuelle": 479.31,
+      "performance": 7.27,
       "score_entree": 90,
       "poids": 1.5,
-      "plus_value_latente_eur": 31.38
+      "plus_value_latente_eur": 32.49
     },
     {
       "ticker": "NOW",
@@ -282,12 +282,12 @@
       "prix_actuel": 87.75,
       "quantite": 14,
       "montant_investi": 1095.08,
-      "valeur_actuelle": 1135.08,
-      "performance": 3.65,
+      "valeur_actuelle": 1137.71,
+      "performance": 3.89,
       "score_entree": 82,
       "raison_achat": "Score watchlist 82/100 avec un z=-3.4σ sous sa droite de régression, la décote est significative et représente une opportunité d'entrée à prix compressé. Death Cross présent depuis 190j mais RSI en zone favorable et croissance CA solide suggèrent un potentiel de retour vers la moyenne. Avec 5486€ de liquidités disponibles, j'achète 1 titre pour initier une position sans surpondérer un seul secteur tech.",
       "poids": 3.6,
-      "plus_value_latente_eur": 40.0
+      "plus_value_latente_eur": 42.63
     },
     {
       "ticker": "NVDA",
@@ -300,11 +300,11 @@
       "prix_actuel": 150.57,
       "quantite": 42,
       "montant_investi": 5929.08,
-      "valeur_actuelle": 5843.06,
-      "performance": -1.45,
+      "valeur_actuelle": 5856.58,
+      "performance": -1.22,
       "score_entree": 94,
       "poids": 18.4,
-      "plus_value_latente_eur": -86.02,
+      "plus_value_latente_eur": -72.5,
       "frais_achat_eur": 2.95
     },
     {
@@ -319,11 +319,11 @@
       "quantite": 24,
       "montant_investi": 5537.42,
       "frais_achat_eur": 4.15,
-      "valeur_actuelle": 4829.94,
-      "performance": -12.78,
+      "valeur_actuelle": 4841.12,
+      "performance": -12.57,
       "score_entree": 87,
       "raison_achat": "ADBE affiche un Golden Cross frais à J+0 ce lundi, soit la fenêtre signal optimale par excellence selon la méthodologie. Score 87/100, z=-1.7sigma sous sa droite de régression (décote de 47% sur la tendance), val=4/5 avec un drawdown de -20.5% sous le top 52w : le setup d'entrée est propre, prix compressé avec momentum naissant. Le portefeuille est à 20/20 lignes, donc cet achat nécessite une rotation. Je vends ETN (score 93/100 mais détenu depuis 123 jours à -7.1%, thèse IA-infra moins différenciante que ADBE sur la croissance logicielle, et la friction fiscale est nulle vu la perte latente) pour financer ADBE. Rotation : je vends ETN (score 93/100, -7.1% depuis l'achat il y a 123 jours, thèse infrastructure IA générique, pas de catalyseur immédiat identifié) pour financer ADBE (score 87/100, Golden Cross J+0, z=-1.7sigma, décote forte, setup d'entrée optimal). Aucune friction fiscale : ETN est en perte latente, donc la vente ne déclenche pas de PFU mais génère un crédit d'impôt utilisable. J'engage environ 1 800 euros soit environ 5% du capital, conviction forte sur la qualité du setup technique et fondamental.",
-      "plus_value_latente_eur": -707.48,
+      "plus_value_latente_eur": -696.3,
       "poids": 15.2
     }
   ],
@@ -6400,6 +6400,15 @@
       "liquidites": 3273.43,
       "benchmark_cac40": 2.08,
       "benchmark_msci": 17.65
+    },
+    {
+      "date": "2026-12-04",
+      "perf": 23.91,
+      "capital": 31823.38,
+      "valeur_positions": 28549.95,
+      "liquidites": 3273.43,
+      "benchmark_cac40": 2.19,
+      "benchmark_msci": 17.13
     }
   ],
   "max_drawdown": -18.12
