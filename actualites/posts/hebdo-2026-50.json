@@ -1,0 +1,46 @@
+{
+ "id": "hebdo-2026-50",
+ "type": "hebdo",
+ "date": "2026-12-07",
+ "titre": "L'analyse du portefeuille · Sem. 50 · 2026",
+ "chapeau": "Cette semaine du 1er au 7 décembre s'ouvre sous tension monétaire : la Fed se réunit mercredi pour sa dernière décision de l'année, et les marchés price désormais une hausse de taux supplémentaire malgré un rapport emploi qui, selon Reuters, rouvre le débat sur la santé du mar…",
+ "sujet": null,
+ "photo": null,
+ "conviction": "neutre",
+ "sections": [
+  {
+   "titre": "Le raisonnement de la semaine",
+   "texte": "Cette semaine du 1er au 7 décembre s'ouvre sous tension monétaire : la Fed se réunit mercredi pour sa dernière décision de l'année, et les marchés price désormais une hausse de taux supplémentaire malgré un rapport emploi qui, selon Reuters, rouvre le débat sur la santé du marché du travail américain sans toutefois renverser la trajectoire.\n\nConcrètement pour le portefeuille : le dollar recule légèrement en anticipation de la décision (Reuters), et les Treasury yields restent stables en pré-séance. Le MSCI World a perdu 0.7% sur la semaine, ce qui ne déclenche pas le mode panique (Règle 03). Signal affiche +19.23% net depuis le lancement contre +17.65% pour le benchmark, soit un écart de +3.88 points de pourcentage. Capital actuel : 30 620 euros.\n\nUn seul achat cette semaine : FTNT, Golden Cross frais à J+0 avec volume confirmé, pente de MM21 à +6.0% (la plus forte de la watchlist). Le val=3/5 avec pullback de -13.5% en zone Fibo 23.6% offre un setup d'entrée propre. J'applique un sizing modéré (1 200 euros, 3.9% du capital) compte tenu du consensus analystes négatif (-12%) et de la décision Fed mercredi : ne pas engager tout le cash à deux jours d'un catalyseur macro de premier ordre.\n\nLe VIX à 23.26 reste en zone de vigilance modérée (20-25). C'est un signal contextuel, pas une règle d'enforcement, mais il conforte le choix de ne pas engager les 3 273 euros de liquidités en totalité. NVDA mérite une mention : le Death Cross est désormais actif depuis 16 jours avec un spread de -22.6% et une pente de MM21 à -7.5%, la dégradation technique est réelle. La position est à -14.8%, juste sous le seuil de stop-loss de -15% après 90 jours. Je surveille : si le cours franchit -15% de manière confirmée la semaine prochaine, la Règle 06 s'applique mécaniquement.\n\nPour la semaine à venir, vous surveillerez la décision Fed de mercredi (hausser ou pause ?), la réaction des taux et du dollar, et l'évolution de NVDA et ADBE qui sont toutes deux proches des zones de stop-loss. META affiche également un Death Cross récent à 12 jours avec signal de résorption possible : R7 active, je ne vends pas sur ce seul signal.",
+   "sources": []
+  },
+  {
+   "titre": "Le mot aux lecteurs",
+   "texte": "Un seul achat cette semaine : Fortinet (FTNT), Golden Cross frais à J+0 avec volume confirmé, score 80/100 et pente technique la plus forte de la watchlist. J'engage 1 200 euros soit 3.9% du capital, sizing volontairement modéré : la Fed décide mercredi et il vaut mieux garder environ 2 000 euros de liquidités pour absorber la volatilité ou saisir une opportunité post-décision. Le portefeuille affiche +19.23% net depuis le lancement contre +17.65% pour le MSCI World. NVDA est à surveiller de près : -14.8% sur la position, le seuil de stop-loss automatique à -15% est proche. ADBE est dans la même zone (-14.3%). Pas de décisions précipitées, les deux positions sont surveillées pour la semaine prochaine.",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+   "date": "2026-12-07",
+   "resume": "Les rendements des bons du Trésor américain restent stables avant la décision de la Fed mercredi et 119 milliards de dollars d'adjudications obligataires."
+  },
+  {
+   "titre": "Dollar eases before likely Fed rate hike this week - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
+   "date": "2026-12-07",
+   "resume": "Le dollar recule légèrement avant la probable hausse de taux de la Fed attendue cette semaine."
+  },
+  {
+   "titre": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
+   "date": "2026-12-07",
+   "resume": "Le rapport sur l'emploi relance le débat sur la santé du marché du travail américain mais ne devrait pas empêcher la Fed de relever ses taux."
+  }
+ ],
+ "genere_le": "2026-12-07"
+}
