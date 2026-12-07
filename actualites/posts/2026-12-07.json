@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-07",
+ "type": "quotidien",
+ "date": "2026-12-07",
+ "titre": "Le New York Times s'offre Letterboxd pour 330 millions de dollars",
+ "chapeau": "La tech vacille à Wall Street, Mercedes signe avec ses syndicats, et le New York Times ajoute une touche cinéphile à son catalogue.",
+ "sujet": "marches",
+ "photo": {
+  "src": "actualites/photos/2026-12-07.jpg",
+  "v": "f2983ede",
+  "legende": "London Stock Exchange geograph-3066495-by-Ben-Brooksbank",
+  "credit": "Ben Brooksbank",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:London_Stock_Exchange_geograph-3066495-by-Ben-Brooksbank.jpg",
+  "fichier": "London Stock Exchange geograph-3066495-by-Ben-Brooksbank.jpg",
+  "requete": "London Stock Exchange Paternoster Square"
+ },
+ "marches": {
+  "ref": "2026-12-07",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7213.10986328125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -1.1505982943844044,
+    "ref": "2026-12-07"
+   },
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8346.75,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.007791535023651872,
+    "ref": "2026-12-07"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 23769.66015625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -1.7245749651293711,
+    "ref": "2026-12-07"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6188.39013671875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.21204252912858562,
+    "ref": "2026-12-07"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 5.013999938964844,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": -0.007999897003173828,
+    "ref": "2026-12-07"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3784.300048828125,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.026431950601162324,
+    "ref": "2026-12-07"
+   }
+  ],
+  "mouvement": {
+   "libelle": "Micron Technology, Inc",
+   "valeur": 671.814208984375,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": -7.601062717508253,
+   "ref": "2026-12-07",
+   "ticker": "MU",
+   "nom": "Micron Technology, Inc"
+  }
+ },
+ "marches_texte": "Wall Street a terminé dans le rouge dimanche soir, avec un Nasdaq en repli de 1,72 % et un S&P 500 à -1,15 %. La séance a surtout été marquée par Micron Technology, qui s'est effondré de 7,60 % - le plus fort mouvement de notre liste. De ce côté-ci de l'Atlantique, le CAC 40 a quasiment terminé à l'équilibre (-0,01 %), tandis que l'Euro Stoxx 50 cédait un discret -0,21 %. L'or, lui, restait sagement à 3 784,30 $, les mains dans les poches.",
+ "sections": [
+  {
+   "titre": "Le New York Times rachète Letterboxd : cinéphiles, bienvenue dans la famille",
+   "texte": "Le New York Times Company a annoncé l'acquisition de Letterboxd, la plateforme sociale dédiée aux critiques de films, pour 330 millions de dollars. La transaction doit être finalisée début 2027. Le journal new-yorkais élargit ainsi son empire culturel numérique au-delà des mots pour embrasser les images - du moins celles qu'on analyse après le générique de fin.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "titre": "Mercedes et ses syndicats trouvent un accord salué comme modèle pour Volkswagen",
+   "texte": "Un accord social conclu chez Mercedes-Benz a donné un coup de pouce aux actions du constructeur allemand, selon Reuters. L'accord est décrit comme un possible modèle pour les négociations en cours chez Volkswagen. Dans un secteur automobile européen sous pression, la paix sociale a visiblement de la valeur.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "titre": "La santé, refuge discret quand la tech éternue",
+   "texte": "Alors que les valeurs technologiques subissaient des turbulences, les valeurs de santé ont joué les amortisseurs selon Reuters. Une rotation sectorielle classique, où les investisseurs cherchent des abris quand l'ambiance se rafraîchit du côté des écrans et des serveurs. Rien de spectaculaire, mais suffisamment notable pour être signalé.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "titre": "Ovintiv met 1,2 milliard de dollars sur la table pour des actifs de CSV Midstream",
+   "texte": "Le producteur d'énergie Ovintiv a annoncé une acquisition de 1,2 milliard de dollars portant sur des actifs de CSV Midstream, selon Reuters. L'opération illustre l'appétit persistant pour les infrastructures énergétiques intermédiaires, même dans un environnement de marché agité.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Mercedes shares get boost from labour deal seen as blueprint for VW - Reuters",
+   "resume": "Mercedes shares get boost from labour deal seen as blueprint for VW  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmJiQmpTdDZwQ09NQksyTTMtV0U4cVduV2VuSVpJMmlOY2k5RHdDVUZObWZfY04tcVBYTjNCbHZiNDhobjdvdHk0WVRZYlpYMlRVd3pIc2JxVDF4MWx3QnBOWVBEVVZnQkxJbDI4YWVJcllCMjhtRzEwTURqZDVwS3k0cXFBb3czS25Jam9scWNfWWpZRXBpbThkM0U1b2YtRmhqUkhYY2ZKN196T0pacjhXMTY?oc=5",
+   "date": "2026-12-07 15:42"
+  },
+  {
+   "titre": "Healthcare stocks prove an antidote to tech tremors - Reuters",
+   "resume": "Healthcare stocks prove an antidote to tech tremors  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3Jqc1oyemdfMmM3d2FHWGVneUZabUhpOFg3TjhPOVZNU3JQT3lUUlBWQmZ1eUltN2haanpQSFFGaXpXVWkxT0hoSkVJc1ZhNUxJaHlZaGM0cFdhNnpOWkJhM3NBNnF0Rmt4Y3ZSNkhuemlzczhGcUMyUnpVSkMwZkwzb0tQV3EzZHAycjVNaGdrTXhxUWd4Q3JPcWZOYVRlRTF3?oc=5",
+   "date": "2026-12-07 15:39"
+  },
+  {
+   "titre": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets - Reuters",
+   "resume": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2FxLU9CbGMwdTNReUhnLTZaaVZ2cXdxMTFJT3pKejBPc2QyLU5lLUZ4N3FkLUVpekxjZ0Z4Q2VpcXBvZXUwMEQyY0JoRWNEbVhiRHB6OG5mazdMTjg0TExYYndiWmhnSEVMSjJDejdhUVlqSklVOFA2bm9HS0FwNHVPWDcxaC1tMnJzOUZnWWJCTndqMzM1aERVNFJTUmc?oc=5",
+   "date": "2026-12-07 15:24"
+  },
+  {
+   "titre": "New York Times to acquire film review platform Letterboxd",
+   "resume": "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+   "date": "2026-12-07 14:28"
+  }
+ ],
+ "genere_le": "2026-12-07 17:32 UTC"
+}
