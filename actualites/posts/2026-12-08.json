@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-08",
+ "type": "quotidien",
+ "date": "2026-12-08",
+ "titre": "Amazon teste des robots à quatre pattes pour livrer vos colis à Austin",
+ "chapeau": "Des robots quadrupèdes en renfort des livreurs, des sanctions américaines contre un réseau pétrolier iranien, et des marchés qui finissent la semaine au ralenti.",
+ "sujet": "tech",
+ "photo": {
+  "src": "actualites/photos/2026-12-08.jpg",
+  "v": "ae99e776",
+  "legende": "Precision Wafer Processing in a Cleanroom",
+  "credit": "ResearchFrontier",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Precision_Wafer_Processing_in_a_Cleanroom.png",
+  "fichier": "Precision Wafer Processing in a Cleanroom.png",
+  "requete": "semiconductor wafer cleanroom"
+ },
+ "marches": {
+  "ref": "2026-12-08",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7230.43994140625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.10937844997776465,
+    "ref": "2026-12-08"
+   },
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8310.4599609375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.4347804721897745,
+    "ref": "2026-12-08"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 23906.23828125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.3366032370702615,
+    "ref": "2026-12-08"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 4.986999988555908,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": -0.017000198364257812,
+    "ref": "2026-12-08"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3795.10009765625,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.2721424829645669,
+    "ref": "2026-12-08"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 89.86000061035156,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.033372766159268215,
+    "ref": "2026-12-08"
+   }
+  ],
+  "mouvement": {
+   "libelle": "Fortinet, Inc.",
+   "valeur": 183.90499877929688,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 9.213729702407852,
+   "ref": "2026-12-08",
+   "ticker": "FTNT",
+   "nom": "Fortinet, Inc."
+  }
+ },
+ "marches_texte": "Wall Street termine la séance du 8 décembre en ordre dispersé et sans éclat : le S&P 500 grappille 0,11 % à 7 230,44 points, le Nasdaq fait légèrement mieux à +0,34 % (23 906,24 points), tandis que le CAC 40 cède 0,43 % à 8 310,46 points. Le Brent reste quasi immobile à 89,86 $, et l'or progresse très doucement à 3 795,10 $. Dans ce paysage tranquille, Fortinet détonne avec un bond de 9,21 % à 183,90 $, la plus forte hausse de notre suivi.",
+ "sections": [
+  {
+   "titre": "Amazon envoie des chiens-robots frapper à votre porte",
+   "texte": "Amazon teste des robots à quatre pattes pour la livraison de colis à Austin, Texas. Selon CNBC, ces engins sont conçus pour opérer aux côtés des livreurs humains, et non pour les remplacer : ils pourraient par exemple déposer un colis pendant que le chauffeur réorganise sa tournée. L'idée est de répartir les tâches entre la machine et le conducteur, sans supprimer ce dernier du tableau.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "titre": "Washington resserre l'étau sur le pétrole iranien",
+   "texte": "Les États-Unis ont sanctionné un réseau de transport maritime accusé d'avoir acheminé du pétrole pour le compte de l'Iran, selon Reuters. Dans un dossier distinct, des sources citées par Reuters indiquent que des experts chinois ont installé des équipements dans une usine iranienne gérée par une entreprise aérospatiale déjà visée par des sanctions américaines. Ces deux affaires s'inscrivent dans le cadre des pressions exercées par Washington sur les flux d'exportation iraniens.",
+   "sources": [
+    2,
+    5
+   ]
+  },
+  {
+   "titre": "Un drone houthi frappe une installation gazière saoudienne",
+   "texte": "Un drone des Houthis a blessé quatre personnes et perturbé les opérations d'une installation gazière en Arabie saoudite, rapporte Reuters. L'attaque illustre la persistance des tensions dans la région, déjà évoquées dans nos éditions précédentes consacrées aux incidents en mer du Golfe.",
+   "sources": [
+    0
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Houthi drone injures four, disrupts operations at Saudi gas facility - Reuters",
+   "resume": "Houthi drone injures four, disrupts operations at Saudi gas facility  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+   "date": "2026-12-08 16:13"
+  },
+  {
+   "titre": "Amazon testing four-legged delivery robots in Austin",
+   "resume": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "date": "2026-12-08 15:45"
+  },
+  {
+   "titre": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
+   "resume": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+   "date": "2026-12-08 15:25"
+  },
+  {
+   "titre": "US sanctions shipping network it says transported oil for Iran - Reuters",
+   "resume": "US sanctions shipping network it says transported oil for Iran  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+   "date": "2026-12-08 14:52"
+  }
+ ],
+ "genere_le": "2026-12-08 17:10 UTC"
+}
