@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-09",
+ "type": "quotidien",
+ "date": "2026-12-09",
+ "titre": "La Fed s'apprête à relever ses taux, Washington joue l'horloge du shutdown",
+ "chapeau": "Une hausse de taux de la Fed en vue, un budget américain suspendu au fil et PepsiCo qui rebrasse ses cartes : matinée chargée des deux côtés de l'Atlantique.",
+ "sujet": "banques-centrales",
+ "photo": {
+  "src": "actualites/photos/2026-12-09.jpg",
+  "v": "7f5649ab",
+  "legende": "The Bank of England on Threadneedle Street - geograph.org.uk - 3898553",
+  "credit": "Steve Daniels",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Bank_of_England_on_Threadneedle_Street_-_geograph.org.uk_-_3898553.jpg",
+  "fichier": "The Bank of England on Threadneedle Street - geograph.org.uk - 3898553.jpg",
+  "requete": "Bank of England Threadneedle Street"
+ },
+ "marches": {
+  "ref": "2026-12-09",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7191.009765625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.9104255677039529,
+    "ref": "2026-12-09"
+   },
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8375.7802734375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.7860011696949591,
+    "ref": "2026-12-09"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 23825.9140625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.8332406607135077,
+    "ref": "2026-12-09"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6210.2998046875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.5900624212774257,
+    "ref": "2026-12-09"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 4.988999843597412,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": -0.015000343322753906,
+    "ref": "2026-12-09"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3748.39990234375,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -1.2825628521765877,
+    "ref": "2026-12-09"
+   }
+  ],
+  "mouvement": {
+   "libelle": "Micron Technology, Inc",
+   "valeur": 722.7999877929688,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 8.66721209695372,
+   "ref": "2026-12-09",
+   "ticker": "MU",
+   "nom": "Micron Technology, Inc"
+  }
+ },
+ "marches_texte": "Wall Street a terminé dans le rouge mardi, le S&P 500 cédant 0,91 % à 7 191 points et le Nasdaq 0,83 % à 23 825 points, dans l'attente de la décision de la Fed. L'Europe a en revanche bien tenu, le CAC 40 progressant de 0,79 % à 8 375 points et l'Euro Stoxx 50 de 0,59 %. L'or a reculé de 1,28 % à 3 748 dollars, tandis que la belle exception de la séance porte un nom : Micron Technology, qui a bondi de 8,67 % à 722,80 dollars.",
+ "sections": [
+  {
+   "titre": "La Fed prête à appuyer sur le bouton",
+   "texte": "Selon Reuters, la Réserve fédérale s'apprête à annoncer une hausse de ses taux directeurs, accompagnée de projections économiques actualisées de ses membres. C'est l'événement que les marchés avaient dans le viseur en cette fin de séance américaine. Le ton sobre du communiqué attendu et la trajectoire esquissée par ces nouvelles projections seront scrutés à la loupe.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "titre": "Shutdown : la Chambre et le Sénat jouent chacun leur partition",
+   "texte": "La Chambre des représentants a mis aux voix un texte pour éviter une fermeture des administrations fédérales, mais le Sénat a opté pour une approche différente, selon Reuters. Les deux chambres ne semblent donc pas encore sur la même longueur d'onde, ce qui laisse le dossier ouvert à quelques heures d'une éventuelle échéance budgétaire.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "titre": "PepsiCo remanie sa direction américaine et fait marche arrière sur sa chaîne logistique",
+   "texte": "PepsiCo renouvelle son équipe dirigeante aux États-Unis et renonce à son projet d'intégration des chaînes d'approvisionnement de ses branches alimentation et boissons en Amérique du Nord, rapporte CNBC. Le groupe engage ainsi un véritable pivot stratégique, qualifié de plan de redressement. Le chemin parcouru depuis les ambitions d'intégration annoncées au préalable est donc considérable.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "titre": "Le deal nucléaire américano-saoudien survive de justesse au Sénat",
+   "texte": "Le Sénat américain a rejeté de justesse une motion visant à bloquer l'accord nucléaire civil conclu par l'administration Trump avec l'Arabie saoudite, selon Reuters. L'accord peut donc poursuivre son chemin, non sans avoir suscité des résistances au sein même de la chambre haute.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "titre": "Le THC légal dans les boissons, victime collatérale d'une loi fédérale ?",
+   "texte": "Une éventuelle interdiction fédérale des produits à base de chanvre contenant du THC pourrait bousculer tout un secteur en pleine croissance : boissons, brasseurs et agriculteurs seraient directement touchés, selon CNBC. L'industrie se retrouve dans l'incertitude, dans l'attente de savoir si ces restrictions entreront effectivement en vigueur.",
+   "sources": [
+    0
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+   "resume": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+   "date": "2026-12-09 19:04"
+  },
+  {
+   "titre": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
+   "resume": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
+   "date": "2026-12-09 17:46"
+  },
+  {
+   "titre": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+   "resume": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+   "date": "2026-12-09 17:39"
+  },
+  {
+   "titre": "US House tees up vote to avert shutdown, but Senate pursues a different approach - Reuters",
+   "resume": "US House tees up vote to avert shutdown, but Senate pursues a different approach  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
+   "date": "2026-12-09 17:09"
+  },
+  {
+   "titre": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
+   "resume": "Fed poised to unveil rate hike, updated policymakers' projections  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+   "date": "2026-12-09 16:59"
+  }
+ ],
+ "genere_le": "2026-12-09 19:26 UTC"
+}
