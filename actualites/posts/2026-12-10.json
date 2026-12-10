@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-10",
+ "type": "quotidien",
+ "date": "2026-12-10",
+ "titre": "Les valeurs IA décrochent, Trump prolonge la trêve commerciale avec Pékin",
+ "chapeau": "Wall Street cède plus de 3 % sur le Nasdaq, les néo-clouds plongent. Pendant ce temps, Trump annonce une extension de la trêve avec la Chine et le shutdown américain approche.",
+ "sujet": "marches",
+ "photo": {
+  "src": "actualites/photos/2026-12-10.jpg",
+  "v": "df94e69c",
+  "legende": "Shinko Securities's electronic stock board nearby Yaesu side of Tokyo…",
+  "credit": "Kondo Atsushi",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shinko_Securities%27s_electronic_stock_board_nearby_Yaesu_side_of_Tokyo_Station_in_March_2009.jpg",
+  "fichier": "Shinko Securities's electronic stock board nearby Yaesu side of Tokyo Station in March 2009.jpg",
+  "requete": "stock exchange display board"
+ },
+ "marches": {
+  "ref": "2026-12-10",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7046.56982421875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -2.9139978688861072,
+    "ref": "2026-12-10"
+   },
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8260.8095703125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -1.3726566286559823,
+    "ref": "2026-12-10"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 23334.33984375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -3.029669936595665,
+    "ref": "2026-12-10"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6120.9599609375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -1.4385753757421949,
+    "ref": "2026-12-10"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 4.928999900817871,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": -0.007999897003173828,
+    "ref": "2026-12-10"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3716.5,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -2.2436753046604347,
+    "ref": "2026-12-10"
+   }
+  ],
+  "mouvement": {
+   "libelle": "Lam Research Corporati",
+   "valeur": 177.8699951171875,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": -7.224079916196044,
+   "ref": "2026-12-10",
+   "ticker": "LRCX",
+   "nom": "Lam Research Corporati"
+  }
+ },
+ "marches_texte": "La séance du 10 décembre laisse des traces : le Nasdaq lâche 3,03 % et le S&P 500 recule de 2,91 %, entraînant dans leur sillage les places européennes, avec un CAC 40 en repli de 1,37 % et un Euro Stoxx 50 à -1,44 %. L'or lui-même n'échappe pas à la vague vendeuse, cédant 2,24 % à 3 716,50 $. Lam Research Corporation signe la plus forte baisse du tableau, à -7,22 %, dans un contexte de pression marquée sur les valeurs liées à l'intelligence artificielle.",
+ "sections": [
+  {
+   "titre": "Les néo-clouds au coeur de la tempête IA",
+   "texte": "CoreWeave et d'autres acteurs du cloud dit « néo-cloud » ont subi de lourdes pertes lors de cette séance, selon CNBC. Les traders d'options se sont engouffrés dans la brèche, pariant sur la suite du mouvement baissier. Ces valeurs, placées au centre de l'enthousiasme pour l'intelligence artificielle, encaissent désormais le retour de balancier. Lam Research Corporation, que notre tableau place en tête des baisses à -7,22 %, illustre la brutalité de ce repli sectoriel.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "titre": "Trump reconduit la trêve commerciale avec Pékin",
+   "texte": "Donald Trump a annoncé que les États-Unis allaient prolonger la trêve commerciale avec la Chine, selon Reuters. L'annonce survient dans un contexte de tensions persistantes, sans que le détail des modalités ne soit précisé dans la dépêche. Dans le même temps, un rapport souligne que l'industrie automobile du Michigan est sous pression croissante, aussi bien de la part des constructeurs chinois que des États du Sud des États-Unis, et que l'État doit accélérer pour y répondre.",
+   "sources": [
+    5,
+    0
+   ]
+  },
+  {
+   "titre": "Shutdown : les sénateurs resserrent les rangs autour d'un texte minimal",
+   "texte": "Alors que l'horloge du shutdown fédéral continue de tourner, les législateurs du Sénat américain ont réorienté leurs discussions vers un projet de loi budgétaire plus étroit, selon Reuters. La question avait déjà été signalée la veille, mais les négociations semblent encore loin d'un accord définitif. L'incertitude budgétaire à Washington s'ajoute ainsi aux pressions qui ont pesé sur les marchés en cette séance.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "titre": "Skydance s'associe à James Cameron pour deux grands films",
+   "texte": "Skydance a annoncé un partenariat exclusif avec Lightstorm, la société de James Cameron. Aux termes de l'accord, Cameron écrira et produira des films et séries télévisées, et réalisera ce que Skydance décrit comme deux « tentpoles théâtraux à l'échelle événementielle ». La nature précise de ces projets n'a pas été détaillée dans la dépêche.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "titre": "Israël : Eisenkot prend le pouvoir, Netanyahu écarté",
+   "texte": "Selon Reuters, Gadi Eisenkot a évincé Benjamin Netanyahu et pris le pouvoir à la tête d'un nouveau gouvernement décrit comme fragile. La dépêche ne fournit pas davantage de détails sur les circonstances ou la composition de ce gouvernement.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Michigan auto industry under pressure from China, Southern states",
+   "resume": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+   "date": "2026-12-10 21:00"
+  },
+  {
+   "titre": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "resume": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+   "date": "2026-12-10 20:48"
+  },
+  {
+   "titre": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
+   "resume": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+   "date": "2026-12-10 20:32"
+  },
+  {
+   "titre": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+   "resume": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+   "date": "2026-12-10 19:47"
+  },
+  {
+   "titre": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
+   "resume": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+   "date": "2026-12-10 19:02"
+  },
+  {
+   "titre": "Trump says US will extend trade truce with China - Reuters",
+   "resume": "Trump says US will extend trade truce with China  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+   "date": "2026-12-10 18:48"
+  }
+ ],
+ "genere_le": "2026-12-10 21:20 UTC"
+}
