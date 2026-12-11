@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-11",
+ "type": "quotidien",
+ "date": "2026-12-11",
+ "titre": "Le Sénat américain évite le shutdown, Meta sauve la semaine à Wall Street",
+ "chapeau": "Un vote de dernière minute à Washington, une semaine difficile rattrapée par Meta, et la FDA qui ouvre un nouveau chapitre pour Eli Lilly : le café est chaud, les marchés aussi (ou presque).",
+ "sujet": "marches",
+ "photo": {
+  "src": "actualites/photos/2026-12-11.jpg",
+  "v": "8fdc7a18",
+  "legende": "Big Board of Trade",
+  "credit": "Amaury Laporte",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Big_Board_of_Trade_(16914319605).jpg",
+  "fichier": "Big Board of Trade (16914319605).jpg",
+  "requete": "stock exchange display board"
+ },
+ "marches": {
+  "ref": "2026-12-11",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7066.169921875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.2781509038466536,
+    "ref": "2026-12-11"
+   },
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8230.2900390625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.3694496403800466,
+    "ref": "2026-12-11"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 23587.9609375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 1.0869006599213102,
+    "ref": "2026-12-11"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6075.43017578125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.7438340627419585,
+    "ref": "2026-12-11"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 4.883000373840332,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": -0.04599952697753906,
+    "ref": "2026-12-11"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3753.39990234375,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.2028899945687869,
+    "ref": "2026-12-11"
+   }
+  ],
+  "mouvement": {
+   "libelle": "Broadcom Inc.",
+   "valeur": 350.79998779296875,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 8.721249554167755,
+   "ref": "2026-12-11",
+   "ticker": "AVGO",
+   "nom": "Broadcom Inc."
+  }
+ },
+ "marches_texte": "Le Nasdaq termine la séance en hausse de +1,09 % à 23 587,96 points, porté notamment par la belle forme de Meta, pendant que le S&P 500 grappille +0,28 % à 7 066,17. De l'autre côté de l'Atlantique, l'ambiance est moins festive : le CAC 40 cède -0,37 % et l'Euro Stoxx 50 lâche -0,74 %. Le taux du Treasury à 10 ans redescend légèrement à 4,883 %, et l'or se stabilise à 3 753,40 $. La palme du jour revient à Broadcom, dont le titre bondit de +8,72 %.",
+ "sections": [
+  {
+   "titre": "Le shutdown peut aller se rhabiller (pour l'instant)",
+   "texte": "Le Sénat américain s'apprêtait à voter un texte budgétaire pour éviter une fermeture des administrations fédérales, selon Reuters. La menace d'un shutdown planait depuis plusieurs jours sur Washington. Un vote favorable permettrait de repousser l'échéance et de maintenir le gouvernement fédéral en activité. Pas de champagne encore, mais les couloirs du Capitole respirent un peu mieux.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "titre": "Meta, le rescapé d'une semaine chahutée",
+   "texte": "Dans une semaine globalement difficile pour les marchés, Meta aura fait figure d'exception, selon CNBC. Le titre a nettement progressé alors que l'environnement général restait sous pression. Les détails de la performance ne sont pas précisés dans la dépêche, mais la trajectoire contraste avec le reste de la cote.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "titre": "Eli Lilly : Foundayo débarque dans les armoires à pharmacie des diabétiques",
+   "texte": "La FDA a approuvé Foundayo, le comprimé d'Eli Lilly, dans le traitement du diabète de type 2. Le médicament avait d'abord obtenu son feu vert en avril pour la gestion du poids ; son autorisation vient donc d'être étendue à une nouvelle indication. Une molécule, deux cas d'usage : Eli Lilly élargit son terrain de jeu.",
+   "sources": [
+    0
+   ]
+  },
+  {
+   "titre": "Iran : blocage naval, escalade potentielle et cours du pétrole en ligne de mire",
+   "texte": "Un possible blocus naval américain contre l'Iran pourrait déclencher une escalade majeure au Moyen-Orient, selon CNBC. Les revenus pétroliers de Téhéran sont déjà sous forte pression. Selon la dépêche, une escalade militaire de grande ampleur dans la région effacerait les prévisions d'offre qui ont jusqu'ici contribué à maintenir les prix du brut à la baisse. Par ailleurs, l'Iran a annoncé un second arrêt d'activité samedi pour faire face à des pénuries de gaz et à la propagation de la grippe, selon Reuters.",
+   "sources": [
+    2,
+    4
+   ]
+  },
+  {
+   "titre": "Gaza : un joueur de basketball palestinien tué dans des frappes israéliennes",
+   "texte": "Un joueur de basketball palestinien figure parmi les dix personnes tuées lors de frappes israéliennes à Gaza, selon Reuters. L'information a été rapportée le 11 décembre.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "resume": "The agency first cleared Foundayo for weight management in April.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+   "date": "2026-12-11 21:43"
+  },
+  {
+   "titre": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+   "resume": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
+   "date": "2026-12-11 20:32"
+  },
+  {
+   "titre": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
+   "resume": "Iran announces second shutdown on Saturday to face gas shortages, flu spread  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
+   "date": "2026-12-11 19:50"
+  },
+  {
+   "titre": "Meta soars in a tough week for the market. What's going right there",
+   "resume": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
+   "date": "2026-12-11 19:23"
+  },
+  {
+   "titre": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+   "resume": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+   "date": "2026-12-11 18:52"
+  },
+  {
+   "titre": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
+   "resume": "US Senate poised to pass spending bill to avert government shutdown  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+   "date": "2026-12-11 17:41"
+  }
+ ],
+ "genere_le": "2026-12-11 22:24 UTC"
+}
