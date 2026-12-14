@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-14",
+ "type": "quotidien",
+ "date": "2026-12-14",
+ "titre": "Google s'enfonce dans les agents IA, Wall Street repasse dans le rouge",
+ "chapeau": "Le S&P 500 cède 1,15 % et le Nasdaq 1,18 %. Google pousse ses agents IA, Disney ouvre les bras à TikTok.",
+ "sujet": "tech",
+ "photo": {
+  "src": "actualites/photos/2026-12-14.jpg",
+  "v": "d96ed701",
+  "legende": "Ultima Electronics Artec HTDY-00001 - board-9253",
+  "credit": "Raimond Spekking",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ultima_Electronics_Artec_HTDY-00001_-_board-9253.jpg",
+  "fichier": "Ultima Electronics Artec HTDY-00001 - board-9253.jpg",
+  "requete": "electronics assembly line"
+ },
+ "marches": {
+  "ref": "2026-12-14",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 6984.580078125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -1.1546544259772094,
+    "ref": "2026-12-14"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 23308.75,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -1.1837010339291858,
+    "ref": "2026-12-14"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 4.859000205993652,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": -0.023999691009521484,
+    "ref": "2026-12-14"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3681.39990234375,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -1.6641303961505642,
+    "ref": "2026-12-14"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 84.5199966430664,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.2949156658017259,
+    "ref": "2026-12-14"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.0743446350097656,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.17189176423778443,
+    "ref": "2026-12-14"
+   }
+  ],
+  "mouvement": {
+   "libelle": "Monolithic Power Syste",
+   "valeur": 1288.300048828125,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": -5.356257609161197,
+   "ref": "2026-12-14",
+   "ticker": "MPWR",
+   "nom": "Monolithic Power Syste"
+  }
+ },
+ "marches_texte": "Pas de cadeau de fin de semaine pour Wall Street : le S&P 500 termine à 6 984,58 (-1,15 %) et le Nasdaq à 23 308,75 (-1,18 %). L'or recule lui aussi de 1,66 % à 3 681,40 $, tandis que le Brent se tient mieux avec un repli limité à 0,29 % à 84,52 $. Sur notre liste, c'est Monolithic Power Systems qui décroche le plus fort, à -5,36 %.",
+ "sections": [
+  {
+   "titre": "Google pousse ses agents IA, Disney invite TikTok",
+   "texte": "Selon la lettre Homestretch du Investing Club de CNBC publiée ce dimanche, Google approfondit son développement dans les agents d'intelligence artificielle. Dans le même temps, Disney ouvre la porte aux vidéos TikTok. Les deux mouvements illustrent la semaine chargée qui s'annonce sur le front technologique, sans que des chiffres précis n'aient été communiqués dans la dépêche.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "titre": "Iran : ordres pour briser le blocus naval américain",
+   "texte": "Un haut responsable de la sécurité iranienne a indiqué que l'Iran avait émis des ordres visant à briser le blocus naval américain, selon Reuters. Dans ce contexte, le cardinal en chef du Vatican a tenu un appel téléphonique avec le président iranien, l'appelant au dialogue pour la paix, rapporte également Reuters.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "titre": "Le Maroc nomme un envoyé en Israël",
+   "texte": "Le roi du Maroc a nommé un envoyé auprès d'Israël, selon une dépêche Reuters de dimanche soir. L'agence ne précise pas l'identité de la personnalité désignée ni le calendrier de sa prise de fonctions.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace - Reuters",
+   "resume": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3F6Ymc3MC1UOUNkY0RqZkhxZ2VCcGRBbU1fQVhBRGUxcVY1dmFIblp3NjBiX0RwNmRCZ3ljVFptMko5OXNOWkw0VGJZRmlWeWlKRnFmVXlNUWZmNF9XeWM5dzVOZVl6Y1NXX2pXOHVtYjQxN1VobEt0RnRJSXVPRDZlWV80dTVfSU9tNGt1OW5EOE03clY0LWZTREFqdHlVSWtHMXhBZ01lTFV3ckR4ZDFyUkdRTk0w?oc=5",
+   "date": "2026-12-14 20:37"
+  },
+  {
+   "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
+   "resume": "Iran issues orders aimed at breaking the US naval blockade, top security official says  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
+   "date": "2026-12-14 20:17"
+  },
+  {
+   "titre": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+   "resume": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+   "date": "2026-12-14 20:12"
+  },
+  {
+   "titre": "Morocco's king appoints envoy to Israel - Reuters",
+   "resume": "Morocco's king appoints envoy to Israel  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2p5UzQzQ21mdk8ydHNzc1VlLTd2eGdJS2JvdTM1dTVaWmNBOHNmaGctYld6eGNCWHQ4SDlSUkRyT0xqMWRhb284V05WakxEOGZsdWdKb3RJMjBvSWk2QTdqWUtnREtUbEZqR2RXQ1RyMXljaHllbm43Yk1zcEVIbi1CdF85bkRTLUdHVlRRV01XSUU?oc=5",
+   "date": "2026-12-14 19:57"
+  }
+ ],
+ "genere_le": "2026-12-14 23:25 UTC"
+}
