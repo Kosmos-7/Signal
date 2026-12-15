@@ -1,0 +1,67 @@
+{
+ "id": "hebdo-2026-51",
+ "type": "hebdo",
+ "date": "2026-12-15",
+ "titre": "L'analyse du portefeuille · Sem. 51 · 2026",
+ "chapeau": "Cette semaine du 8 au 15 décembre, le ton hawkish refait surface avec force. Le président de la Fed de St. Louis, Musalem, a déclaré lundi à CNBC anticiper \"quelques hausses de taux supplémentaires\" pour contenir une inflation qui refuse de se soumettre. Simultanément, la Bank…",
+ "sujet": null,
+ "photo": null,
+ "conviction": "neutre",
+ "sections": [
+  {
+   "titre": "Le raisonnement de la semaine",
+   "texte": "Cette semaine du 8 au 15 décembre, le ton hawkish refait surface avec force. Le président de la Fed de St. Louis, Musalem, a déclaré lundi à CNBC anticiper \"quelques hausses de taux supplémentaires\" pour contenir une inflation qui refuse de se soumettre. Simultanément, la Bank of England se prépare à relever ses taux en réponse aux pressions inflationnistes liées au conflit Iran, et l'Inde subit une hausse agressive de la RBI pour la même raison. Le message est cohérent sur trois continents : les banques centrales restent en mode restrictif.\n\nPour le portefeuille Signal, ce contexte de taux élevés pèse mécaniquement sur les valorisations des titres de croissance à longue duration, qui représentent l'essentiel du portefeuille. Le MSCI World cède 2.4% sur la semaine, le CAC40 recule de 1.6%. Signal affiche une performance nette de +16.13% depuis la création (brut +17.86%), avec un écart de +3.70 points de pourcentage sur le benchmark. La résistance relative tient, mais les deux lignes en stop-loss zone, NVDA (-18.4%) et ADBE (-17.3%), créent une pression latente réelle.\n\nMéthodologiquement, deux décisions délicates cette semaine. NVDA et ADBE franchissent tous les deux le seuil R06 (-15% après 90 jours), mais j'applique R7 sur les deux : les Death Cross sont frais (21j et 17j), pas des tendances baissières structurelles de 190 jours comme DDOG en novembre. Sur ADBE, la dégradation est plus rapide : le Golden Cross de novembre s'est retourné en Death Cross en moins de 3 semaines, signal_dynamics_warning à surveiller. Je fixe le seuil -25% absolu comme ligne rouge finale pour les deux. Sur l'achat PYPL, la zone Fibo 23.6% à DD-12.3% offre un setup d'entrée propre pour un titre en décote de régression sans signal baissier actif.\n\nLe biais à surveiller cette semaine : le biais de statu quo sur NVDA et ADBE. Conserver deux positions en stop-loss zone pour des raisons fiscales et de \"signal R7\" peut devenir une rationalisation si la dégradation s'accélère. L'argument du crédit d'impôt est légitime, mais la logique \"vendre en perte = bon pour le fisc\" ne doit pas masquer un refus de réalité sur des thèses qui s'affaiblissent.\n\nSemaine prochaine, la réunion de la Fed (si programmée) et les données PCE américaines seront les déclencheurs à surveiller. Sur le portefeuille, le compteur ADBE approche du -25% : si le Death Cross se confirme et que le cours continue de reculer, la vente deviendra mécanique. Vous suivrez également PYPL qui entre en portefeuille cette semaine : la thèse mean-reversion se joue sur les prochains 60 à 90 jours.",
+   "sources": []
+  },
+  {
+   "titre": "Le mot aux lecteurs",
+   "texte": "Semaine du 15 décembre 2026 : le portefeuille Signal résiste mieux que le marché (-2.4% pour le MSCI World cette semaine), mais deux positions majeures sont en zone de vigilance maximale. NVDA (-18.4% depuis l'achat il y a 347 jours) et ADBE (-17.3% depuis 106 jours) franchissent tous deux le seuil de stop-loss automatique de -15% après 90 jours. J'ai choisi de ne pas vendre cette semaine en appliquant la Règle 7 : les Death Cross sur ces deux titres sont frais (21 et 17 jours respectivement), pas des tendances baissières installées. Mais c'est un pari assumé avec une tolérance zéro supplémentaire : le seuil -25% absolu est la ligne rouge finale pour les deux. Je suis transparent sur le fait que c'est une décision à risque, pas une validation de thèse. Sur la concentration, le cluster infra-IA à 40% du capital m'a dissuadé de renforcer NVDA ou d'acheter AVGO/ANET. J'ouvre à la place une position sur PYPL (1200€, conviction modérée) : Golden Cross actif, décote régression de 40%, zone Fibo 23.6%, titre hors cluster IA. Performance cumulée nette : +16.13%, écart au benchmark : +3.70 points depuis le lancement.",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "titre": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "date": "2026-12-14",
+   "resume": "Le président de la Fed de St. Louis, Musalem, adopte un ton hawkish et anticipe plusieurs hausses de taux supplémentaires pour contenir l'inflation."
+  },
+  {
+   "titre": "India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5",
+   "date": "2026-12-14",
+   "resume": "L'inflation indienne reste au-dessus de la bande de tolérance de la banque centrale, justifiant une hausse de taux agressive de la RBI."
+  },
+  {
+   "titre": "Bank of England set to raise rates again to tackle Iran war inflation risks - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5",
+   "date": "2026-12-14",
+   "resume": "La Bank of England se prépare à relever ses taux pour faire face aux pressions inflationnistes liées au conflit avec l'Iran."
+  },
+  {
+   "titre": "Should you add gold to your portfolio in 2027?",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+   "date": "2026-12-14",
+   "resume": "Un dollar fort et des taux élevés pèsent sur l'or, et les analystes conseillent la prudence avant d'en ajouter en portefeuille en 2027."
+  },
+  {
+   "titre": "Trump says US and India are ‘very close’ to a trade deal",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20",
+   "date": "2026-12-14",
+   "resume": "Trump affirme que les États-Unis et l'Inde sont très proches d'un accord commercial, bien que des points restent à négocier."
+  },
+  {
+   "titre": "From ‘Sell America’ fears to a dollar rally: What has changed?",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
+   "date": "2026-12-14",
+   "resume": "Le dollar américain entre en 2027 en position de force, soutenu par le boom de l'IA, les taux élevés et l'appétit des investisseurs pour Wall Street."
+  }
+ ],
+ "genere_le": "2026-12-15"
+}
