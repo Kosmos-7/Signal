@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-16",
+ "type": "quotidien",
+ "date": "2026-12-16",
+ "titre": "Le S&P 500 au plus bas depuis avril, Starbucks retrouve le sourire",
+ "chapeau": "Wall Street recule sérieusement, le S&P 500 signe sa pire clôture depuis avril. Pendant ce temps, le patron de Starbucks assure que son plan de redressement porte ses fruits.",
+ "sujet": "marches",
+ "photo": {
+  "src": "actualites/photos/2026-12-16.jpg",
+  "v": "7d105746",
+  "legende": "The Tokyo Stock Exchange - main room 4",
+  "credit": "Kakidai",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Tokyo_Stock_Exchange_-_main_room_4.jpg",
+  "fichier": "The Tokyo Stock Exchange - main room 4.jpg",
+  "requete": "Tokyo Stock Exchange Arrows"
+ },
+ "marches": {
+  "ref": "2026-12-15",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 6893.4599609375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -1.3045897701549591,
+    "ref": "2026-12-15"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 23106.427734375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.8680099345739261,
+    "ref": "2026-12-15"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 4.8389997482299805,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": -0.020000457763671875,
+    "ref": "2026-12-15"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3711.5,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.5935576150288349,
+    "ref": "2026-12-15"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 81.9800033569336,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -3.302660371171219,
+    "ref": "2026-12-15"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.0743216276168823,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.3867557756100246,
+    "ref": "2026-12-15"
+   }
+  ],
+  "mouvement": {
+   "libelle": "TSMC",
+   "valeur": 2000.0,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": -2.4390243902439024,
+   "ref": "2026-12-15",
+   "ticker": "2330.TW",
+   "nom": "TSMC"
+  }
+ },
+ "marches_texte": "Le S&P 500 a cédé 1,30 % pour clore à 6 893,46 points, son plus bas depuis avril selon Reuters. Le Nasdaq a mieux résisté avec -0,87 % à 23 106,43 points. Côté matières premières, le Brent décroche de 3,30 % à 81,98 $, tandis que l'or progresse légèrement à 3 711,50 $. TSMC signe le plus fort recul du tableau avec -2,44 %.",
+ "sections": [
+  {
+   "titre": "Le S&P 500 touche son plus bas depuis avril",
+   "texte": "La séance du 15 décembre laisse des traces : selon Reuters, le S&P 500 a enregistré sa clôture la plus basse depuis le mois d'avril. Le repli de 1,30 % ramène l'indice à 6 893,46 points, loin de ses récents sommets. Le Nasdaq, moins touché à -0,87 %, amortit un peu le choc. Le Brent, lui, chute de 3,30 % à 81,98 $, accentuant la tonalité maussade de la journée.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "titre": "Starbucks : le patron voit le bout du tunnel",
+   "texte": "Brian Niccol, directeur général de Starbucks, affirme que sa stratégie de redressement commence à produire ses effets. Le dirigeant a déclaré que le plan de retournement « gagne en dynamisme », selon CNBC. Une note de relatif optimisme dans une journée dominée par les replis boursiers.",
+   "sources": [
+    0
+   ]
+  },
+  {
+   "titre": "UnitedHealth livre des prévisions 2027 en demi-teinte",
+   "texte": "Le géant américain de l'assurance santé UnitedHealth a publié ses perspectives pour 2027 à l'occasion d'une journée investisseurs. Les prévisions sont qualifiées de « mitigées » par CNBC, le groupe indiquant parallèlement des efforts de réduction de coûts. La publication anticipée de ce cadrage précède la présentation formelle prévue mercredi.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "titre": "G20 : des fractures visibles avec Washington",
+   "texte": "Selon Reuters, les dirigeants réunis au G20 ont affiché leur volonté de tracer leur propre voie, laissant apparaître des divergences avec l'administration Trump. La réunion a mis en lumière des tensions sur plusieurs dossiers, sans qu'un consensus global ne se dégage.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "titre": "Irak : Bagdad resserre l'étau sur une milice soutenue par Téhéran",
+   "texte": "Le Premier ministre irakien a intensifié ses opérations contre une puissante milice soutenue par l'Iran, selon Reuters. Cette escalade traduit une volonté affichée de Bagdad de reprendre le contrôle face à des groupes armés qui opèrent en marge des institutions officielles.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+   "resume": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+   "date": "2026-12-15 23:30"
+  },
+  {
+   "titre": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters",
+   "resume": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5",
+   "date": "2026-12-15 22:20"
+  },
+  {
+   "titre": "Iraq PM escalates crackdown on powerful Iran-backed militia - Reuters",
+   "resume": "Iraq PM escalates crackdown on powerful Iran-backed militia  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0ktSE5vWEtJNFFxN1dwTUFpZXVPLXZBMkkwRnQ3YzBGeTNOQ2tLLVMyeENONms0YUlBSVNyTnpjUWNZWG5XSWRrZG44MGVjUi1tZ2xITUxBd2ZPaC1TbVpmbE9wRWxvRjdXbFdybEZqWlVDNVFPZEZiTE9HQWNGMWJwSC1DM2NDX1lrbGFaTE8wRGd0RmpPLVJPV0VxSFJOd054NUdzU1VpNUpyaTJCcmg1VlB5NkY3NGg0?oc=5",
+   "date": "2026-12-15 22:13"
+  },
+  {
+   "titre": "World leaders chart own course, expose rifts with Trump at G20 - Reuters",
+   "resume": "World leaders chart own course, expose rifts with Trump at G20  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+   "date": "2026-12-15 21:52"
+  },
+  {
+   "titre": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
+   "resume": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+   "date": "2026-12-15 21:23"
+  }
+ ],
+ "genere_le": "2026-12-16 01:33 UTC"
+}
