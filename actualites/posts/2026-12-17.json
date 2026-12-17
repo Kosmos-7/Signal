@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-17",
+ "type": "quotidien",
+ "date": "2026-12-17",
+ "titre": "Le Sénat américain bannit les voitures connectées chinoises",
+ "chapeau": "Washington multiplie les signaux restrictifs envers Pékin : véhicules connectés interdits, garde-fous sur l'IA en discussion, et Trump qui garde la trêve commerciale en suspense.",
+ "sujet": "geopolitique",
+ "photo": {
+  "src": "actualites/photos/2026-12-17.jpg",
+  "v": "2720a363",
+  "legende": "G 531, DL 43 and 50 freight train parked in the Junee Railway Station…",
+  "credit": "Bidgee",
+  "licence": "CC BY-SA 3.0 au",
+  "page": "https://commons.wikimedia.org/wiki/File:G_531,_DL_43_and_50_freight_train_parked_in_the_Junee_Railway_Station_yard_(3).jpg",
+  "fichier": "G 531, DL 43 and 50 freight train parked in the Junee Railway Station yard (3).jpg",
+  "requete": "freight railway container yard"
+ },
+ "marches": {
+  "ref": "2026-12-17",
+  "lignes": [
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8032.64013671875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.24572649182030892,
+    "ref": "2026-12-17"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6013.72998046875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 1.0928361610079111,
+    "ref": "2026-12-17"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3696.39990234375,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 1.582935383717361,
+    "ref": "2026-12-17"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 86.55999755859375,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.4409343839317055,
+    "ref": "2026-12-17"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.0704345703125,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.5138031057749696,
+    "ref": "2026-12-17"
+   },
+   {
+    "cle": "bitcoin",
+    "libelle": "Bitcoin",
+    "valeur": 45717.5,
+    "dec": 0,
+    "unite": "$",
+    "type": "pct",
+    "variation": 3.930480471386989,
+    "ref": "2026-12-17"
+   }
+  ],
+  "mouvement": {
+   "libelle": "ASML HOLDING",
+   "valeur": 1284.4000244140625,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 4.763460392664152,
+   "ref": "2026-12-17",
+   "ticker": "ASML.AS",
+   "nom": "ASML HOLDING"
+  }
+ },
+ "marches_texte": "Les places européennes ont terminé dans le vert, l'Euro Stoxx 50 reprenant 1,09 % et le CAC 40 gagnant 0,25 % à 8 032 points. L'or a progressé de 1,58 % à 3 696 $ dans un contexte de tensions en mer au Moyen-Orient qui ont également soutenu le Brent, en hausse de 0,44 % à 86,56 $. Le bitcoin a signé la plus belle performance de la séance avec +3,93 %, tandis qu'ASML Holding a bondi de 4,76 % en tête de notre suivi.",
+ "sections": [
+  {
+   "titre": "Véhicules connectés : le Sénat américain coupe le câble avec Pékin",
+   "texte": "Le Sénat américain a adopté un texte interdisant les véhicules connectés et les technologies liées à la Chine et à d'autres adversaires étrangers. Le vote, intervenu dans la nuit du 16 au 17 décembre, marque une nouvelle étape dans le durcissement législatif envers les équipementiers et constructeurs chinois. Le texte devra encore franchir d'autres étapes avant d'entrer en vigueur.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "titre": "IA et commerce : Trump laisse les portes entrouvertes... et les incertitudes aussi",
+   "texte": "Donald Trump a déclaré à Reuters être ouvert à des garde-fous sur l'intelligence artificielle, à condition que la Chine en fasse autant. Il a par ailleurs entretenu le flou sur l'avenir de la trêve commerciale avec Pékin, la qualifiant d'incertaine. Un sondage CNBC publié le même jour révèle que l'implication du gouvernement dans la nomination de PDG suscite une opposition massive, notamment concernant les dossiers Nvidia et Intel, qui pourraient faire l'objet d'un examen accru par les démocrates au nouveau Congrès.",
+   "sources": [
+    1,
+    3
+   ]
+  },
+  {
+   "titre": "Attaques en mer Rouge : le brut monte, les tankers s'inquiètent",
+   "texte": "Des attaques contre des pétroliers au Moyen-Orient ont alimenté les craintes sur l'approvisionnement en pétrole, contribuant à la hausse du Brent en séance. Reuters signale que ces incidents prolongent un mouvement de hausse des prix du brut déjà engagé.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "titre": "Amazon joue ses 5 000 emplois new-yorkais au conseil municipal",
+   "texte": "Le conseil municipal de New York a voté sur un projet de loi relatif aux livraisons qu'Amazon combat depuis plusieurs mois. Le géant du commerce en ligne a menacé d'imposer une surcharge de 5 dollars par livraison et de déplacer ses opérations hors de la ville, ce qui entraînerait selon lui la suppression de 5 000 postes. L'issue du vote était attendue dans la journée du 17 décembre.",
+   "sources": [
+    0
+   ]
+  },
+  {
+   "titre": "Le budget de la défense américaine en suspens",
+   "texte": "La Chambre des représentants a rejeté le projet de loi annuel sur la politique de défense, soulevant la crainte que ce texte échoue pour la première fois de son histoire. Reuters rapporte que le vote a relancé les inquiétudes sur la capacité du Congrès à s'entendre sur les priorités militaires du pays.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "New York City Council votes on delivery bill Amazon has fought for months",
+   "resume": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "date": "2026-12-17 11:00"
+  },
+  {
+   "titre": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+   "resume": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+   "date": "2026-12-17 10:30"
+  },
+  {
+   "titre": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+   "resume": "Oil prices extend gains as Middle East tanker attacks fan supply concerns  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+   "date": "2026-12-17 09:43"
+  },
+  {
+   "titre": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+   "resume": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+   "date": "2026-12-17 07:23"
+  },
+  {
+   "titre": "US House rejects defense policy bill, raising concern it may fail for the first time - Reuters",
+   "resume": "US House rejects defense policy bill, raising concern it may fail for the first time  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUhxUVB0Snd2S2FWYk9wYTBnS1BrTWhRQkNhbW94OUN2NGJDWkwwWGdHRm9NV3U2YkhSeWg4ZWlleTMyRHJOOV9WclVZN1RNZkx0Ym9zakNJOEthY3d1Mng5U2V1NUE2QlRSZktXNzBwQ2o5LTg2ZFkwaUtOSUZISktVR3NkV0NGQWNjWmxZX0VHZ2hybFBWTUMwUzJhSGhwQ0NsRmpoWTJUQjgxczBPQ3ROSXU?oc=5",
+   "date": "2026-12-17 04:30"
+  },
+  {
+   "titre": "Senate passes bill banning Chinese automakers in U.S.",
+   "resume": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "date": "2026-12-16 23:54"
+  }
+ ],
+ "genere_le": "2026-12-17 11:55 UTC"
+}
