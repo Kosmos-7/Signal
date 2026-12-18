@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-18",
+ "type": "quotidien",
+ "date": "2026-12-18",
+ "titre": "Micron quadruple ses revenus, le pétrole souffre après les attaques de pétroliers",
+ "chapeau": "Les résultats de Micron impressionnent grâce à l'IA, tandis que le brut recule après un pic lié aux attaques de tankers en Méditerranée.",
+ "sujet": "resultats",
+ "photo": {
+  "src": "actualites/photos/2026-12-18.jpg",
+  "v": "b1ba2696",
+  "legende": "From-Industry-Associations-annual-meeting-in-the-Concert-Hall-35210687…",
+  "credit": "Unknown photographer",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:From-Industry-Associations-annual-meeting-in-the-Concert-Hall-352106872057.jpg",
+  "fichier": "From-Industry-Associations-annual-meeting-in-the-Concert-Hall-352106872057.jpg",
+  "requete": "annual general meeting hall"
+ },
+ "marches": {
+  "ref": "2026-12-18",
+  "lignes": [
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8116.990234375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.5268475008638479,
+    "ref": "2026-12-18"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6084.89013671875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.5554255092442755,
+    "ref": "2026-12-18"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3668.39990234375,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -1.7726180469508832,
+    "ref": "2026-12-18"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 87.06999969482422,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -2.8886949157907527,
+    "ref": "2026-12-18"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.0716965198516846,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.42439441245301357,
+    "ref": "2026-12-18"
+   },
+   {
+    "cle": "bitcoin",
+    "libelle": "Bitcoin",
+    "valeur": 44433.640625,
+    "dec": 0,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.7569250435949285,
+    "ref": "2026-12-18"
+   }
+  ],
+  "mouvement": {
+   "libelle": "TSMC",
+   "valeur": 2125.0,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 1.674641148325359,
+   "ref": "2026-12-18",
+   "ticker": "2330.TW",
+   "nom": "TSMC"
+  }
+ },
+ "marches_texte": "Le CAC 40 et l'Euro Stoxx 50 terminent dans le vert, à respectivement +0,53 % et +0,56 %, dans une ambiance plutôt apaisée. Le Brent, lui, prend la direction opposée et lâche 2,89 % à 87,07 $, après une tentative de rebond liée aux tensions en mer. L'or recule de 1,77 % à 3 668,40 $, et le bitcoin glisse légèrement à 44 434 $. TSMC signe le meilleur mouvement de notre liste avec +1,67 %.",
+ "sections": [
+  {
+   "titre": "Micron : quand l'IA transforme un fabricant de puces en machine à cash",
+   "texte": "Micron a publié des résultats qui ont fait lever un sourcil à Wall Street : ses revenus ont plus que quadruplé, portés par la demande en intelligence artificielle et par des hausses de prix sur les mémoires. Selon CNBC, la société est en pleine phase de croissance accélérée. La séance de jeudi a vu les marchés américains nettement progresser, Jim Cramer attribuant ce rebond non pas à de bonnes nouvelles, mais à l'absence de mauvaises : « les pires craintes de Wall Street ne se sont pas matérialisées », a-t-il résumé.",
+   "sources": [
+    3,
+    4
+   ]
+  },
+  {
+   "titre": "Pétrole : attaques de tankers en Méditerranée, puis retour au calme",
+   "texte": "Les prix du brut ont brièvement bondi après des attaques contre des pétroliers au Moyen-Orient, avant de reculer, le Brent terminant en nette baisse. Reuters rapporte que l'événement a provoqué de la volatilité sans ancrer de hausse durable. Dans ce contexte d'approvisionnement sous tension, des raffineurs chinois et indiens cherchent par ailleurs à assouplir les conditions de leurs contrats pétroliers avec des fournisseurs du Golfe, selon une information exclusive de Reuters.",
+   "sources": [
+    0,
+    2
+   ]
+  },
+  {
+   "titre": "Iran : une économie sous pression, mais qui tient",
+   "texte": "Reuters dresse un tableau sobre de l'économie iranienne : assiégée par les sanctions, elle résiste néanmoins à l'effondrement. L'article ne prédit pas d'issue, mais décrit une situation de tension structurelle persistante.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
+   "resume": "Oil prices pull back after gains on Middle East tanker attacks  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+   "date": "2026-12-18 10:10"
+  },
+  {
+   "titre": "Iran's economy is under siege, but resisting collapse - Reuters",
+   "resume": "Iran's economy is under siege, but resisting collapse  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
+   "date": "2026-12-18 09:40"
+  },
+  {
+   "titre": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts - Reuters",
+   "resume": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
+   "date": "2026-12-18 08:08"
+  },
+  {
+   "titre": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+   "resume": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+   "date": "2026-12-17 23:15"
+  },
+  {
+   "titre": "Micron beats on earnings as revenue more than quadruples",
+   "resume": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "date": "2026-12-17 21:12"
+  }
+ ],
+ "genere_le": "2026-12-18 11:37 UTC"
+}
