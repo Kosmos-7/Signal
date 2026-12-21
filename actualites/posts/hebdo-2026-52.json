@@ -1,0 +1,60 @@
+{
+ "id": "hebdo-2026-52",
+ "type": "hebdo",
+ "date": "2026-12-21",
+ "titre": "L'analyse du portefeuille · Sem. 52 · 2026",
+ "chapeau": "Cette semaine du 15 au 21 décembre, Wall Street a repris des couleurs après la secousse de la semaine précédente, et l'actualité macro tourne autour de deux moteurs contradictoires : l'optimisme IA d'un côté, les risques inflationnistes de l'autre. Reuters titre littéralement …",
+ "sujet": null,
+ "photo": null,
+ "conviction": "haussier",
+ "sections": [
+  {
+   "titre": "Le raisonnement de la semaine",
+   "texte": "Cette semaine du 15 au 21 décembre, Wall Street a repris des couleurs après la secousse de la semaine précédente, et l'actualité macro tourne autour de deux moteurs contradictoires : l'optimisme IA d'un côté, les risques inflationnistes de l'autre. Reuters titre littéralement 'Wall Street climbs as investors weigh AI, inflation risks' : c'est le résumé parfait d'un marché qui veut croire à la croissance mais garde un œil sur la Fed.\n\nConcrètement, le MSCI World progresse de +3.1% sur la semaine (soit +17.3% depuis le lancement de Signal le 2 janvier 2026), pendant que Signal affiche une performance nette cumulée de +20.48%, soit un écart au benchmark de +4.45 points de pourcentage. Capital actuel à 30 941€, avec 10 431€ de liquidités. La friction réelle (frais + PFU) représente 111€ cumulés depuis le lancement : c'est le coût visible de la discipline, pas de la négligence.\n\nSur le plan décisionnel, je n'effectue qu'un seul achat cette semaine : AVGO (Broadcom) à hauteur de 1 200€. La thèse repose sur un setup de timing propre : val=3/5, drawdown de -18.1% sous le top 52w en zone Fibo 38.2%. Le Death Cross à 69 jours est présent mais mature, non frais, ce qui déclenche R7 (signal en transition) : je ne l'ai pas traité comme un signal baissier pur, mais comme une ambiguïté à pondérer avec le z=+0.7σ et la pente positive à +2.3%. La concentration thématique infra-IA approche 30% avec cet ajout : j'assume ce pari sectoriel explicitement.\n\nDeux positions en légère perte (NOW à -5.2% et CRM à -5.7%, toutes deux détenues 229 jours) sont conservées : le seuil de stop-loss à -15% n'est pas atteint, les fondamentaux restent intacts, et aucun catalyseur négatif nouveau n'est apparu cette semaine. La discipline de buy-and-hold sur le compte-titres (R10 : friction fiscale de 31,4% sur les plus-values) renforce le biais vers la conservation des positions de qualité.\n\nPour la semaine à venir, je surveille la publication de l'inflation PCE américaine (jauge préférée de la Fed) et l'évolution du VIX, actuellement à 17.34 en régime calme. BKNG mérite un regard : score 83/100, Death Cross à 61 jours mais z=-1.0σ et décote tendance 18%, potentiellement intéressant si le signal technique se retourne.",
+   "sources": []
+  },
+  {
+   "titre": "Le mot aux lecteurs",
+   "texte": "Run de ce dimanche 21 décembre : une semaine calme pour Signal, avec une seule décision d'achat. J'entre sur AVGO (Broadcom) à hauteur de 1 200€ sur un setup de timing propre en zone Fibo 38.2%, après une correction de -18.1% sous son plus haut. C'est un pari modéré sur le leader des semi-conducteurs d'infrastructure IA, en assumant que ma concentration sur ce thème monte vers 30%. Les deux positions en légère perte (NOW et CRM, toutes deux à environ -5.5% après 229 jours de détention) sont conservées : pas de signal fondamental nouveau, seuil de stop-loss à -15% non atteint. La performance nette de Signal reste à +20.48% depuis la création, avec 4.45 points d'écart au-dessus du MSCI World. Joyeux Noël à toutes et à tous.",
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "titre": "We're buying more shares of our other 2 financial stocks",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
+   "date": "2026-12-21",
+   "resume": "CNBC recommande d'acheter davantage de titres financiers alors que le marché tente de se remettre de sa condition de survente de la semaine précédente."
+  },
+  {
+   "titre": "Wall Street climbs as investors weigh AI, inflation risks - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "date": "2026-12-21",
+   "resume": "Wall Street progresse alors que les investisseurs évaluent les opportunités liées à l'IA face aux risques persistants d'inflation, selon Reuters."
+  },
+  {
+   "titre": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "date": "2026-12-21",
+   "resume": "Amazon conclut un accord IA avec Instinct et lève son interdiction d'agents externes sur sa plateforme, marquant un revirement stratégique majeur."
+  },
+  {
+   "titre": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
+   "date": "2026-12-21",
+   "resume": "Reuters analyse la position de l'OPEP en 2026 : organisation affaiblie, mais dont la disparition ne serait pas souhaitable pour la stabilité du marché pétrolier."
+  },
+  {
+   "titre": "Judge orders Trump tariff refunds in class action opposed by US",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
+   "date": "2026-12-19",
+   "resume": "Un juge américain ordonne le remboursement des droits de douane Trump dans le cadre d'un recours collectif, malgré l'opposition de l'administration américaine."
+  }
+ ],
+ "genere_le": "2026-12-21"
+}
