@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-21",
+ "type": "quotidien",
+ "date": "2026-12-21",
+ "titre": "Le Sénat américain resserre l'étau sur les exportations de puces",
+ "chapeau": "Washington adopte un texte sur le contrôle des exportations, avec Nvidia dans le viseur. Les marchés européens terminent en hausse, le bitcoin morfle.",
+ "sujet": "geopolitique",
+ "photo": null,
+ "marches": {
+  "ref": "2026-12-21",
+  "lignes": [
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8220.5,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.8117172505170202,
+    "ref": "2026-12-21"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6172.97998046875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.8559654879055136,
+    "ref": "2026-12-21"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3657.89990234375,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.5437885894408098,
+    "ref": "2026-12-21"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 88.23999786376953,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -1.9773370869526414,
+    "ref": "2026-12-21"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.0705492496490479,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.23444924091725822,
+    "ref": "2026-12-21"
+   },
+   {
+    "cle": "bitcoin",
+    "libelle": "Bitcoin",
+    "valeur": 44937.078125,
+    "dec": 0,
+    "unite": "$",
+    "type": "pct",
+    "variation": -3.166055276001219,
+    "ref": "2026-12-21"
+   }
+  ],
+  "mouvement": {
+   "libelle": "TSMC",
+   "valeur": 2195.0,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 3.294117647058824,
+   "ref": "2026-12-21",
+   "ticker": "2330.TW",
+   "nom": "TSMC"
+  }
+ },
+ "marches_texte": "Le CAC 40 et l'Euro Stoxx 50 ont terminé dans le vert, à respectivement +0,81 % et +0,86 %. Le brent a reculé de près de 2 %, à 88,24 $. Le bitcoin a cédé 3,17 %, à 44 937 $, prolongeant une séquence difficile. Côté valeurs, TSMC signe le plus fort mouvement de la séance avec +3,29 %.",
+ "sections": [
+  {
+   "titre": "Le Sénat vote sur les exportations de puces : Nvidia dans le collimateur",
+   "texte": "Le Sénat américain a adopté une législation sur le contrôle des exportations, dans un contexte de préoccupations visant Nvidia. Selon Bloomberg, le secrétaire au Trésor Bessent et un représentant du directeur national du renseignement ont rencontré le conseil d'administration de Nvidia pour évoquer les enjeux de sécurité nationale, en lien avec des enquêtes en cours sur des transferts de puces vers la Chine. Ces discussions ont eu lieu parallèlement aux débats sur le retour du PDG de Nvidia. La dépêche Reuters confirme que l'adoption du texte au Sénat intervient précisément dans ce contexte.",
+   "sources": [
+    2,
+    7
+   ]
+  },
+  {
+   "titre": "Le budget de défense américain reste en suspens",
+   "texte": "Le projet de loi sur les dépenses de défense a achoppé au Sénat, le laissant entre les mains du Congrès à majorité démocrate. La situation reste ouverte à l'issue de ce vote.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "titre": "Satya Nadella et la cybermenace à l'ère de l'IA",
+   "texte": "Le PDG de Microsoft, Satya Nadella, a prévenu que l'intelligence artificielle pourrait rendre les cyberattaques plus rapides et plus fréquentes, laissant moins de temps aux entreprises pour réagir. Il a évoqué une sorte de « taxe permanente » que les entreprises auraient à supporter pour assurer leur sécurité face à cette évolution. Les marchés ont néanmoins terminé en hausse, les investisseurs pesant conjointement les risques liés à l'IA et à l'inflation.",
+   "sources": [
+    4,
+    1
+   ]
+  },
+  {
+   "titre": "Bitcoin : plus de 400 milliards de dollars de pertes latentes",
+   "texte": "Selon Bloomberg, les pertes latentes sur le bitcoin dépassent désormais les 400 milliards de dollars après un repli de près de 50 % sur l'année. Des acteurs du marché avertissent que la pression croissante sur les détenteurs pourrait déclencher une vague de capitulation, poussant le cours encore plus bas. La clôture du 21 décembre à 44 937 $ (-3,17 %) s'inscrit dans cette dynamique.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "titre": "Un juge ordonne le remboursement accéléré des droits de douane Trump",
+   "texte": "Un juge américain a ordonné à l'administration Trump d'accélérer le remboursement des droits de douane pour les importateurs, en élargissant la couverture d'une action collective malgré les débats juridiques en cours. L'administration américaine s'était opposée à cette décision.",
+   "sources": [
+    8
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Stocks post gains as investors weigh AI, inflation risks - Reuters",
+   "resume": "Stocks post gains as investors weigh AI, inflation risks  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "date": "2026-12-21 12:36"
+  },
+  {
+   "titre": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+   "resume": "US Senate passes export-control legislation amid Nvidia concerns  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "date": "2026-12-21 11:24"
+  },
+  {
+   "titre": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
+   "resume": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+   "date": "2026-12-21 11:15"
+  },
+  {
+   "titre": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+   "resume": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+   "date": "2026-12-21 10:55"
+  },
+  {
+   "titre": "Bitcoin paper losses top $400 billion after painful rout",
+   "resume": "Some market participants warn that growing pressure on these investors could trigger a wave of capitulation, pushing Bitcoin even lower after this year’s decline of almost 50%",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout",
+   "date": "2026-12-19 11:43"
+  },
+  {
+   "titre": "Bessent spoke to Nvidia board on security, company tells Senator",
+   "resume": "Treasury official and DNI aide pressed Nvidia board on national security stakes amid talks over CEO’s return and ongoing probes into chip transfers to China",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
+   "date": "2026-12-19 08:34"
+  },
+  {
+   "titre": "Judge orders Trump tariff refunds in class action opposed by US",
+   "resume": "US Judge orders Trump administration to speed up tariff refunds for importers, expanding class-action coverage despite ongoing legal debates.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
+   "date": "2026-12-19 07:12"
+  }
+ ],
+ "genere_le": "2026-12-21 13:31 UTC"
+}
