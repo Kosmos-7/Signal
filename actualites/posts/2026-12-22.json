@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-22",
+ "type": "quotidien",
+ "date": "2026-12-22",
+ "titre": "Les géants de l'IA font leur lobbying avant que le vent tourne à Washington",
+ "chapeau": "Les grandes firmes d'IA cherchent à peser sur la réglementation américaine avant le changement de majorité au Congrès. Pendant ce temps, les marchés européens reprennent des couleurs.",
+ "sujet": "tech",
+ "photo": {
+  "src": "actualites/photos/2026-12-22.jpg",
+  "v": "da92bc5e",
+  "legende": "Schmid Electronics Tech Line DPC 500 - boards-4341",
+  "credit": "Raimond Spekking",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Schmid_Electronics_Tech_Line_DPC_500_(2)_-_boards-4341.jpg",
+  "fichier": "Schmid Electronics Tech Line DPC 500 (2) - boards-4341.jpg",
+  "requete": "electronics assembly line"
+ },
+ "marches": {
+  "ref": "2026-12-22",
+  "lignes": [
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8271.5,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.6074325589980707,
+    "ref": "2026-12-22"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6170.06982421875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.15924748252486562,
+    "ref": "2026-12-22"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3596.5,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -1.0836355070818176,
+    "ref": "2026-12-22"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 90.20999908447266,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.4414540593582215,
+    "ref": "2026-12-22"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.0694043636322021,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.1261899648953938,
+    "ref": "2026-12-22"
+   },
+   {
+    "cle": "bitcoin",
+    "libelle": "Bitcoin",
+    "valeur": 45207.12890625,
+    "dec": 0,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.49530279039936315,
+    "ref": "2026-12-22"
+   }
+  ],
+  "mouvement": {
+   "libelle": "ASML HOLDING",
+   "valeur": 1253.199951171875,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": -3.2576866177901698,
+   "ref": "2026-12-22",
+   "ticker": "ASML.AS",
+   "nom": "ASML HOLDING"
+  }
+ },
+ "marches_texte": "Le CAC 40 termine en hausse à 8 271,50 points (+0,61 %), tandis que l'Euro Stoxx 50 progresse plus modestement à 6 170,07 points (+0,16 %). La séance est moins clémente pour l'or, qui recule de 1,08 % à 3 596,50 dollars, et pour le Brent, qui cède 0,44 % à 90,21 dollars. ASML Holding signe le plus fort mouvement de notre liste avec un repli de 3,26 % à 1 253,20 euros, dans un contexte où les restrictions américaines sur les puces continuent de peser sur le secteur.",
+ "sections": [
+  {
+   "titre": "L'IA fait ses valises avant le déménagement à Capitol Hill",
+   "texte": "Les grands noms de l'intelligence artificielle multiplient les démarches pour influencer la réglementation américaine avant que les démocrates reprennent le contrôle du Congrès, selon Reuters. L'enjeu : faire entendre leur voix pendant que la fenêtre législative est encore entrouverte. Le timing n'est pas anodin : chaque changement de majorité redistribue les cartes sur les questions de gouvernance technologique. Le lobbying, lui, ne connaît pas de trêve des confiseurs.",
+   "sources": [
+    0
+   ]
+  },
+  {
+   "titre": "Le Congrès ferme la porte aux paris sur la guerre et le terrorisme",
+   "texte": "Le Congrès américain a adopté un texte interdisant les contrats de marchés prédictifs portant sur le terrorisme, les décès, la guerre et les opérations militaires. Le projet a été voté à la Chambre des représentants par appel vocal, malgré les demandes de l'American Gaming Association de voter contre. Une ligne a donc été tracée autour de certains sujets jugés trop sensibles pour être transformés en produits financiers spéculatifs.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "titre": "Iran et Gaza à l'agenda d'une première rencontre",
+   "texte": "Donald Trump doit rencontrer pour la première fois Gadi Eisenkot, figure politique israélienne, avec l'Iran et Gaza comme sujets principaux, selon Reuters. Cette rencontre s'inscrit dans un contexte diplomatique sous haute tension.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "titre": "Wall Street rebondit, l'Europe suit dans la foulée",
+   "texte": "Selon Reuters, les marchés européens progressent tandis que Wall Street s'annonce plus hésitante, les restrictions américaines sur les puces continuant de peser sur certains secteurs. Du côté américain, Jim Cramer expliquait sur CNBC que le récent rebond de Wall Street tenait à des conditions de marché très survendues et à des développements fondamentaux jugés encourageants. Un rebond qui, si les dépêches du jour sont exactes, pourrait marquer une quatrième séance consécutive de hausse pour Wall Street.",
+   "sources": [
+    2,
+    3,
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "AI giants seek to shape US rules ahead of Democratic takeover of Congress - Reuters",
+   "resume": "AI giants seek to shape US rules ahead of Democratic takeover of Congress  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
+   "date": "2026-12-22 11:10"
+  },
+  {
+   "titre": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
+   "resume": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+   "date": "2026-12-22 10:24"
+  },
+  {
+   "titre": "European shares rise and Wall Street looks weaker on US chip curbs - Reuters",
+   "resume": "European shares rise and Wall Street looks weaker on US chip curbs  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+   "date": "2026-12-22 10:18"
+  },
+  {
+   "titre": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "resume": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "date": "2026-12-21 23:25"
+  },
+  {
+   "titre": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "resume": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "date": "2026-12-21 21:13"
+  },
+  {
+   "titre": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "resume": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "date": "2026-12-21 20:03"
+  }
+ ],
+ "genere_le": "2026-12-22 12:58 UTC"
+}

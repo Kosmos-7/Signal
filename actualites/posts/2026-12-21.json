@@ -5,7 +5,16 @@
  "titre": "Le Sénat américain resserre l'étau sur les exportations de puces",
  "chapeau": "Washington adopte un texte sur le contrôle des exportations, avec Nvidia dans le viseur. Les marchés européens terminent en hausse, le bitcoin morfle.",
  "sujet": "geopolitique",
- "photo": null,
+ "photo": {
+  "src": "actualites/photos/2026-12-21.jpg",
+  "v": "118ad9d6",
+  "legende": "Port cranes, Container-Terminal Bremerhaven",
+  "credit": "Olga Ernst",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_cranes,_Container-Terminal_Bremerhaven.jpg",
+  "fichier": "Port cranes, Container-Terminal Bremerhaven.jpg",
+  "requete": "container port cranes"
+ },
  "marches": {
   "ref": "2026-12-21",
   "lignes": [
