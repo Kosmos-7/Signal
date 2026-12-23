@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-23",
+ "type": "quotidien",
+ "date": "2026-12-23",
+ "titre": "Données d'inflation américaines en ligne de mire, le Brent dévisse de plus de 5 %",
+ "chapeau": "Les marchés européens terminent dans le vert avant les derniers chiffres d'inflation américains de l'année, pendant que le pétrole encaisse une sévère correction.",
+ "sujet": "marches",
+ "photo": {
+  "src": "actualites/photos/2026-12-23.jpg",
+  "v": "0af4ef49",
+  "legende": "No Known Restrictions Trading Floor, New York Stock Exchange",
+  "credit": "Carol M. Highsmith",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:No_Known_Restrictions_Trading_Floor,_New_York_Stock_Exchange_(Highsmith_LOC)_(6718386525).jpg",
+  "fichier": "No Known Restrictions Trading Floor, New York Stock Exchange (Highsmith LOC) (6718386525).jpg",
+  "requete": "New York Stock Exchange trading floor"
+ },
+ "marches": {
+  "ref": "2026-12-23",
+  "lignes": [
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8354.51953125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 1.617210941554319,
+    "ref": "2026-12-23"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6244.27978515625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 1.3639038405505552,
+    "ref": "2026-12-23"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3612.800048828125,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.15246860326428188,
+    "ref": "2026-12-23"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 89.0199966430664,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -5.197023219927815,
+    "ref": "2026-12-23"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.0679197311401367,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.2562969450459668,
+    "ref": "2026-12-23"
+   },
+   {
+    "cle": "bitcoin",
+    "libelle": "Bitcoin",
+    "valeur": 47278.08984375,
+    "dec": 0,
+    "unite": "$",
+    "type": "pct",
+    "variation": -1.4701499481307914,
+    "ref": "2026-12-23"
+   }
+  ],
+  "mouvement": {
+   "libelle": "TSMC",
+   "valeur": 2065.0,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": -3.7296037296037294,
+   "ref": "2026-12-23",
+   "ticker": "2330.TW",
+   "nom": "TSMC"
+  }
+ },
+ "marches_texte": "Le CAC 40 reprend de la couleur et clôture en hausse de 1,62 % à 8 354,52 points, dans le sillage d'un Euro Stoxx 50 également bien orienté (+1,36 %). Le vrai coup de théâtre vient du Brent, qui plonge de 5,20 % à 89,02 dollars. Le dollar, lui, campe près d'un sommet de vingt et un mois face à l'euro, qui s'échange à 1,0679 dollar (-0,26 %).",
+ "sections": [
+  {
+   "titre": "Le dollar joue les prolongations au sommet avant l'inflation américaine",
+   "texte": "Le billet vert se maintient près de son plus haut niveau en vingt et un mois, à l'approche de la dernière publication de données d'inflation américaines de l'année. Les investisseurs retiennent leur souffle avant ce chiffre qui pourrait donner le ton pour les premières semaines de 2027. L'euro en fait les frais, cédant 0,26 % face au dollar.",
+   "sources": [
+    0
+   ]
+  },
+  {
+   "titre": "Russie : attaque massive sur l'Ukraine avant une trêve de Noël",
+   "texte": "La Russie a lancé une attaque de missiles de grande ampleur contre l'Ukraine dans les heures précédant une trêve annoncée pour Noël. Les faits sont rapportés par Reuters en date du 23 décembre.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "titre": "Johnson & Johnson en tête de la course contre le myélome multiple",
+   "texte": "Johnson & Johnson développe le ramantamig, un médicament expérimental dit « trispécifique », premier de sa catégorie à entrer en phase avancée de développement clinique dans le myélome multiple, un cancer du sang. Cette nouvelle classe thérapeutique pourrait selon CNBC transformer la prise en charge de cette maladie. La course est lancée, et Johnson & Johnson s'y positionne en leader.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "titre": "L'IA prend la parole : OpenAI, Anthropic et Meta misent sur la voix",
+   "texte": "OpenAI, Anthropic et Meta cherchent à convaincre utilisateurs et entreprises que leurs nouvelles capacités vocales valent le coup de mettre la main au portefeuille. L'intelligence artificielle entre, selon CNBC, dans ce que les acteurs du secteur appellent déjà son « ère vocale ». La bataille pour la monétisation de la voix s'annonce aussi animée que celle du texte.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
+   "resume": "Dollar sits near 21-month high before last US inflation data of the year  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+   "date": "2026-12-23 12:21"
+  },
+  {
+   "titre": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - Reuters",
+   "resume": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+   "date": "2026-12-23 12:04"
+  },
+  {
+   "titre": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "resume": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+   "date": "2026-12-23 12:00"
+  },
+  {
+   "titre": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "resume": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "date": "2026-12-23 12:00"
+  }
+ ],
+ "genere_le": "2026-12-23 12:41 UTC"
+}
