@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-24",
+ "type": "quotidien",
+ "date": "2026-12-24",
+ "titre": "Le pétrole décroche, l'or brille : marchés en demi-teinte pour le réveillon",
+ "chapeau": "Le Brent recule de 3 % malgré un apaisement côté Iran, l'or et le bitcoin tirent leur épingle du jeu. Les marchés font leur valise pour les fêtes.",
+ "sujet": "marches",
+ "photo": {
+  "src": "actualites/photos/2026-12-24.jpg",
+  "v": "6f8ef69c",
+  "legende": "Paternoster Square",
+  "credit": "gren",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Paternoster_Square.jpg",
+  "fichier": "Paternoster Square.jpg",
+  "requete": "London Stock Exchange Paternoster Square"
+ },
+ "marches": {
+  "ref": "2026-12-24",
+  "lignes": [
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8385.4599609375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.3564075521235088,
+    "ref": "2026-12-24"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6241.5,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.0,
+    "ref": "2026-12-24"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3653.5,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.9644586691509378,
+    "ref": "2026-12-24"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 87.91000366210938,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -3.022612043737597,
+    "ref": "2026-12-24"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.0697474479675293,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.05135714399480615,
+    "ref": "2026-12-24"
+   },
+   {
+    "cle": "bitcoin",
+    "libelle": "Bitcoin",
+    "valeur": 48430.55078125,
+    "dec": 0,
+    "unite": "$",
+    "type": "pct",
+    "variation": 3.0463885826836115,
+    "ref": "2026-12-24"
+   }
+  ],
+  "mouvement": {
+   "libelle": "TSMC",
+   "valeur": 2120.0,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 2.663438256658596,
+   "ref": "2026-12-24",
+   "ticker": "2330.TW",
+   "nom": "TSMC"
+  }
+ },
+ "marches_texte": "La séance du 24 décembre s'est jouée en ordre dispersé : le CAC 40 grignote +0,36 % à 8 385 points, l'Euro Stoxx 50 finit pile à l'équilibre. Le vrai mouvement est ailleurs : le Brent lâche 3,02 % à 87,91 $, tandis que l'or progresse de +0,96 % à 3 653,50 $ et le bitcoin bondit de +3,05 % à 48 431 $. TSMC signe la plus forte hausse de notre suivi avec +2,66 %.",
+ "sections": [
+  {
+   "titre": "Pétrole : Trump calme le jeu, les cours soufflent",
+   "texte": "Le baril de Brent recule de 3,02 % en cette veille de Noël, selon nos relevés. Reuters rapporte que le pétrole s'est stabilisé après que Donald Trump a contribué à apaiser les craintes autour de l'Iran, dans un contexte marqué par des attaques de pétroliers. La détente géopolitique sur ce front a pesé sur les prix, les opérateurs révisant à la baisse leurs primes de risque. Les volumes restent néanmoins limités, les marchés tournant au ralenti pour les fêtes.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "titre": "Liban : le Hezbollah suspend ses manifestations pour Noël",
+   "texte": "Le Hezbollah a annoncé la suspension de ses protestations au Liban pour la période des fêtes de Noël, selon Reuters. Cette pause dans les tensions locales intervient dans un calendrier de fin d'année où les marchés régionaux et internationaux fonctionnent déjà en mode réduit.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "titre": "Golden State Warriors : un bout de franchise à 700 millions de dollars",
+   "texte": "Une participation de 7 % dans la Golden State Group, société mère des Golden State Warriors (NBA) et des Valkyries (WNBA), est en cours de cession pour environ 700 millions de dollars, selon CNBC. Cela valorise l'ensemble à quelque 11 milliards de dollars. La transaction illustre l'appétit persistant des investisseurs pour les franchises sportives américaines, dont les valorisations continuent de grimper.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
+   "resume": "Oil steadies as Trump eases Iran fears amid tanker attacks  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "date": "2026-12-24 11:08"
+  },
+  {
+   "titre": "Hezbollah suspends Lebanon protests for Christmas holiday - Reuters",
+   "resume": "Hezbollah suspends Lebanon protests for Christmas holiday  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
+   "date": "2026-12-24 08:45"
+  },
+  {
+   "titre": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "resume": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "date": "2026-12-23 20:04"
+  }
+ ],
+ "genere_le": "2026-12-24 12:47 UTC"
+}
