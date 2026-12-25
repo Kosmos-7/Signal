@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-25",
+ "type": "quotidien",
+ "date": "2026-12-25",
+ "titre": "Un cheikh se déleste, un crypto-deal Trump sous surveillance",
+ "chapeau": "Un investisseur émirati lié à Trump cède sa participation dans une banque crypto. Wall Street finit 2026 sur une note festive.",
+ "sujet": "marches",
+ "photo": {
+  "src": "actualites/photos/2026-12-25.jpg",
+  "v": "2957d435",
+  "legende": "The Stock Exchange in Amsterdam",
+  "credit": "Berckheyde, Job Andriaensz.",
+  "licence": "PDM-owner",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Stock_Exchange_in_Amsterdam_(SM_536).png",
+  "fichier": "The Stock Exchange in Amsterdam (SM 536).png",
+  "requete": "Frankfurt Boerse trading hall"
+ },
+ "marches": {
+  "ref": "2026-12-24",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7430.93017578125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.7114001711992785,
+    "ref": "2026-12-24"
+   },
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8382.2001953125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.3173949792758855,
+    "ref": "2026-12-24"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 25187.150390625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.6320256502857471,
+    "ref": "2026-12-24"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 5.0279998779296875,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": 0.0,
+    "ref": "2026-12-24"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3646.699951171875,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.776539345528265,
+    "ref": "2026-12-24"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 90.80000305175781,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.16547327452176996,
+    "ref": "2026-12-24"
+   }
+  ],
+  "mouvement": {
+   "libelle": "TSMC",
+   "valeur": 2120.0,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 2.663438256658596,
+   "ref": "2026-12-24",
+   "ticker": "2330.TW",
+   "nom": "TSMC"
+  }
+ },
+ "marches_texte": "Le réveillon de Noël n'a pas refroidi Wall Street : le S&P 500 a gagné 0,71 % à 7 430,93 points, le Nasdaq 0,63 % à 25 187,15 points. Le CAC 40 a suivi, plus modestement, à +0,32 %. Côté matières premières, l'or poursuit son éclat à 3 646,70 $ (+0,78 %), tandis que le Brent se stabilise à 90,80 $ (+0,17 %). TSMC signe la plus belle performance du tableau avec +2,66 %.",
+ "sections": [
+  {
+   "titre": "Le 'cheikh espion' lâche sa part dans le projet de banque crypto de Trump",
+   "texte": "Un investisseur émirati surnommé le « Spy Sheikh » a cédé sa participation de 49 % dans la banque crypto envisagée par la famille Trump, selon une source citée par CNBC. Ce retrait intervient alors que des élus démocrates se préparent à enquêter sur l'investissement des Émirats arabes unis dans World Liberty Financial, l'entité financière associée à Trump, et sur les décisions de politique américaine qui auraient pu en découler. L'affaire illustre la surveillance politique croissante qui entoure les projets crypto liés à l'ancien et futur président.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "titre": "Trêve de Noël en Ukraine : Moscou et Kyiv s'accusent mutuellement de violations",
+   "texte": "Une trêve de Noël a été annoncée entre l'Ukraine et la Russie, mais les deux parties se rejettent aussitôt la responsabilité des violations constatées, selon Reuters. La situation reste tendue sur le terrain malgré la pause officiellement proclamée.",
+   "sources": [
+    0
+   ]
+  },
+  {
+   "titre": "Eneos contraint d'arrêter une unité de raffinage au Japon",
+   "texte": "Le groupe pétrolier japonais Eneos a procédé à l'arrêt non planifié de son unité de distillation de brut sur le site de Negishi, selon Reuters. Aucune précision sur la durée ou les causes n'était disponible au moment de la dépêche.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+   "resume": "Ukraine and Russia trade blame over violations as Christmas truce begins  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+   "date": "2026-12-25 08:39"
+  },
+  {
+   "titre": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
+   "resume": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
+   "date": "2026-12-25 07:12"
+  },
+  {
+   "titre": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "resume": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "date": "2026-12-24 21:23"
+  }
+ ],
+ "genere_le": "2026-12-25 12:37 UTC"
+}
