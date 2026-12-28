@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26",
-  "week": "Sem. 52 · 2026",
+  "updated_at": "2026-12-28",
+  "week": "Sem. 53 · 2026",
   "injections": [
     {
       "date": "2026-05-05",
@@ -16,33 +16,33 @@
     }
   ],
   "capital_initial": 30000.0,
-  "capital_actuel": 31233.61,
-  "performance": 21.62,
-  "performance_brute": 22.05,
+  "capital_actuel": 31277.97,
+  "performance": 21.79,
+  "performance_brute": 22.23,
   "total_frais_payes": 53.13,
   "total_impots_payes": 58.9,
   "total_pertes_reportables": 3829.51,
   "total_investi": 16980.05,
-  "valeur_positions": 21905.74,
-  "plus_value_latente_totale": 4925.69,
+  "valeur_positions": 21950.1,
+  "plus_value_latente_totale": 4970.05,
   "total_resultat_realise": -3692.08,
   "ecart_tresorerie": -0.0,
   "pfu_rate": 0.314,
-  "capital_post_liquidation": 30878.14,
-  "performance_post_liquidation": 20.23,
-  "frais_si_liquidation": 16.43,
-  "pfu_latent_si_liquidation": 339.04,
-  "pertes_si_liquidation": 95.22,
-  "plus_value_nette_si_liquidation": 4909.26,
+  "capital_post_liquidation": 30908.55,
+  "performance_post_liquidation": 20.35,
+  "frais_si_liquidation": 16.46,
+  "pfu_latent_si_liquidation": 352.96,
+  "pertes_si_liquidation": 116.28,
+  "plus_value_nette_si_liquidation": 4953.59,
   "pertes_imputees_si_liquidation": 3829.51,
-  "last_known_vix": 14.82,
+  "last_known_vix": 15.69,
   "last_known_vix_source": "live",
-  "last_known_vix_updated_at": "2026-12-26",
-  "benchmark_cac40": 2.28,
-  "benchmark_msci": 17.89,
-  "vs_benchmark": 3.73,
+  "last_known_vix_updated_at": "2026-12-28",
+  "benchmark_cac40": 2.51,
+  "benchmark_msci": 18.87,
+  "vs_benchmark": 2.92,
   "mode_panique": false,
-  "perf_cac_semaine": 0.07,
+  "perf_cac_semaine": 3.03,
   "positions": [
     {
       "ticker": "ASML.AS",
@@ -52,31 +52,14 @@
       "currency": "EUR",
       "date_achat": "2026-01-02",
       "prix_achat": 650.0,
-      "prix_actuel": 1271.8,
+      "prix_actuel": 1298.0,
       "quantite": 3,
       "montant_investi": 1951.46,
-      "valeur_actuelle": 3815.4,
-      "performance": 95.52,
+      "valeur_actuelle": 3894.0,
+      "performance": 99.54,
       "score_entree": 88,
-      "poids": 12.2,
-      "plus_value_latente_eur": 1863.94
-    },
-    {
-      "ticker": "AMD",
-      "nom": "Advanced Micro Devices",
-      "market": "NMS",
-      "sector": "Technologie",
-      "currency": "USD",
-      "date_achat": "2026-05-05",
-      "prix_achat": 341.54,
-      "prix_actuel": 481.1,
-      "quantite": 3,
-      "montant_investi": 876.48,
-      "valeur_actuelle": 1352.04,
-      "performance": 54.26,
-      "score_entree": 85,
-      "poids": 4.3,
-      "plus_value_latente_eur": 475.56
+      "poids": 12.4,
+      "plus_value_latente_eur": 1942.54
     },
     {
       "ticker": "LLY",
@@ -86,14 +69,31 @@
       "currency": "USD",
       "date_achat": "2026-05-05",
       "prix_achat": 967.93,
-      "prix_actuel": 1349.8101,
+      "prix_actuel": 1348.97,
       "quantite": 1,
       "montant_investi": 828.41,
-      "valeur_actuelle": 1264.46,
-      "performance": 52.64,
+      "valeur_actuelle": 1264.03,
+      "performance": 52.59,
       "score_entree": 89,
       "poids": 4.0,
-      "plus_value_latente_eur": 436.05
+      "plus_value_latente_eur": 435.62
+    },
+    {
+      "ticker": "AMD",
+      "nom": "Advanced Micro Devices",
+      "market": "NMS",
+      "sector": "Technologie",
+      "currency": "USD",
+      "date_achat": "2026-05-05",
+      "prix_achat": 341.54,
+      "prix_actuel": 474.895,
+      "quantite": 3,
+      "montant_investi": 876.48,
+      "valeur_actuelle": 1334.97,
+      "performance": 52.31,
+      "score_entree": 85,
+      "poids": 4.3,
+      "plus_value_latente_eur": 458.49
     },
     {
       "ticker": "V",
@@ -103,14 +103,14 @@
       "currency": "USD",
       "date_achat": "2026-04-30",
       "prix_achat": 330.69,
-      "prix_actuel": 447.41,
+      "prix_actuel": 447.205,
       "quantite": 2,
       "montant_investi": 569.91,
-      "valeur_actuelle": 838.24,
-      "performance": 47.08,
+      "valeur_actuelle": 838.09,
+      "performance": 47.06,
       "score_entree": 93,
       "poids": 2.7,
-      "plus_value_latente_eur": 268.33
+      "plus_value_latente_eur": 268.18
     },
     {
       "ticker": "ANET",
@@ -120,15 +120,15 @@
       "currency": "USD",
       "date_achat": "2026-11-23",
       "prix_achat": 179.51,
-      "prix_actuel": 234.54,
+      "prix_actuel": 234.82,
       "quantite": 4,
       "montant_investi": 658.89,
       "frais_achat_eur": 0.4938,
-      "valeur_actuelle": 878.84,
-      "performance": 33.38,
+      "valeur_actuelle": 880.13,
+      "performance": 33.58,
       "score_entree": 84,
       "raison_achat": "Je mobilise le produit de la vente ADYEN.AS (environ 823€ libérés) pour ouvrir une position sur ANET. Score 84/100, Golden Cross actif depuis 155 jours, z=+0.7sigma (légère surcote régression, acceptable), spread +7.8%, pente +0.7%, consensus +40%. Le timing est 'acceptable' selon la fiche (val=3/5, DD-17.5% sous top 52w en zone Fibo 23.6%): pas une entrée parfaite, mais propre. La thèse: ANET est un acteur de premier plan de l'infrastructure réseau IA (thème infra-ia), titre non détenu en portefeuille, qui ouvre une nouvelle ligne (je passe à 17/20). Le VIX à 27 et les futures Nasdaq en hausse ce lundi indiquent une normalisation possible après le spike de vendredi, ce qui rend l'entrée moins risquée qu'en plein stress. J'engage environ 820€ soit 2.6% du capital, conviction modérée compte tenu du Golden Cross non frais (155j, signal mature) et de la légère surcote régression. Je n'engage PAS toute la liquidité disponible: je conserve environ 2300€ de réserve pour optionalité, notamment si ADBE déclenche un stop-loss à J+90 dans 6 jours. Montant 820€, poids portefeuille 2.6%.",
-      "plus_value_latente_eur": 219.95,
+      "plus_value_latente_eur": 221.24,
       "poids": 2.8
     },
     {
@@ -139,14 +139,14 @@
       "currency": "USD",
       "date_achat": "2026-05-05",
       "prix_achat": 610.41,
-      "prix_actuel": 736.89,
+      "prix_actuel": 730.58,
       "quantite": 2,
       "montant_investi": 1044.92,
-      "valeur_actuelle": 1380.59,
-      "performance": 32.12,
+      "valeur_actuelle": 1369.15,
+      "performance": 31.03,
       "score_entree": 84,
       "poids": 4.4,
-      "plus_value_latente_eur": 335.67
+      "plus_value_latente_eur": 324.23
     },
     {
       "ticker": "DB1.DE",
@@ -156,14 +156,14 @@
       "currency": "EUR",
       "date_achat": "2026-05-05",
       "prix_achat": 261.9,
-      "prix_actuel": 324.7,
+      "prix_actuel": 327.0,
       "quantite": 4,
       "montant_investi": 1048.39,
-      "valeur_actuelle": 1298.8,
-      "performance": 23.89,
+      "valeur_actuelle": 1308.0,
+      "performance": 24.76,
       "score_entree": 84,
       "poids": 4.2,
-      "plus_value_latente_eur": 250.41
+      "plus_value_latente_eur": 259.61
     },
     {
       "ticker": "LSEG.L",
@@ -176,12 +176,12 @@
       "prix_actuel": 109.55,
       "quantite": 14,
       "montant_investi": 1492.64,
-      "valeur_actuelle": 1832.16,
-      "performance": 22.75,
+      "valeur_actuelle": 1835.23,
+      "performance": 22.95,
       "score_entree": 83,
       "raison_achat": "Score 83/100 avec Golden Cross frais (9j), fenêtre signal optimale, et prix sous régression (-1.1σ), offrant un point d'entrée encore favorable avant retour à la moyenne. Secteur financier infrastructure de marché défensif, non représenté dans le portefeuille. Les liquidités disponibles (3173€) permettent une entrée initiale mesurée.",
       "poids": 5.9,
-      "plus_value_latente_eur": 339.52
+      "plus_value_latente_eur": 342.59
     },
     {
       "ticker": "SPGI",
@@ -191,16 +191,16 @@
       "currency": "USD",
       "date_achat": "2026-07-31",
       "prix_achat": 413.89,
-      "prix_actuel": 470.15,
+      "prix_actuel": 471.01,
       "quantite": 3,
       "montant_investi": 1078.08,
       "frais_achat_eur": 0.808,
-      "valeur_actuelle": 1321.26,
-      "performance": 22.56,
+      "valeur_actuelle": 1324.05,
+      "performance": 22.82,
       "score_entree": 77,
       "raison_achat": "SPGI affiche un Golden Cross frais à J+1 avec confirmation volume : c'est la fenêtre signal optimale selon la méthodologie (cross récent, momentum naissant). Score 77/100, z=-1.4σ sous sa droite de régression (décote de 35% sur tendance) et val=4/5 avec DD-21.8% : le timing d'entrée est propre, on est dans une zone Fibo acceptable, pas au top 52w. Secteur Finance (hors cluster Tech&IA saturé à 62%), pas de restriction sectorielle. Consensus +25% d'upside analystes. Le contexte macro de taux stables (Fed hold cette semaine) est favorable aux plateformes de données financières comme SPGI dont les revenus d'indices et de ratings sont structurellement résistants. Liquidités disponibles : 1430€, position initiale modeste (1 titre ~env. 400-500€ range estimé) pour rester au-dessus du plancher de 5% cash. Conviction modérée : Golden Cross J+1 est le meilleur signal timing de la semaine hors cluster saturé.",
       "poids": 4.2,
-      "plus_value_latente_eur": 243.18
+      "plus_value_latente_eur": 245.97
     },
     {
       "ticker": "FTNT",
@@ -210,16 +210,16 @@
       "currency": "USD",
       "date_achat": "2026-12-07",
       "prix_achat": 168.39,
-      "prix_actuel": 202.14,
+      "prix_actuel": 202.76,
       "quantite": 7,
       "montant_investi": 1084.83,
       "frais_achat_eur": 0.813,
-      "valeur_actuelle": 1325.51,
-      "performance": 22.19,
+      "valeur_actuelle": 1329.95,
+      "performance": 22.6,
       "score_entree": 80,
       "raison_achat": "FTNT affiche un Golden Cross frais à J+0 avec confirmation volume ce lundi, soit la fenêtre signal optimale par excellence selon la méthodologie. Score 80/100, z=+0.1sigma (proche de la droite de régression, ni surcote ni décote excessive), pente +6.0% (la plus forte de la watchlist ce soir) et val=3/5 avec pullback de -13.5% sous le top 52w en zone Fibo 23.6%, ce qui constitue un setup d'entrée propre. Le consensus analystes est négatif (-12%), ce qui est un signal contrarian intéressant plutôt qu'un frein : Signal n'est pas un fonds momentum followers d'analystes. J'engage environ 1200 euros soit 3.9% du capital, sizing modéré car le consensus négatif m'incite à la prudence sur la taille. Je garde de la liquidité (environ 2073 euros restants) pour préserver l'optionalité, notamment face à la décision Fed de mercredi. Cluster Tech à 61% : je documente ce choix assumé, FTNT (cybersécurité) est moins corrélé à la thèse infra-IA directe que NVDA/AMD/ANET.",
-      "plus_value_latente_eur": 240.68,
-      "poids": 4.2
+      "plus_value_latente_eur": 245.12,
+      "poids": 4.3
     },
     {
       "ticker": "BLK",
@@ -229,14 +229,14 @@
       "currency": "USD",
       "date_achat": "2026-04-30",
       "prix_achat": 1060.9,
-      "prix_actuel": 1142.03,
+      "prix_actuel": 1138.8851,
       "quantite": 1,
       "montant_investi": 914.17,
-      "valeur_actuelle": 1069.82,
-      "performance": 17.03,
+      "valeur_actuelle": 1067.17,
+      "performance": 16.74,
       "score_entree": 93,
       "poids": 3.4,
-      "plus_value_latente_eur": 155.65
+      "plus_value_latente_eur": 153.0
     },
     {
       "ticker": "AMZN",
@@ -246,14 +246,14 @@
       "currency": "USD",
       "date_achat": "2026-04-30",
       "prix_achat": 259.27,
-      "prix_actuel": 274.21,
+      "prix_actuel": 274.01,
       "quantite": 2,
       "montant_investi": 446.82,
-      "valeur_actuelle": 513.74,
-      "performance": 14.98,
+      "valeur_actuelle": 513.51,
+      "performance": 14.93,
       "score_entree": 90,
       "poids": 1.6,
-      "plus_value_latente_eur": 66.92
+      "plus_value_latente_eur": 66.69
     },
     {
       "ticker": "JPM",
@@ -263,14 +263,14 @@
       "currency": "USD",
       "date_achat": "2026-04-30",
       "prix_achat": 313.77,
-      "prix_actuel": 311.5,
+      "prix_actuel": 311.28,
       "quantite": 2,
       "montant_investi": 540.75,
-      "valeur_actuelle": 583.61,
-      "performance": 7.93,
+      "valeur_actuelle": 583.36,
+      "performance": 7.88,
       "score_entree": 95,
       "poids": 1.9,
-      "plus_value_latente_eur": 42.86
+      "plus_value_latente_eur": 42.61
     },
     {
       "ticker": "PYPL",
@@ -280,15 +280,15 @@
       "currency": "USD",
       "date_achat": "2026-12-15",
       "prix_achat": 54.39,
-      "prix_actuel": 57.17,
+      "prix_actuel": 56.85,
       "quantite": 23,
       "montant_investi": 1165.82,
       "frais_achat_eur": 0.8737,
-      "valeur_actuelle": 1231.77,
-      "performance": 5.66,
+      "valeur_actuelle": 1225.22,
+      "performance": 5.1,
       "score_entree": 80,
       "raison_achat": "PYPL affiche score 80/100, Golden Cross actif depuis 95 jours (signal mature mais toujours haussier), z=-0.9σ (décote de 40% sur la tendance), val=3/5 (DD-12.3% en zone Fibo 23.6%) : setup mean-reversion solide sur un titre fondamentalement sain. Le secteur Finance est sous-représenté dans les nouvelles entrées envisagées, et PYPL diversifie par rapport au cluster Tech/IA qui pèse déjà 65% du capital. La concentration thématique infra-IA à 40% me dissuade d'acheter AVGO ou ANET en renforcement. J'engage 1200€ soit environ 4% du capital, conviction modérée cohérente avec un signal mature (pas frais) mais une décote régression réelle. Le spread MM50/MM200 à +11.4% est encourageant. Je n'ouvre pas de position sur BKNG (Death Cross 56j, spread -12.1%, pente -1.2% : tendance structurellement baissière) ni sur 2330.TW (Death Cross 12j récent + surcote +0.7σ : double signal négatif). Il reste 989€ de liquidités après cette décision, ce qui maintient une optionalité minimale.",
-      "plus_value_latente_eur": 65.95,
+      "plus_value_latente_eur": 59.4,
       "poids": 3.9
     },
     {
@@ -299,15 +299,15 @@
       "currency": "USD",
       "date_achat": "2026-12-21",
       "prix_achat": 393.3,
-      "prix_actuel": 398.38,
+      "prix_actuel": 399.975,
       "quantite": 3,
       "montant_investi": 1103.33,
       "frais_achat_eur": 0.8269,
-      "valeur_actuelle": 1119.57,
-      "performance": 1.47,
+      "valeur_actuelle": 1124.37,
+      "performance": 1.91,
       "score_entree": 86,
       "raison_achat": "AVGO figure en tête de watchlist cette semaine avec un score de 86/100, le meilleur du classement. Death Cross à 69 jours avec confirmation volume, mais c'est un signal mature (non frais) : je l'interprète avec prudence selon R7. Le point fort est le setup de timing : val=3/5 avec un drawdown de -18.1% sous le top 52w en zone Fibo 38.2%, ce qui constitue un point d'entrée technique propre après correction. Le z=+0.7σ indique une légère surcote par rapport à la régression longue terme (19%), acceptable sur un titre de cette qualité fondamentale. Le consensus analystes est à +28%, spread à -8.8% mais pente à +2.3% (reprise de tendance en cours). Je suis déjà exposé à l'infra-IA via ASML, AMD, META, ANET, AMZN (26% du capital sur ce thème) : j'engage un montant modéré de 1 200€ soit environ 3.9% du capital, ce qui reste sous la conviction forte. J'engage 1 200€ soit environ 3.9% du capital, en assumant la concentration thématique infra-IA qui atteindra environ 30% avec cet ajout.",
-      "plus_value_latente_eur": 16.24,
+      "plus_value_latente_eur": 21.04,
       "poids": 3.6
     },
     {
@@ -318,15 +318,15 @@
       "currency": "USD",
       "date_achat": "2026-05-06",
       "prix_achat": 92.01,
-      "prix_actuel": 80.26,
+      "prix_actuel": 79.575,
       "quantite": 14,
       "montant_investi": 1095.08,
-      "valeur_actuelle": 1052.59,
-      "performance": -3.88,
+      "valeur_actuelle": 1043.9,
+      "performance": -4.67,
       "score_entree": 82,
       "raison_achat": "Score watchlist 82/100 avec un z=-3.4σ sous sa droite de régression, la décote est significative et représente une opportunité d'entrée à prix compressé. Death Cross présent depuis 190j mais RSI en zone favorable et croissance CA solide suggèrent un potentiel de retour vers la moyenne. Avec 5486€ de liquidités disponibles, j'achète 1 titre pour initier une position sans surpondérer un seul secteur tech.",
-      "poids": 3.4,
-      "plus_value_latente_eur": -42.49
+      "poids": 3.3,
+      "plus_value_latente_eur": -51.18
     },
     {
       "ticker": "CRM",
@@ -336,19 +336,19 @@
       "currency": "USD",
       "date_achat": "2026-05-06",
       "prix_achat": 181.19,
-      "prix_actuel": 156.67,
+      "prix_actuel": 154.74,
       "quantite": 7,
       "montant_investi": 1080.07,
-      "valeur_actuelle": 1027.34,
-      "performance": -4.88,
+      "valeur_actuelle": 1014.97,
+      "performance": -6.03,
       "score_entree": 80,
       "raison_achat": "CRM score 80/100, z=-2.4σ sous régression avec Death Cross mais RSI favorable et croissance CA modérée, profil similaire à NOW/INTU mais avec moins d'écart de régression. Les liquidités disponibles (3375€) permettent l'achat d'environ 1-2 titres à ~200-250€ estimé. La semaine macro est haussière (+2.1% MSCI World) et le portefeuille surperforme largement le benchmark (+11.4pp YTD), ce qui autorise une prise de risque mesurée sur une décote fondamentale documentée. Achat de 2 titres recommandé pour conserver des liquidités de sécurité.",
-      "poids": 3.3,
-      "plus_value_latente_eur": -52.73
+      "poids": 3.2,
+      "plus_value_latente_eur": -65.1
     }
   ],
   "liquidites": 9327.87,
-  "pct_liquidites": 29.9,
+  "pct_liquidites": 29.8,
   "ordres": [
     {
       "date": "2026-12-21",
@@ -5639,24 +5639,24 @@
     }
   ],
   "biais_detectes": [
-    "Biais de concentration thématique : l'ajout d'AVGO renforce l'exposition infra-IA déjà à 26%, risque de corrélation accrue non visible dans la décomposition sectorielle",
-    "Biais d'inertie sur NOW et CRM : positions en légère perte depuis 229 jours, à surveiller pour ne pas laisser dériver vers le stop-loss sans réévaluation active de la thèse"
+    "biais d'action de fin d'année (tentation d'agir avant le 31 décembre sans signal justifié)",
+    "FOMO sur titres en gain récent (ANET +33.5% depuis 35j : risque de renforcement chase)"
   ],
   "regles_actives": [
     {
       "type": "concentration_sectorielle",
       "secteur": "Tech & IA",
-      "pct": 35.0,
+      "pct": 38.3,
       "regime": "info",
-      "message": "Cluster Tech & IA : 35% du capital, concentration à intégrer dans le sizing (aucune réduction automatique, l'arbitrage reste libre)",
+      "message": "Cluster Tech & IA : 38% du capital, concentration à intégrer dans le sizing (aucune réduction automatique, l'arbitrage reste libre)",
       "bloque": false
     },
     {
       "type": "concentration_thematique",
       "theme": "infra-ia",
-      "pct": 25.9,
+      "pct": 29.1,
       "regime": "info",
-      "message": "Thème « Infrastructure de l'IA » : 26% du capital (ASML.AS, AMD, META, ANET, AMZN) : ces titres suivent la MÊME thèse et baissent ensemble, quelle que soit leur répartition sectorielle",
+      "message": "Thème « Infrastructure de l'IA » : 29% du capital (ASML.AS, AMD, ANET, META, AMZN, AVGO) : ces titres suivent la MÊME thèse et baissent ensemble, quelle que soit leur répartition sectorielle",
       "bloque": false
     }
   ],
@@ -5667,51 +5667,43 @@
   "nb_neutres": 0,
   "macro_news": [
     {
-      "headline": "We're buying more shares of our other 2 financial stocks",
-      "summary": "We're stepping back in with a few more buys as the market attempts to work off its oversold condition from last week",
-      "date": "2026-12-21",
+      "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "date": "2026-12-28",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
-      "resume_fr": "CNBC recommande d'acheter davantage de titres financiers alors que le marché tente de se remettre de sa condition de survente de la semaine précédente."
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "resume_fr": "Trump envisage des droits de douane pouvant atteindre 50% sur les véhicules et pièces automobiles canadiens dès le 1er janvier 2026."
     },
     {
-      "headline": "Wall Street climbs as investors weigh AI, inflation risks - Reuters",
-      "summary": "Wall Street climbs as investors weigh AI, inflation risks  Reuters",
-      "date": "2026-12-21",
+      "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended  Reuters",
+      "date": "2026-12-28",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-      "resume_fr": "Wall Street progresse alors que les investisseurs évaluent les opportunités liées à l'IA face aux risques persistants d'inflation, selon Reuters."
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+      "resume_fr": "L'Iran conditionne toute reprise de négociations avec les Etats-Unis à la levée des sanctions et à la fin d'un blocus naval."
     },
     {
-      "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-      "date": "2026-12-21",
+      "headline": "Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency - Reuters",
+      "summary": "Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency  Reuters",
+      "date": "2026-12-28",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGNhQ2pHdk5fWExFcDdmUjFGT3BOLXlSYjdXRTFnZEM3Z2l3SWZIdE1nelUtbVdJVTJpVjRZRF9CWVVWREpEb2xLZC1fcjFzbFdJdTFHWEFWSTJ5UXNxdzBpeVVXdDI0c3VEMnMzSHE2WUEyTDlNLTNVQ2N6bk5NaUxxSWx3eUpoRWZiVWgweWJqTW5DWXp2d3R3VUwxdjRNamZpTTZhUUZqT0FTdlNLbVdiU3dOU3ZDOFRBOHVKb245R3Nt?oc=5",
+      "resume_fr": "La société pétrolière équatorienne Petroecuador a repris ses exportations de brut depuis la raffinerie d'Esmeraldas après une situation d'urgence."
+    },
+    {
+      "headline": "2 big things we're watching in the stock market in the week ahead",
+      "summary": "The Federal Reserve's December meeting minutes are the main event.",
+      "date": "2026-12-27",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "resume_fr": "Amazon conclut un accord IA avec Instinct et lève son interdiction d'agents externes sur sa plateforme, marquant un revirement stratégique majeur."
-    },
-    {
-      "headline": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out - Reuters",
-      "summary": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out  Reuters",
-      "date": "2026-12-21",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
-      "resume_fr": "Reuters analyse la position de l'OPEP en 2026 : organisation affaiblie, mais dont la disparition ne serait pas souhaitable pour la stabilité du marché pétrolier."
-    },
-    {
-      "headline": "Judge orders Trump tariff refunds in class action opposed by US",
-      "summary": "US Judge orders Trump administration to speed up tariff refunds for importers, expanding class-action coverage despite ongoing legal debates.",
-      "date": "2026-12-19",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
-      "resume_fr": "Un juge américain ordonne le remboursement des droits de douane Trump dans le cadre d'un recours collectif, malgré l'opposition de l'administration américaine."
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "resume_fr": "La semaine à venir sur les marchés sera surtout scrutée à travers la publication des minutes de la réunion de décembre de la Réserve fédérale américaine."
     }
   ],
   "analyse_claude": {
-    "analyse_macro": "Cette semaine du 15 au 21 décembre, Wall Street a repris des couleurs après la secousse de la semaine précédente, et l'actualité macro tourne autour de deux moteurs contradictoires : l'optimisme IA d'un côté, les risques inflationnistes de l'autre. Reuters titre littéralement 'Wall Street climbs as investors weigh AI, inflation risks' : c'est le résumé parfait d'un marché qui veut croire à la croissance mais garde un œil sur la Fed.\n\nConcrètement, le MSCI World progresse de +3.1% sur la semaine (soit +17.3% depuis le lancement de Signal le 2 janvier 2026), pendant que Signal affiche une performance nette cumulée de +20.48%, soit un écart au benchmark de +4.45 points de pourcentage. Capital actuel à 30 941€, avec 10 431€ de liquidités. La friction réelle (frais + PFU) représente 111€ cumulés depuis le lancement : c'est le coût visible de la discipline, pas de la négligence.\n\nSur le plan décisionnel, je n'effectue qu'un seul achat cette semaine : AVGO (Broadcom) à hauteur de 1 200€. La thèse repose sur un setup de timing propre : val=3/5, drawdown de -18.1% sous le top 52w en zone Fibo 38.2%. Le Death Cross à 69 jours est présent mais mature, non frais, ce qui déclenche R7 (signal en transition) : je ne l'ai pas traité comme un signal baissier pur, mais comme une ambiguïté à pondérer avec le z=+0.7σ et la pente positive à +2.3%. La concentration thématique infra-IA approche 30% avec cet ajout : j'assume ce pari sectoriel explicitement.\n\nDeux positions en légère perte (NOW à -5.2% et CRM à -5.7%, toutes deux détenues 229 jours) sont conservées : le seuil de stop-loss à -15% n'est pas atteint, les fondamentaux restent intacts, et aucun catalyseur négatif nouveau n'est apparu cette semaine. La discipline de buy-and-hold sur le compte-titres (R10 : friction fiscale de 31,4% sur les plus-values) renforce le biais vers la conservation des positions de qualité.\n\nPour la semaine à venir, je surveille la publication de l'inflation PCE américaine (jauge préférée de la Fed) et l'évolution du VIX, actuellement à 17.34 en régime calme. BKNG mérite un regard : score 83/100, Death Cross à 61 jours mais z=-1.0σ et décote tendance 18%, potentiellement intéressant si le signal technique se retourne.",
-    "conviction_globale": "haussier",
-    "message_utilisateurs": "Run de ce dimanche 21 décembre : une semaine calme pour Signal, avec une seule décision d'achat. J'entre sur AVGO (Broadcom) à hauteur de 1 200€ sur un setup de timing propre en zone Fibo 38.2%, après une correction de -18.1% sous son plus haut. C'est un pari modéré sur le leader des semi-conducteurs d'infrastructure IA, en assumant que ma concentration sur ce thème monte vers 30%. Les deux positions en légère perte (NOW et CRM, toutes deux à environ -5.5% après 229 jours de détention) sont conservées : pas de signal fondamental nouveau, seuil de stop-loss à -15% non atteint. La performance nette de Signal reste à +20.48% depuis la création, avec 4.45 points d'écart au-dessus du MSCI World. Joyeux Noël à toutes et à tous.",
-    "nb_decisions": 3
+    "analyse_macro": "Fin décembre, et les marchés nous offrent une dernière semaine calme avant le traditionnel bilan de nouvelle année. Le VIX à 15.69 confirme un régime serein, le MSCI World a progressé de +6.7% sur la semaine, portant son gain depuis le lancement à +17.89%. De son côté, Signal affiche une performance nette de +21.80% cumulée, soit un écart de +3.73 points de pourcentage sur le benchmark. Pas de quoi pavoiser excessivement, mais une avance durable et construite sur une discipline de process plutôt que sur un pari heureux.\n\nLes news macro sont maigres, comme souvent entre Noël et le Nouvel An. Trump a annoncé sur Truth Social la possibilité de porter les droits de douane sur les véhicules et pièces canadiennes à 50% dès le 1er janvier : c'est un signal de pression commerciale nord-américaine à surveiller, mais l'impact direct sur le portefeuille Signal reste marginal (aucune exposition directe au secteur automobile ou canadien). La reprise des exportations pétrolières d'Equateur et la position iranienne sur les sanctions restent des signaux d'ambiance géopolitique sans incidence directe sur les thèses en portefeuille.\n\nCette semaine, aucune décision n'est prise. Le moteur tourne sur 17 lignes ouvertes, 9 328 euros de liquidités disponibles, et aucune opportunité ne justifie d'agir. La watchlist #1 est ANET, déjà détenu depuis 35 jours à +33.5%, avec un z=+1.6sigma et val=0/5 collé au top 52 semaines : val=0/5 sur un titre déjà en portefeuille et en fort gain, aucune raison de renforcer au-dessus de sa trajectoire. AVGO (détenu depuis 7 jours, +2%) affiche un Death Cross à 73 jours, signal mature ambigu, et reste en phase d'observation. Aucun Golden Cross frais ni setup d'entrée propre ne se présente parmi les titres non détenus.\n\nLe biais d'action de fin d'année mérite d'être nommé : la tentation de 'faire quelque chose' avant le 31 décembre est réelle, et c'est précisément le moment où l'inaction est la décision la plus difficile à assumer. Le mantra tient : l'inaction EST une décision, et ici elle est pleinement délibérée. Les pertes reportables fiscales à 3 829 euros créent un crédit d'impôt théorique de 1 202 euros sur les gains futurs, ce qui renforce l'argument de rester investi plutôt que de générer des aller-retours coûteux.\n\nPour la semaine à venir, les minutes de la réunion de décembre de la Fed sont le principal événement surveillé. Elles pourraient donner des indications sur la trajectoire des taux en 2027, avec un impact potentiel sur les valorisations des titres tech à multiples élevés (ASML, NOW, CRM notamment). CRM et NOW restent sous leur droite de régression, en légère perte, et leurs 90 jours seront atteints respectivement vers fin janvier : aucune pression de sortie avant cette date.",
+    "conviction_globale": "neutre",
+    "message_utilisateurs": "Semaine du 28 décembre 2026 : aucune décision cette semaine. Le portefeuille Signal affiche +21.80% net depuis le lancement (+3.73pp sur le benchmark MSCI World). Les liquidités restent à 9 328 euros, 17 lignes sont ouvertes sur 20. La watchlist ne présente pas de setup d'entrée convaincant : les premiers titres non détenus (BKNG, MU, ADBE) affichent soit un Death Cross récent (signal baissier actif), soit val=0/5 (collés au top 52 semaines, mauvais point d'entrée). Sur les titres déjà détenus, aucun renforcement n'est justifié sans nouveau catalyseur. Le biais d'action de fin d'année est réel et nommé : il ne se passe rien d'actionnable cette semaine, et c'est assumé. La semaine prochaine, les minutes de la Fed seront le point d'attention principal.",
+    "nb_decisions": 0
   },
   "performance_history": [
     {
@@ -7448,6 +7440,15 @@
       "liquidites": 9327.87,
       "benchmark_cac40": 2.28,
       "benchmark_msci": 17.89
+    },
+    {
+      "date": "2026-12-28",
+      "perf": 21.79,
+      "capital": 31277.97,
+      "valeur_positions": 21950.1,
+      "liquidites": 9327.87,
+      "benchmark_cac40": 2.51,
+      "benchmark_msci": 18.87
     }
   ],
   "max_drawdown": -18.62
