@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-28",
+ "type": "quotidien",
+ "date": "2026-12-28",
+ "titre": "Les États-Unis frappent Cuba : Wall Street tangue, le dollar monte",
+ "chapeau": "Une frappe américaine sur des cibles militaires cubaines secoue les marchés en cette fin d'année. Le S&P 500 et le Nasdaq cèdent du terrain, tandis que le dollar profite de l'incertitude.",
+ "sujet": "geopolitique",
+ "photo": {
+  "src": "actualites/photos/2026-12-28.jpg",
+  "v": "48d2298c",
+  "legende": "Solarpunk Cargo Ship in a storm",
+  "credit": "Jacob coffin",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Solarpunk_Cargo_Ship_in_a_storm.png",
+  "fichier": "Solarpunk Cargo Ship in a storm.png",
+  "requete": "cargo ship containers sea"
+ },
+ "marches": {
+  "ref": "2026-12-28",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7385.6201171875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.6097494865639258,
+    "ref": "2026-12-28"
+   },
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8395.3896484375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.15735072913643622,
+    "ref": "2026-12-28"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 24912.93359375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -1.088717034766534,
+    "ref": "2026-12-28"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6273.93994140625,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.519745916947048,
+    "ref": "2026-12-28"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 5.01800012588501,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": -0.009999752044677734,
+    "ref": "2026-12-28"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3597.300048828125,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -1.3546467492581953,
+    "ref": "2026-12-28"
+   }
+  ],
+  "mouvement": {
+   "libelle": "Micron Technology, Inc",
+   "valeur": 734.0599975585938,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": -3.437299201369929,
+   "ref": "2026-12-28",
+   "ticker": "MU",
+   "nom": "Micron Technology, Inc"
+  }
+ },
+ "marches_texte": "Le choc est visible dans le tableau : le S&P 500 recule de 0,61 % et le Nasdaq lâche 1,09 %, les deux indices pesant sous le coup de la frappe américaine sur Cuba et de craintes persistantes sur les semi-conducteurs, Micron Technology signant la plus forte baisse de notre relevé avec -3,44 %. De l'autre côté de l'Atlantique, l'Europe tient mieux : le CAC 40 grappille 0,16 % et l'Euro Stoxx 50 progresse de 0,52 %. L'or, lui, décroche de 1,35 %, le dollar captant une partie des flux refuge.",
+ "sections": [
+  {
+   "titre": "Frappe américaine sur Cuba : les faits",
+   "texte": "Les États-Unis ont lancé une attaque contre des cibles militaires cubaines, selon Reuters. L'espace aérien cubain a été fermé aux vols commerciaux dans la foulée, une mesure qui touche notamment American Airlines, décrite comme la compagnie américaine opérant le plus grand nombre de liaisons entre les deux pays. La Russie a dénoncé cette frappe comme un « acte d'agression non provoquée », selon Reuters.",
+   "sources": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "titre": "La réaction des marchés",
+   "texte": "Selon Reuters, la frappe sur Cuba a soutenu le dollar, tandis que les actions reculaient également sous l'effet de préoccupations liées aux semi-conducteurs. Les contrats à terme sur actions américains signalaient une ouverture en baisse après l'annonce de l'attaque, rapporte CNBC.",
+   "sources": [
+    0,
+    3
+   ]
+  },
+  {
+   "titre": "Trump brandit la menace tarifaire côté canadien",
+   "texte": "Dans un registre commercial cette fois, Donald Trump a évoqué la possibilité de porter les droits de douane sur les véhicules et pièces automobiles canadiens jusqu'à 50 % dès le 1er janvier. Cette échéance avait été annoncée dans un post sur Truth Social en août, dans un contexte de blocage des négociations commerciales entre les deux pays, selon CNBC.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Our top 10 things to watch in the stock market Monday",
+   "resume": "Stock futures are pointing to a lower open after the U.S. launched an airstrike against Cuba.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/our-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "date": "2026-12-28 14:33"
+  },
+  {
+   "titre": "Russia denounces US strike on Cuba as 'act of unprovoked aggression' - Reuters",
+   "resume": "Russia denounces US strike on Cuba as 'act of unprovoked aggression'  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5",
+   "date": "2026-12-28 13:47"
+  },
+  {
+   "titre": "US launches long-threatened attack on Cuban military targets - Reuters",
+   "resume": "US launches long-threatened attack on Cuban military targets  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+   "date": "2026-12-28 13:46"
+  },
+  {
+   "titre": "Stocks dip on chip worries; US attack on Cuba boosts dollar - Reuters",
+   "resume": "Stocks dip on chip worries; US attack on Cuba boosts dollar  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+   "date": "2026-12-28 13:06"
+  },
+  {
+   "titre": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "resume": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "date": "2026-12-28 13:00"
+  },
+  {
+   "titre": "U.S. closes Cuba airspace to commercial flights after attack",
+   "resume": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "date": "2026-12-28 12:25"
+  }
+ ],
+ "genere_le": "2026-12-28 14:50 UTC"
+}
