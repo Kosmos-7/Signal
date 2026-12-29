@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-29",
+ "type": "quotidien",
+ "date": "2026-12-29",
+ "titre": "Le dollar reprend son souffle, le Brent recule encore",
+ "chapeau": "Après l'agitation de la veille, les investisseurs digèrent les frappes sur Cuba sans paniquer. Le billet vert marque une pause, le pétrole continue de céder du terrain.",
+ "sujet": "marches",
+ "photo": {
+  "src": "actualites/photos/2026-12-29.jpg",
+  "v": "0af4ef49",
+  "legende": "No Known Restrictions Trading Floor, New York Stock Exchange",
+  "credit": "Carol M. Highsmith",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:No_Known_Restrictions_Trading_Floor,_New_York_Stock_Exchange_(Highsmith_LOC)_(6718386525).jpg",
+  "fichier": "No Known Restrictions Trading Floor, New York Stock Exchange (Highsmith LOC) (6718386525).jpg",
+  "requete": "New York Stock Exchange trading floor"
+ },
+ "marches": {
+  "ref": "2026-12-29",
+  "lignes": [
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8390.4599609375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.12736568656579705,
+    "ref": "2026-12-29"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6290.08984375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.008747805577653619,
+    "ref": "2026-12-29"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 5.067999839782715,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": 0.032000064849853516,
+    "ref": "2026-12-29"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3606.699951171875,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.09990989475886718,
+    "ref": "2026-12-29"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 87.83999633789062,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -2.562401718124386,
+    "ref": "2026-12-29"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.067463755607605,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.2220300472641198,
+    "ref": "2026-12-29"
+   }
+  ],
+  "mouvement": {
+   "libelle": "TSMC",
+   "valeur": 2140.0,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 0.9433962264150944,
+   "ref": "2026-12-29",
+   "ticker": "2330.TW",
+   "nom": "TSMC"
+  }
+ },
+ "marches_texte": "Les indices européens terminent quasi stables : le CAC 40 cède 0,13 % à 8 390 points, l'Euro Stoxx 50 effleure l'équilibre à -0,01 %. L'histoire du jour se joue ailleurs : le Brent recule de 2,56 % à 87,84 $, tandis que le taux du Treasury 10 ans monte à 5,068 %, signe que les marchés obligataires restent sous pression. L'euro glisse de 0,22 % face au dollar, à 1,0675 $, et l'or s'offre une toute petite respiration à +0,10 %.",
+ "sections": [
+  {
+   "titre": "Cuba, acte II : le dollar reprend son souffle",
+   "texte": "Au lendemain des frappes américaines sur Cuba qui avaient secoué les marchés, les investisseurs semblent avoir décidé de passer à autre chose. Le dollar marque une pause après son rally de la veille, selon Reuters, les opérateurs absorbant l'événement sans nouveau mouvement de panique. L'euro en profite à peine, perdant tout de même 0,22 % face au billet vert. Le théâtre géopolitique continue, les marchés, eux, baillent.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "titre": "Immobilier américain : les prix montent, les acheteurs fuient",
+   "texte": "Le paradoxe américain du logement se porte bien, merci. Les ventes reculent, la demande de crédit hypothécaire s'effrite, les taux de crédit grimpent, et pourtant les prix, eux, continuent de monter. CNBC explique que l'offre reste structurellement insuffisante pour peser sur les valorisations, ce qui transforme un marché en apparence grippé en un marché toujours hors de portée pour bon nombre d'acheteurs.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "titre": "Blackstone regarde les data centers et les salles de spectacle",
+   "texte": "David Levine, co-responsable mondial de l'immobilier chez Blackstone, a précisé dans un entretien avec CNBC les secteurs qu'il cible en ce moment : les centres de données et l'immobilier de divertissement. Deux paris sur des usages bien distincts de l'espace, réunis par la même conviction que certaines niches résistent mieux que le marché résidentiel classique.",
+   "sources": [
+    0
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Blackstone's global co-head of real estate David Levine on what he's buying now",
+   "resume": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "date": "2026-12-29 13:02"
+  },
+  {
+   "titre": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
+   "resume": "Dollar pauses after rally as investors take Cuba strike in stride  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "date": "2026-12-29 12:33"
+  },
+  {
+   "titre": "The housing market is still struggling, but prices keep rising. Here's why",
+   "resume": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+   "date": "2026-12-28 18:35"
+  }
+ ],
+ "genere_le": "2026-12-29 13:57 UTC"
+}
