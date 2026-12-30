@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-30",
+ "type": "quotidien",
+ "date": "2026-12-30",
+ "titre": "La Turquie renvoie ses S-400 russes, le Brent plonge de près de 5 %",
+ "chapeau": "Ankara se sépare de ses missiles russes, le brut décroche fortement et l'or marque le pas. Tour d'horizon d'une fin d'année agitée.",
+ "sujet": "geopolitique",
+ "photo": {
+  "src": "actualites/photos/2026-12-30.jpg",
+  "v": "5db69737",
+  "legende": "USS Oscar Austins transits the Suez Canal",
+  "credit": "U.S. Navy USSOA-DDG79 by Petty Officer 2nd Class Jackson Wanous",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Oscar_Austins_transits_the_Suez_Canal_(9943836).jpg",
+  "fichier": "USS Oscar Austins transits the Suez Canal (9943836).jpg",
+  "requete": "Suez Canal ship transit"
+ },
+ "marches": {
+  "ref": "2026-12-30",
+  "lignes": [
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8396.1904296875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.0011980093039961404,
+    "ref": "2026-12-30"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6307.06005859375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.16167015999522333,
+    "ref": "2026-12-30"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3537.60009765625,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.7463064328610189,
+    "ref": "2026-12-30"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 85.06999969482422,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": -4.8114612505394225,
+    "ref": "2026-12-30"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.06022047996521,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.6891526103928863,
+    "ref": "2026-12-30"
+   },
+   {
+    "cle": "bitcoin",
+    "libelle": "Bitcoin",
+    "valeur": 48557.08984375,
+    "dec": 0,
+    "unite": "$",
+    "type": "pct",
+    "variation": 1.0909392843538486,
+    "ref": "2026-12-30"
+   }
+  ],
+  "mouvement": {
+   "libelle": "TSMC",
+   "valeur": 2175.0,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": 1.6355140186915886,
+   "ref": "2026-12-30",
+   "ticker": "2330.TW",
+   "nom": "TSMC"
+  }
+ },
+ "marches_texte": "Le Brent termine la séance en net repli à 85,07 $, soit un recul de 4,81 % qui domine le tableau du jour. L'or cède 0,75 % à 3 537,60 $, pénalisé par un dollar qui tient bon face à l'euro, lui-même en baisse de 0,69 % à 1,0602 $. Les indices européens terminent quasiment à l'équilibre, le CAC 40 finissant la journée inchangé tandis que l'Euro Stoxx 50 grappille 0,16 %.",
+ "sections": [
+  {
+   "titre": "Ankara tourne la page des S-400",
+   "texte": "La Turquie a annoncé que ses systèmes de défense russes S-400 ont quitté le territoire national. L'information, rapportée par Reuters, marque la fin d'un dossier qui empoisonnait depuis des années les relations d'Ankara avec ses alliés occidentaux. Aucun détail sur la destination des équipements n'a été communiqué.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "titre": "Cuba, renseignements israéliens et calculs politiques américains",
+   "texte": "Selon Reuters, Donald Trump aurait pris connaissance de renseignements israéliens suggérant une menace cubaine avant d'ordonner les frappes sur l'île. En parallèle, CNBC note que ces frappes compliquent la position de Marco Rubio pour l'élection présidentielle de 2028, dans un contexte déjà tendu par la guerre contre l'Iran, des pertes républicaines aux élections de mi-mandat et des divisions au sein du mouvement MAGA. Ces développements sont rapportés à titre informatif, sans que les dépêches établissent de lien direct avec les mouvements de marché du jour.",
+   "sources": [
+    0,
+    1
+   ]
+  },
+  {
+   "titre": "L'or stabilisé, le dollar comme plafond",
+   "texte": "L'once d'or se stabilise après ses récents mouvements, mais la fermeté du dollar continue de limiter tout rebond significatif, selon Reuters. Le métal jaune cède 0,75 % à 3 537,60 $ à la clôture. La paire euro/dollar recule de 0,69 % à 1,0602 $, confirmant la résistance du billet vert.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
+   "resume": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+   "date": "2026-12-30 12:30"
+  },
+  {
+   "titre": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "resume": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "date": "2026-12-30 12:00"
+  },
+  {
+   "titre": "Gold steadies as firm dollar limits upside - Reuters",
+   "resume": "Gold steadies as firm dollar limits upside  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+   "date": "2026-12-30 11:29"
+  },
+  {
+   "titre": "Turkey says its Russian S-400 defence systems have left the country - Reuters",
+   "resume": "Turkey says its Russian S-400 defence systems have left the country  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
+   "date": "2026-12-30 11:19"
+  }
+ ],
+ "genere_le": "2026-12-30 13:09 UTC"
+}
