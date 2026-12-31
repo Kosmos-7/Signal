@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-31",
+ "type": "quotidien",
+ "date": "2026-12-31",
+ "titre": "La Fed voit d'autres hausses de taux, l'Iran sort les griffes",
+ "chapeau": "Les minutes de la Fed pointent vers de nouvelles hausses de taux, pendant que la menace de frappes américaines sur l'Iran fait bondir le brut.",
+ "sujet": "banques-centrales",
+ "photo": {
+  "src": "actualites/photos/2026-12-31.jpg",
+  "v": "53e06900",
+  "legende": "Skyscraper of European Central Bank on first of May 2012 seen from…",
+  "credit": "Jürgen Matern",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyscraper_of_European_Central_Bank_on_first_of_May_2012_seen_from_south-west.jpg",
+  "fichier": "Skyscraper of European Central Bank on first of May 2012 seen from south-west.jpg",
+  "requete": "European Central Bank Frankfurt tower"
+ },
+ "marches": {
+  "ref": "2026-12-31",
+  "lignes": [
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8377.919921875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.3223059164165717,
+    "ref": "2026-12-31"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6311.31982421875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": 0.0,
+    "ref": "2026-12-31"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3564.0,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 0.8603096418271413,
+    "ref": "2026-12-31"
+   },
+   {
+    "cle": "petrole",
+    "libelle": "Brent",
+    "valeur": 89.02999877929688,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 2.298058173104065,
+    "ref": "2026-12-31"
+   },
+   {
+    "cle": "eurusd",
+    "libelle": "Euro / dollar",
+    "valeur": 1.0582010746002197,
+    "dec": 4,
+    "unite": "$",
+    "type": "pct",
+    "variation": -0.4444363694927428,
+    "ref": "2026-12-31"
+   },
+   {
+    "cle": "bitcoin",
+    "libelle": "Bitcoin",
+    "valeur": 50838.9296875,
+    "dec": 0,
+    "unite": "$",
+    "type": "pct",
+    "variation": 1.8036823636713502,
+    "ref": "2026-12-31"
+   }
+  ],
+  "mouvement": {
+   "libelle": "TSMC",
+   "valeur": 2150.0,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": -1.1494252873563218,
+   "ref": "2026-12-31",
+   "ticker": "2330.TW",
+   "nom": "TSMC"
+  }
+ },
+ "marches_texte": "Le CAC 40 termine l'année en léger repli à 8 377,92 points (-0,32 %), tandis que l'Euro Stoxx 50 finit à l'équilibre exact. Le Brent progresse de 2,30 % à 89,03 $, porté par les tensions autour de l'Iran, et l'or gagne 0,86 % à 3 564 $. Le bitcoin, lui, s'offre une petite fête de réveillon à +1,80 %.",
+ "sections": [
+  {
+   "titre": "La Fed prête à appuyer encore sur la pédale",
+   "texte": "Les minutes de la réunion des 8 et 9 décembre de la Réserve fédérale, publiées mercredi, indiquent que les responsables anticipent de nouvelles hausses de taux. Certains d'entre eux se disent même ouverts à des mouvements de plus grande ampleur. Le compte rendu ne précise pas de calendrier, mais le message est clair : la pause n'est pas pour tout de suite. De quoi rappeler aux marchés que le chemin vers l'assouplissement reste encore long.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "titre": "L'Iran et la menace de frappes américaines font grimper le brut",
+   "texte": "Selon Reuters, les États-Unis examineraient la possibilité de reprendre des frappes contre l'Iran, ce qui a suffi à faire bondir les prix du pétrole de 6 % en séance. Téhéran a répondu qu'il était prêt à un retour à la guerre. Ces développements s'inscrivent dans un contexte géopolitique tendu et sont rapportés tels quels, sans confirmation officielle américaine à ce stade.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "titre": "Elon Musk contre le New York Times, SpaceX dans la ligne de mire",
+   "texte": "Elon Musk a publiquement contesté un article du New York Times dont le contenu pesait sur le titre SpaceX. L'information est rapportée par CNBC dans sa mise à jour de fin de séance. Les détails de l'article en question et la nature précise du différend ne sont pas développés dans la dépêche disponible.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
+   "resume": "Iran warns it is ready for return to war as Trump said to mull resuming strikes  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "date": "2026-12-31 12:20"
+  },
+  {
+   "titre": "Oil prices up 6% after report that US is weighing new Iran strikes - Reuters",
+   "resume": "Oil prices up 6% after report that US is weighing new Iran strikes  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "date": "2026-12-31 11:37"
+  },
+  {
+   "titre": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "resume": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "date": "2026-12-30 19:43"
+  },
+  {
+   "titre": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "resume": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "date": "2026-12-30 19:13"
+  }
+ ],
+ "genere_le": "2026-12-31 13:29 UTC"
+}
