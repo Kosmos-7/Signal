@@ -1,0 +1,150 @@
+{
+ "id": "2027-01-01",
+ "type": "quotidien",
+ "date": "2027-01-01",
+ "titre": "Les renseignements US contredisent Trump sur Cuba",
+ "chapeau": "La CIA n'aurait pas confirmé les missiles cubains invoqués par Washington. Pendant ce temps, Wall Street termine 2026 sur une fausse note.",
+ "sujet": "geopolitique",
+ "photo": {
+  "src": "actualites/photos/2027-01-01.jpg",
+  "v": "70df3f82",
+  "legende": "Suez Canal, Port Said - ISS",
+  "credit": "NASA astronaut",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Suez_Canal,_Port_Said_-_ISS.jpg",
+  "fichier": "Suez Canal, Port Said - ISS.jpg",
+  "requete": "Suez Canal ship transit"
+ },
+ "marches": {
+  "ref": "2026-12-31",
+  "lignes": [
+   {
+    "cle": "sp500",
+    "libelle": "S&P 500",
+    "valeur": 7265.60986328125,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.8979147159510533,
+    "ref": "2026-12-31"
+   },
+   {
+    "cle": "cac40",
+    "libelle": "CAC 40",
+    "valeur": 8377.919921875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.3223059164165717,
+    "ref": "2026-12-31"
+   },
+   {
+    "cle": "nasdaq",
+    "libelle": "Nasdaq",
+    "valeur": 24493.169921875,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.9569434295702589,
+    "ref": "2026-12-31"
+   },
+   {
+    "cle": "stoxx",
+    "libelle": "Euro Stoxx 50",
+    "valeur": 6300.81005859375,
+    "dec": 2,
+    "unite": "",
+    "type": "pct",
+    "variation": -0.1665224694313595,
+    "ref": "2026-12-31"
+   },
+   {
+    "cle": "t10",
+    "libelle": "Treasury 10 ans",
+    "valeur": 5.199999809265137,
+    "dec": 3,
+    "unite": "%",
+    "type": "pts",
+    "variation": 0.14399957656860352,
+    "ref": "2026-12-31"
+   },
+   {
+    "cle": "or",
+    "libelle": "Or",
+    "valeur": 3596.699951171875,
+    "dec": 2,
+    "unite": "$",
+    "type": "pct",
+    "variation": 1.7857100908922203,
+    "ref": "2026-12-31"
+   }
+  ],
+  "mouvement": {
+   "libelle": "Micron Technology, Inc",
+   "valeur": 680.030029296875,
+   "dec": 2,
+   "unite": "",
+   "type": "pct",
+   "variation": -2.6051877874435867,
+   "ref": "2026-12-31",
+   "ticker": "MU",
+   "nom": "Micron Technology, Inc"
+  }
+ },
+ "marches_texte": "Le dernier jour de 2026 s'est refermé sans fanfare : le S&P 500 a cédé 0,90 % à 7 265,61 points et le Nasdaq 0,96 % à 24 493,17 points, plombés selon Reuters par la remontée du pétrole et le ton ferme de la Fed. En Europe, le repli est resté modeste, le CAC 40 lâchant 0,32 % et l'Euro Stoxx 50 à peine 0,17 %. Le rendement du Treasury à dix ans a grimpé de 0,144 point à 5,200 %, et l'or a tiré son épingle du jeu avec une hausse de 1,79 % à 3 596,70 dollars.",
+ "sections": [
+  {
+   "titre": "Cuba et les missiles : le renseignement américain dit ne pas avoir trouvé",
+   "texte": "Selon des sources citées par Reuters, les services de renseignement américains n'ont pas établi que Cuba développait les missiles invoqués par l'administration Trump. Cette information intervient dans un contexte de tensions entre Washington et La Havane, après les mesures américaines évoquées en fin de semaine dernière. Reuters précise que ces sources s'expriment alors que la justification officielle des frappes reste contestée en interne.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "titre": "La roupie indienne entre dans 2027 sur la défensive",
+   "texte": "La devise indienne a ouvert la nouvelle année sous pression, affectée par la hausse des cours du pétrole et la vigueur du dollar, selon Reuters. Les marchés actions indiens avaient déjà terminé la semaine quasi inchangés, le double effet pétrole-Fed ayant pesé sur l'appétit pour le risque. La roupie illustre ainsi une tension qui touche plusieurs devises émergentes en ce début d'année.",
+   "sources": [
+    0,
+    1
+   ]
+  },
+  {
+   "titre": "La FAA mise sur l'intelligence artificielle pour moderniser le ciel américain",
+   "texte": "L'Autorité fédérale de l'aviation américaine a annoncé jeudi un accord avec la société Air Space Intelligence, une entreprise spécialisée dans l'IA appliquée à l'aviation. L'accord prévoit une prise de participation potentielle de la FAA dans cette firme, dans le but d'améliorer le transport aérien et de moderniser les infrastructures existantes, selon CNBC.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+   "resume": "Indian shares end the week little changed; oil, Fed dent risk appetite  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+   "date": "2027-01-01 10:28"
+  },
+  {
+   "titre": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
+   "resume": "Rupee starts 2027 on the defensive, slips on oil and dollar worries  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+   "date": "2027-01-01 10:05"
+  },
+  {
+   "titre": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "resume": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say  Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "date": "2027-01-01 08:42"
+  },
+  {
+   "titre": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "resume": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "date": "2026-12-31 21:18"
+  }
+ ],
+ "genere_le": "2027-01-01 13:57 UTC"
+}
