@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "week": "Sem. 53 · 2027",
-  "universe_size": 286,
+  "universe_size": 287,
   "finnhub_active": true,
   "stocks": [
     {
@@ -16,20 +16,20 @@
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 75,
-        "cross_spread_pct": -2.37,
-        "cross_slope_mm21_pct": 6.24,
+        "cross_days_ago": 76,
+        "cross_spread_pct": -1.87,
+        "cross_slope_mm21_pct": 5.6,
         "cross_volume_confirmed": true,
         "signal_dynamics_warning": "Death Cross en cours de résorption — pente MM21 positive, spread tendu, signal possiblement en transition",
         "val_pts": 3,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -17.8,
+        "drawdown_52w_pct": -19.2,
         "high_52w": 479.05,
         "fibo": {
           "swing_low": 291.88,
           "swing_high": 479.05,
           "rally_pct": 64.1,
-          "retrace_pct": 45.6,
+          "retrace_pct": 49.3,
           "closest_fibo": "zone Fibo 38.2%",
           "fibo_levels": {
             "23.6": 434.88,
@@ -39,22 +39,22 @@
             "78.6": 331.93
           }
         },
-        "rsi": 62.6,
-        "mm21": 360.39,
-        "mm200": 369.12,
-        "regression_z": 0.63,
+        "rsi": 59.2,
+        "mm21": 362.56,
+        "mm200": 369.46,
+        "regression_z": 0.56,
         "regression_signal": "neutre",
-        "regression_pente_pct": 34.6,
-        "regression_sigma": 0.2691,
-        "prix_tendance": 332.02,
-        "decote_pct": -18.6,
+        "regression_pente_pct": 34.7,
+        "regression_sigma": 0.269,
+        "prix_tendance": 332.59,
+        "decote_pct": -16.3,
         "regression_window_years": 10,
         "regression_window_reason": "tech_10y",
-        "mom_12_1_pct": -17.8,
-        "mom_vol_ann_pct": 48.4,
-        "mom_ratio": -0.41,
-        "pente_mm21_5j_pct": 6.24,
-        "prix": 393.69,
+        "mom_12_1_pct": -14.5,
+        "mom_vol_ann_pct": 48.5,
+        "mom_ratio": -0.32,
+        "pente_mm21_5j_pct": 5.6,
+        "prix": 386.85,
         "devise": "USD",
         "nom_complet": "Broadcom Inc.",
         "rev_growth_pct": 96.7,
@@ -71,7 +71,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 504.28,
-        "target_upside_pct": 28.1,
+        "target_upside_pct": 30.4,
         "target_analysts": 46,
         "confiance": 1.0,
         "sources": [
@@ -103,7 +103,7 @@
               "sur": 25
             },
             "m": {
-              "pts": 11.1,
+              "pts": 11.3,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -187,8 +187,8 @@
               "id": "attendu",
               "max": 7,
               "pts": 7.0,
-              "valeur": 81.8,
-              "phrase": "Les analystes attendent 81,8 % de croissance annuelle du bénéfice (estimation, pas une publication)",
+              "valeur": 81.6,
+              "phrase": "Les analystes attendent 81,6 % de croissance annuelle du bénéfice (estimation, pas une publication)",
               "motif": null
             },
             {
@@ -231,18 +231,18 @@
               "bloc": "m",
               "id": "momentum",
               "max": 6,
-              "pts": 3.6,
-              "valeur": -0.41,
-              "phrase": "-18 % en douze mois (dernier mois écarté) pour 48 % de volatilité annuelle",
+              "pts": 3.9,
+              "valeur": -0.32,
+              "phrase": "-14 % en douze mois (dernier mois écarté) pour 48 % de volatilité annuelle",
               "motif": null
             },
             {
               "bloc": "m",
               "id": "sommet",
               "max": 4,
-              "pts": 2.5,
-              "valeur": -17.8,
-              "phrase": "À 17,8 % sous son plus haut de 52 semaines",
+              "pts": 2.4,
+              "valeur": -19.2,
+              "phrase": "À 19,2 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -250,7 +250,7 @@
               "id": "position",
               "max": 3,
               "pts": 3.0,
-              "valeur": 0.63,
+              "valeur": 0.56,
               "phrase": "À 0,6σ de sa tendance sur 10 ans",
               "motif": null
             },
@@ -259,15 +259,15 @@
               "id": "dynamique",
               "max": 2,
               "pts": 2.0,
-              "valeur": 6.24,
-              "phrase": "Moyenne 21 jours en hausse de 6,2 % sur cinq séances",
+              "valeur": 5.6,
+              "phrase": "Moyenne 21 jours en hausse de 5,6 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 85/100 — ⚠ cross en résorption — signal en transition (pas exploitable seul), cours proche de sa droite de régression, RSI en zone favorable, correction modérée -17.8% sous le top (zone Fibo 38.2%), croissance CA solide (97% a/a), marges excellentes (43%).",
+      "justification": "Score 85/100 — ⚠ cross en résorption — signal en transition (pas exploitable seul), cours proche de sa droite de régression, RSI en zone favorable, correction modérée -19.2% sous le top (zone Fibo 38.2%), croissance CA solide (97% a/a), marges excellentes (43%).",
       "rank": 1,
       "rank_prev": 1,
       "rank_delta": 0
@@ -284,20 +284,20 @@
         "vix_value": 17.69,
         "cross_regime": "golden",
         "cross_type": "golden",
-        "cross_days_ago": 180,
-        "cross_spread_pct": 18.25,
-        "cross_slope_mm21_pct": 7.29,
+        "cross_days_ago": 181,
+        "cross_spread_pct": 18.8,
+        "cross_slope_mm21_pct": 6.69,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
         "val_pts": 0,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -0.6,
+        "drawdown_52w_pct": -2.8,
         "high_52w": 234.69,
         "fibo": {
           "swing_low": 116.13,
           "swing_high": 234.69,
           "rally_pct": 102.1,
-          "retrace_pct": 1.2,
+          "retrace_pct": 5.6,
           "closest_fibo": "< Fibo 23.6%",
           "fibo_levels": {
             "23.6": 206.71,
@@ -307,22 +307,22 @@
             "78.6": 141.5
           }
         },
-        "rsi": 67.9,
-        "mm21": 209.66,
-        "mm200": 177.31,
-        "regression_z": 1.53,
+        "rsi": 63.0,
+        "mm21": 211.2,
+        "mm200": 177.79,
+        "regression_z": 1.44,
         "regression_signal": "au-dessus",
         "regression_pente_pct": 31.0,
-        "regression_sigma": 0.2794,
-        "prix_tendance": 152.17,
-        "decote_pct": -53.3,
+        "regression_sigma": 0.2795,
+        "prix_tendance": 152.41,
+        "decote_pct": -49.6,
         "regression_window_years": 10,
         "regression_window_reason": "tech_10y",
-        "mom_12_1_pct": 42.7,
+        "mom_12_1_pct": 49.8,
         "mom_vol_ann_pct": 56.2,
-        "mom_ratio": 0.63,
-        "pente_mm21_5j_pct": 7.29,
-        "prix": 233.24,
+        "mom_ratio": 0.72,
+        "pente_mm21_5j_pct": 6.69,
+        "prix": 228.02,
         "devise": "USD",
         "nom_complet": "Arista Networks, Inc.",
         "rev_growth_pct": 58.5,
@@ -330,7 +330,7 @@
         "fcf_margin_pct": 47.2,
         "mrq": "2026-09-30",
         "forward_pe": 37.6,
-        "trailing_pe": 61.1,
+        "trailing_pe": 59.4,
         "fcf_yield_pct": 1.48,
         "roe_pct": 33.5,
         "debt_eq_pct": 0,
@@ -340,7 +340,7 @@
           "dette"
         ],
         "target_mean_price": 249.65,
-        "target_upside_pct": 7.0,
+        "target_upside_pct": 9.5,
         "target_analysts": 29,
         "confiance": 1.0,
         "sources": [
@@ -366,13 +366,13 @@
               "sur": 25
             },
             "v": {
-              "pts": 10.8,
+              "pts": 11.0,
               "max": 25,
               "dispo": 25,
               "sur": 25
             },
             "m": {
-              "pts": 14.2,
+              "pts": 14.3,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -464,9 +464,9 @@
               "bloc": "v",
               "id": "histoire",
               "max": 8,
-              "pts": 3.8,
-              "valeur": 1.39,
-              "phrase": "Payée 61,1× ses bénéfices, contre 44× en médiane sur 7 exercices",
+              "pts": 4.0,
+              "valeur": 1.35,
+              "phrase": "Payée 59,4× ses bénéfices, contre 44× en médiane sur 7 exercices",
               "motif": null
             },
             {
@@ -501,8 +501,8 @@
               "id": "momentum",
               "max": 6,
               "pts": 6.0,
-              "valeur": 0.63,
-              "phrase": "+43 % en douze mois (dernier mois écarté) pour 56 % de volatilité annuelle",
+              "valeur": 0.72,
+              "phrase": "+50 % en douze mois (dernier mois écarté) pour 56 % de volatilité annuelle",
               "motif": null
             },
             {
@@ -510,17 +510,17 @@
               "id": "sommet",
               "max": 4,
               "pts": 4.0,
-              "valeur": -0.6,
-              "phrase": "À 0,6 % sous son plus haut de 52 semaines",
+              "valeur": -2.8,
+              "phrase": "À 2,8 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
               "bloc": "m",
               "id": "position",
               "max": 3,
-              "pts": 2.2,
-              "valeur": 1.53,
-              "phrase": "À 1,5σ de sa tendance sur 10 ans",
+              "pts": 2.3,
+              "valeur": 1.44,
+              "phrase": "À 1,4σ de sa tendance sur 10 ans",
               "motif": null
             },
             {
@@ -528,15 +528,15 @@
               "id": "dynamique",
               "max": 2,
               "pts": 2.0,
-              "valeur": 7.29,
-              "phrase": "Moyenne 21 jours en hausse de 7,3 % sur cinq séances",
+              "valeur": 6.69,
+              "phrase": "Moyenne 21 jours en hausse de 6,7 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 84/100 — légèrement au-dessus de sa régression (+1.5σ), ⚠ près du top 52w (-0.6%) — risque de chase, croissance CA solide (58% a/a), marges excellentes (40%), consensus analystes très favorable.",
+      "justification": "Score 84/100 — légèrement au-dessus de sa régression (+1.4σ), RSI en zone favorable, ⚠ près du top 52w (-2.8%) — risque de chase, croissance CA solide (58% a/a), marges excellentes (40%), consensus analystes très favorable.",
       "rank": 2,
       "rank_prev": 2,
       "rank_delta": 0
@@ -553,32 +553,32 @@
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 67,
-        "cross_spread_pct": -11.62,
-        "cross_slope_mm21_pct": 0.4,
+        "cross_days_ago": 68,
+        "cross_spread_pct": -11.68,
+        "cross_slope_mm21_pct": 0.02,
         "cross_volume_confirmed": true,
         "signal_dynamics_warning": "",
         "val_pts": 0,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -32.5,
+        "drawdown_52w_pct": -33.2,
         "high_52w": 217.5,
         "fibo": null,
-        "rsi": 43.1,
-        "mm21": 150.52,
-        "mm200": 170.31,
-        "regression_z": -1.19,
+        "rsi": 41.2,
+        "mm21": 150.28,
+        "mm200": 170.16,
+        "regression_z": -1.24,
         "regression_signal": "sous tendance",
         "regression_pente_pct": 12.2,
-        "regression_sigma": 0.1979,
-        "prix_tendance": 185.64,
-        "decote_pct": 20.9,
+        "regression_sigma": 0.198,
+        "prix_tendance": 185.68,
+        "decote_pct": 21.7,
         "regression_window_years": 10,
         "regression_window_reason": "tech_10y",
-        "mom_12_1_pct": -24.4,
-        "mom_vol_ann_pct": 32.0,
-        "mom_ratio": -0.87,
-        "pente_mm21_5j_pct": 0.4,
-        "prix": 146.78,
+        "mom_12_1_pct": -25.2,
+        "mom_vol_ann_pct": 32.1,
+        "mom_ratio": -0.9,
+        "pente_mm21_5j_pct": 0.02,
+        "prix": 145.33,
         "devise": "USD",
         "nom_complet": "Booking Holdings Inc.",
         "rev_growth_pct": -1.3,
@@ -596,7 +596,7 @@
           "dette:finnhub"
         ],
         "target_mean_price": 212.57,
-        "target_upside_pct": 44.8,
+        "target_upside_pct": 46.3,
         "target_analysts": 35,
         "confiance": 1.0,
         "sources": [
@@ -628,7 +628,7 @@
               "sur": 25
             },
             "m": {
-              "pts": 7.0,
+              "pts": 6.7,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -756,18 +756,18 @@
               "bloc": "m",
               "id": "momentum",
               "max": 6,
-              "pts": 2.1,
-              "valeur": -0.87,
-              "phrase": "-24 % en douze mois (dernier mois écarté) pour 32 % de volatilité annuelle",
+              "pts": 2.0,
+              "valeur": -0.9,
+              "phrase": "-25 % en douze mois (dernier mois écarté) pour 32 % de volatilité annuelle",
               "motif": null
             },
             {
               "bloc": "m",
               "id": "sommet",
               "max": 4,
-              "pts": 0.9,
-              "valeur": -32.5,
-              "phrase": "À 32,5 % sous son plus haut de 52 semaines",
+              "pts": 0.8,
+              "valeur": -33.2,
+              "phrase": "À 33,2 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -775,7 +775,7 @@
               "id": "position",
               "max": 3,
               "pts": 3.0,
-              "valeur": -1.19,
+              "valeur": -1.24,
               "phrase": "À -1,2σ de sa tendance sur 10 ans",
               "motif": null
             },
@@ -783,287 +783,19 @@
               "bloc": "m",
               "id": "dynamique",
               "max": 2,
-              "pts": 1.0,
-              "valeur": 0.4,
-              "phrase": "Moyenne 21 jours en hausse de 0,4 % sur cinq séances",
+              "pts": 0.9,
+              "valeur": 0.02,
+              "phrase": "Moyenne 21 jours en hausse de 0 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 94
         }
       },
-      "justification": "Score 82/100 — prix sous sa droite de régression (-1.2σ), RSI en zone favorable, ⚠ -32.5% sous le top 52w — trend probablement cassée, marges excellentes (26%), consensus analystes très favorable.",
+      "justification": "Score 82/100 — prix sous sa droite de régression (-1.2σ), RSI en zone favorable, ⚠ -33.2% sous le top 52w — trend probablement cassée, marges excellentes (26%), consensus analystes très favorable.",
       "rank": 3,
       "rank_prev": 3,
       "rank_delta": 0
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms, Inc.",
-      "market": "NMS",
-      "sector": "Médias & IA",
-      "score": 81,
-      "badge": null,
-      "change": "up",
-      "breakdown": {
-        "vix_value": 17.69,
-        "cross_regime": "golden",
-        "cross_type": "golden",
-        "cross_days_ago": 12,
-        "cross_spread_pct": 8.3,
-        "cross_slope_mm21_pct": 4.11,
-        "cross_volume_confirmed": false,
-        "signal_dynamics_warning": "",
-        "val_pts": 2,
-        "val_pts_mode": "gc_fresh_inverted",
-        "drawdown_52w_pct": -9.2,
-        "high_52w": 777.0,
-        "fibo": {
-          "swing_low": 524.42,
-          "swing_high": 777.0,
-          "rally_pct": 48.2,
-          "retrace_pct": 28.4,
-          "closest_fibo": "zone Fibo 23.6%",
-          "fibo_levels": {
-            "23.6": 717.39,
-            "38.2": 680.51,
-            "50.0": 650.71,
-            "61.8": 620.9,
-            "78.6": 578.47
-          }
-        },
-        "rsi": 57.0,
-        "mm21": 682.43,
-        "mm200": 630.12,
-        "regression_z": 0.35,
-        "regression_signal": "neutre",
-        "regression_pente_pct": 16.4,
-        "regression_sigma": 0.3018,
-        "prix_tendance": 634.35,
-        "decote_pct": -11.2,
-        "regression_window_years": 10,
-        "regression_window_reason": "tech_10y",
-        "mom_12_1_pct": 0.3,
-        "mom_vol_ann_pct": 41.5,
-        "mom_ratio": 0.01,
-        "pente_mm21_5j_pct": 4.11,
-        "prix": 705.19,
-        "devise": "USD",
-        "nom_complet": "Meta Platforms, Inc.",
-        "rev_growth_pct": 26.1,
-        "net_margin_pct": 31.1,
-        "fcf_margin_pct": 23.2,
-        "mrq": "2026-09-30",
-        "forward_pe": 19.8,
-        "trailing_pe": 24.0,
-        "fcf_yield_pct": 2.57,
-        "roe_pct": 32.3,
-        "debt_eq_pct": 42,
-        "price_to_book": 6.6,
-        "fonda_source": [
-          "fcf:comptes"
-        ],
-        "target_mean_price": 840.88,
-        "target_upside_pct": 19.2,
-        "target_analysts": 59,
-        "confiance": 1.0,
-        "sources": [
-          "Yahoo Finance",
-          "Finnhub"
-        ],
-        "devise_cotation": "USD",
-        "conversion_pct": 76,
-        "net_margin_exercice_pct": 30.5,
-        "note": {
-          "total": 81,
-          "blocs": {
-            "q": {
-              "pts": 29.8,
-              "max": 35,
-              "dispo": 35,
-              "sur": 35
-            },
-            "c": {
-              "pts": 20.3,
-              "max": 25,
-              "dispo": 25,
-              "sur": 25
-            },
-            "v": {
-              "pts": 17.1,
-              "max": 25,
-              "dispo": 25,
-              "sur": 25
-            },
-            "m": {
-              "pts": 13.4,
-              "max": 15,
-              "dispo": 15,
-              "sur": 15
-            }
-          },
-          "criteres": [
-            {
-              "bloc": "q",
-              "id": "marge",
-              "max": 9,
-              "pts": 9.0,
-              "valeur": 29.8,
-              "phrase": "Sur 100 € de ventes, il reste 29,8 € de bénéfice net (médiane de 16 exercices)",
-              "motif": null
-            },
-            {
-              "bloc": "q",
-              "id": "roe",
-              "max": 9,
-              "pts": 9.0,
-              "valeur": 32.3,
-              "phrase": "Chaque 100 € de capitaux propres rapportent 32,3 € par an",
-              "motif": null
-            },
-            {
-              "bloc": "q",
-              "id": "conversion",
-              "max": 7,
-              "pts": 3.2,
-              "valeur": 76,
-              "phrase": "Sur 100 € de bénéfice comptable, 76 € finissent en cash réel",
-              "motif": null
-            },
-            {
-              "bloc": "q",
-              "id": "bilan",
-              "max": 5,
-              "pts": 3.6,
-              "valeur": 42,
-              "phrase": "Dette à 42 % des capitaux propres",
-              "motif": null
-            },
-            {
-              "bloc": "q",
-              "id": "constance",
-              "max": 5,
-              "pts": 5.0,
-              "valeur": 100,
-              "phrase": "Bénéficiaire 16 années sur les 16 connues",
-              "motif": null
-            },
-            {
-              "bloc": "c",
-              "id": "ca",
-              "max": 7,
-              "pts": 7.0,
-              "valeur": 36.0,
-              "phrase": "Chiffre d'affaires en croissance de 36 % par an sur 15 ans",
-              "motif": null
-            },
-            {
-              "bloc": "c",
-              "id": "bpa",
-              "max": 7,
-              "pts": 7.0,
-              "valeur": 42.5,
-              "phrase": "Bénéfice par action en croissance de 42,5 % par an, dilution comprise sur 11 ans",
-              "motif": null
-            },
-            {
-              "bloc": "c",
-              "id": "regularite",
-              "max": 4,
-              "pts": 3.5,
-              "valeur": 93,
-              "phrase": "Le CA progresse 14 années sur 15",
-              "motif": null
-            },
-            {
-              "bloc": "c",
-              "id": "attendu",
-              "max": 7,
-              "pts": 2.8,
-              "valeur": 16.1,
-              "phrase": "Les analystes attendent 16,1 % de croissance annuelle du bénéfice (estimation, pas une publication)",
-              "motif": null
-            },
-            {
-              "bloc": "v",
-              "id": "histoire",
-              "max": 8,
-              "pts": 7.8,
-              "valeur": 0.73,
-              "phrase": "Payée 24× ses bénéfices, contre 32,9× en médiane sur 10 exercices",
-              "motif": null
-            },
-            {
-              "bloc": "v",
-              "id": "peg",
-              "max": 7,
-              "pts": 6.2,
-              "valeur": 1.23,
-              "phrase": "PER prévisionnel 19,8× pour 16,1 % de croissance retenue (la plus prudente des deux) : PEG 1,23",
-              "motif": null
-            },
-            {
-              "bloc": "v",
-              "id": "rdt_benefices",
-              "max": 5,
-              "pts": 2.1,
-              "valeur": 5.1,
-              "phrase": "100 € investis achètent 5,1 € de bénéfices attendus",
-              "motif": null
-            },
-            {
-              "bloc": "v",
-              "id": "rdt_cash",
-              "max": 5,
-              "pts": 1.0,
-              "valeur": 2.57,
-              "phrase": "L'entreprise génère 2,6 % de sa capitalisation en cash chaque année",
-              "motif": null
-            },
-            {
-              "bloc": "m",
-              "id": "momentum",
-              "max": 6,
-              "pts": 5.0,
-              "valeur": 0.01,
-              "phrase": "+0 % en douze mois (dernier mois écarté) pour 42 % de volatilité annuelle",
-              "motif": null
-            },
-            {
-              "bloc": "m",
-              "id": "sommet",
-              "max": 4,
-              "pts": 3.5,
-              "valeur": -9.2,
-              "phrase": "À 9,2 % sous son plus haut de 52 semaines",
-              "motif": null
-            },
-            {
-              "bloc": "m",
-              "id": "position",
-              "max": 3,
-              "pts": 3.0,
-              "valeur": 0.35,
-              "phrase": "À 0,3σ de sa tendance sur 10 ans",
-              "motif": null
-            },
-            {
-              "bloc": "m",
-              "id": "dynamique",
-              "max": 2,
-              "pts": 1.9,
-              "valeur": 4.11,
-              "phrase": "Moyenne 21 jours en hausse de 4,1 % sur cinq séances",
-              "motif": null
-            }
-          ],
-          "couverture": 100
-        }
-      },
-      "justification": "Score 81/100 — Golden Cross récent (12j), cours proche de sa droite de régression, RSI en zone favorable, croissance CA solide (26% a/a), marges excellentes (31%), consensus analystes très favorable.",
-      "rank": 4,
-      "rank_prev": 6,
-      "rank_delta": 2
     },
     {
       "ticker": "MU",
@@ -1072,25 +804,25 @@
       "sector": "Technologie",
       "score": 81,
       "badge": null,
-      "change": "down",
+      "change": "up",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 24,
-        "cross_spread_pct": -8.18,
-        "cross_slope_mm21_pct": 2.7,
+        "cross_days_ago": 25,
+        "cross_spread_pct": -8.61,
+        "cross_slope_mm21_pct": 1.94,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
         "val_pts": 0,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -42.4,
+        "drawdown_52w_pct": -43.9,
         "high_52w": 1212.94,
         "fibo": {
           "swing_low": 285.15,
           "swing_high": 1212.94,
           "rally_pct": 325.4,
-          "retrace_pct": 55.5,
+          "retrace_pct": 57.4,
           "closest_fibo": "zone Fibo 50%",
           "fibo_levels": {
             "23.6": 993.98,
@@ -1100,22 +832,22 @@
             "78.6": 483.69
           }
         },
-        "rsi": 43.3,
-        "mm21": 747.54,
-        "mm200": 814.15,
-        "regression_z": 2.11,
+        "rsi": 41.5,
+        "mm21": 745.09,
+        "mm200": 815.25,
+        "regression_z": 2.05,
         "regression_signal": "surachat",
-        "regression_pente_pct": 23.9,
-        "regression_sigma": 0.4787,
-        "prix_tendance": 254.52,
-        "decote_pct": -174.3,
+        "regression_pente_pct": 24.0,
+        "regression_sigma": 0.4792,
+        "prix_tendance": 255.17,
+        "decote_pct": -166.5,
         "regression_window_years": 10,
         "regression_window_reason": "tech_10y",
-        "mom_12_1_pct": 200.2,
-        "mom_vol_ann_pct": 72.4,
-        "mom_ratio": 1.52,
-        "pente_mm21_5j_pct": 2.7,
-        "prix": 698.22,
+        "mom_12_1_pct": 187.9,
+        "mom_vol_ann_pct": 72.6,
+        "mom_ratio": 1.46,
+        "pente_mm21_5j_pct": 1.94,
+        "prix": 680.03,
         "devise": "USD",
         "nom_complet": "Micron Technology, Inc.",
         "rev_growth_pct": 366.3,
@@ -1132,7 +864,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 1249.31,
-        "target_upside_pct": 78.9,
+        "target_upside_pct": 83.7,
         "target_analysts": 45,
         "confiance": 0.85,
         "sources": [
@@ -1248,8 +980,8 @@
               "id": "attendu",
               "max": 7,
               "pts": 7.0,
-              "valeur": 72.7,
-              "phrase": "Les analystes attendent 72,7 % de croissance annuelle du bénéfice (estimation, pas une publication)",
+              "valeur": 72.8,
+              "phrase": "Les analystes attendent 72,8 % de croissance annuelle du bénéfice (estimation, pas une publication)",
               "motif": null
             },
             {
@@ -1293,8 +1025,8 @@
               "id": "momentum",
               "max": 6,
               "pts": 6.0,
-              "valeur": 1.52,
-              "phrase": "+200 % en douze mois (dernier mois écarté) pour 72 % de volatilité annuelle",
+              "valeur": 1.46,
+              "phrase": "+188 % en douze mois (dernier mois écarté) pour 73 % de volatilité annuelle",
               "motif": null
             },
             {
@@ -1302,36 +1034,36 @@
               "id": "sommet",
               "max": 4,
               "pts": 0.0,
-              "valeur": -42.4,
-              "phrase": "À 42,4 % sous son plus haut de 52 semaines",
+              "valeur": -43.9,
+              "phrase": "À 43,9 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
               "bloc": "m",
               "id": "position",
               "max": 3,
-              "pts": 1.3,
-              "valeur": 2.11,
-              "phrase": "À 2,1σ de sa tendance sur 10 ans",
+              "pts": 1.4,
+              "valeur": 2.05,
+              "phrase": "À 2σ de sa tendance sur 10 ans",
               "motif": null
             },
             {
               "bloc": "m",
               "id": "dynamique",
               "max": 2,
-              "pts": 1.5,
-              "valeur": 2.7,
-              "phrase": "Moyenne 21 jours en hausse de 2,7 % sur cinq séances",
+              "pts": 1.4,
+              "valeur": 1.94,
+              "phrase": "Moyenne 21 jours en hausse de 1,9 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 81/100 — ⚠ Death Cross récent (24j) — signal baissier actif, prix en surachat régression (+2.1σ) — prudence, RSI en zone favorable, ⚠ -42.4% sous le top 52w — trend probablement cassée, croissance CA solide (366% a/a), marges excellentes (69%). ⚠ Croissance CA suspectement élevée : 366%",
-      "rank": 5,
-      "rank_prev": 4,
-      "rank_delta": -1
+      "justification": "Score 81/100 — ⚠ Death Cross récent (25j) — signal baissier actif, prix en surachat régression (+2.0σ) — prudence, RSI en zone favorable, ⚠ -43.9% sous le top 52w — trend probablement cassée, croissance CA solide (366% a/a), marges excellentes (69%). ⚠ Croissance CA suspectement élevée : 366%",
+      "rank": 4,
+      "rank_prev": 5,
+      "rank_delta": 1
     },
     {
       "ticker": "PYPL",
@@ -1340,7 +1072,7 @@
       "sector": "Finance",
       "score": 81,
       "badge": null,
-      "change": "down",
+      "change": "up",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "golden",
@@ -1597,9 +1329,9 @@
         }
       },
       "justification": "Score 81/100 — prix sous sa droite de régression (-0.9σ), RSI en zone favorable, correction modérée -12.1% sous le top (zone Fibo 23.6%), marges positives.",
-      "rank": 6,
-      "rank_prev": 5,
-      "rank_delta": -1
+      "rank": 5,
+      "rank_prev": 6,
+      "rank_delta": 1
     },
     {
       "ticker": "ADBE",
@@ -1613,32 +1345,32 @@
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 28,
-        "cross_spread_pct": -12.84,
-        "cross_slope_mm21_pct": -2.7,
+        "cross_days_ago": 29,
+        "cross_spread_pct": -13.16,
+        "cross_slope_mm21_pct": -2.76,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
         "val_pts": 0,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -42.8,
-        "high_52w": 352.51,
+        "drawdown_52w_pct": -42.2,
+        "high_52w": 349.99,
         "fibo": null,
-        "rsi": 37.7,
-        "mm21": 208.89,
-        "mm200": 239.65,
-        "regression_z": -2.41,
+        "rsi": 38.2,
+        "mm21": 207.89,
+        "mm200": 239.39,
+        "regression_z": -2.4,
         "regression_signal": "survente",
-        "regression_pente_pct": 7.6,
+        "regression_pente_pct": 7.5,
         "regression_sigma": 0.3696,
-        "prix_tendance": 491.91,
-        "decote_pct": 59.0,
+        "prix_tendance": 491.11,
+        "decote_pct": 58.8,
         "regression_window_years": 10,
         "regression_window_reason": "tech_10y",
-        "mom_12_1_pct": -36.4,
+        "mom_12_1_pct": -36.8,
         "mom_vol_ann_pct": 37.9,
-        "mom_ratio": -1.2,
-        "pente_mm21_5j_pct": -2.7,
-        "prix": 201.79,
+        "mom_ratio": -1.21,
+        "pente_mm21_5j_pct": -2.76,
+        "prix": 202.2,
         "devise": "USD",
         "nom_complet": "Adobe Inc.",
         "rev_growth_pct": 10.8,
@@ -1655,7 +1387,7 @@
           "fcf"
         ],
         "target_mean_price": 232.39,
-        "target_upside_pct": 15.2,
+        "target_upside_pct": 14.9,
         "target_analysts": 33,
         "confiance": 1.0,
         "sources": [
@@ -1771,8 +1503,8 @@
               "id": "attendu",
               "max": 7,
               "pts": 3.6,
-              "valeur": 20.4,
-              "phrase": "Les analystes attendent 20,4 % de croissance annuelle du bénéfice (estimation, pas une publication)",
+              "valeur": 20.5,
+              "phrase": "Les analystes attendent 20,5 % de croissance annuelle du bénéfice (estimation, pas une publication)",
               "motif": null
             },
             {
@@ -1816,8 +1548,8 @@
               "id": "momentum",
               "max": 6,
               "pts": 1.0,
-              "valeur": -1.2,
-              "phrase": "-36 % en douze mois (dernier mois écarté) pour 38 % de volatilité annuelle",
+              "valeur": -1.21,
+              "phrase": "-37 % en douze mois (dernier mois écarté) pour 38 % de volatilité annuelle",
               "motif": null
             },
             {
@@ -1825,8 +1557,8 @@
               "id": "sommet",
               "max": 4,
               "pts": 0.0,
-              "valeur": -42.8,
-              "phrase": "À 42,8 % sous son plus haut de 52 semaines",
+              "valeur": -42.2,
+              "phrase": "À 42,2 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -1834,7 +1566,7 @@
               "id": "position",
               "max": 3,
               "pts": 1.2,
-              "valeur": -2.41,
+              "valeur": -2.4,
               "phrase": "À -2,4σ de sa tendance sur 10 ans",
               "motif": null
             },
@@ -1843,18 +1575,286 @@
               "id": "dynamique",
               "max": 2,
               "pts": 0.2,
-              "valeur": -2.7,
-              "phrase": "Moyenne 21 jours en baisse de 2,7 % sur cinq séances",
+              "valeur": -2.76,
+              "phrase": "Moyenne 21 jours en baisse de 2,8 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 80/100 — ⚠ Death Cross récent (28j) — signal baissier actif, prix sous sa droite de régression (-2.4σ), RSI en zone favorable, ⚠ -42.8% sous le top 52w — trend probablement cassée, croissance CA modérée (11% a/a), marges excellentes (27%).",
-      "rank": 7,
-      "rank_prev": 8,
+      "justification": "Score 80/100 — ⚠ Death Cross récent (29j) — signal baissier actif, prix sous sa droite de régression (-2.4σ), RSI en zone favorable, ⚠ -42.2% sous le top 52w — trend probablement cassée, croissance CA modérée (11% a/a), marges excellentes (27%).",
+      "rank": 6,
+      "rank_prev": 7,
       "rank_delta": 1
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "market": "NMS",
+      "sector": "Médias & IA",
+      "score": 80,
+      "badge": null,
+      "change": "down",
+      "breakdown": {
+        "vix_value": 17.69,
+        "cross_regime": "golden",
+        "cross_type": "golden",
+        "cross_days_ago": 13,
+        "cross_spread_pct": 8.65,
+        "cross_slope_mm21_pct": 3.52,
+        "cross_volume_confirmed": false,
+        "signal_dynamics_warning": "",
+        "val_pts": 2,
+        "val_pts_mode": "gc_fresh_inverted",
+        "drawdown_52w_pct": -9.5,
+        "high_52w": 777.0,
+        "fibo": {
+          "swing_low": 524.42,
+          "swing_high": 777.0,
+          "rally_pct": 48.2,
+          "retrace_pct": 29.2,
+          "closest_fibo": "zone Fibo 23.6%",
+          "fibo_levels": {
+            "23.6": 717.39,
+            "38.2": 680.51,
+            "50.0": 650.71,
+            "61.8": 620.9,
+            "78.6": 578.47
+          }
+        },
+        "rsi": 56.3,
+        "mm21": 685.08,
+        "mm200": 630.53,
+        "regression_z": 0.34,
+        "regression_signal": "neutre",
+        "regression_pente_pct": 16.4,
+        "regression_sigma": 0.3018,
+        "prix_tendance": 634.77,
+        "decote_pct": -10.8,
+        "regression_window_years": 10,
+        "regression_window_reason": "tech_10y",
+        "mom_12_1_pct": 0.3,
+        "mom_vol_ann_pct": 41.5,
+        "mom_ratio": 0.01,
+        "pente_mm21_5j_pct": 3.52,
+        "prix": 703.13,
+        "devise": "USD",
+        "nom_complet": "Meta Platforms, Inc.",
+        "rev_growth_pct": 26.1,
+        "net_margin_pct": 31.1,
+        "fcf_margin_pct": 23.2,
+        "mrq": "2026-09-30",
+        "forward_pe": 19.8,
+        "trailing_pe": 24.0,
+        "fcf_yield_pct": 2.57,
+        "roe_pct": 32.3,
+        "debt_eq_pct": 42,
+        "price_to_book": 6.6,
+        "fonda_source": [
+          "fcf:comptes"
+        ],
+        "target_mean_price": 840.88,
+        "target_upside_pct": 19.6,
+        "target_analysts": 59,
+        "confiance": 1.0,
+        "sources": [
+          "Yahoo Finance",
+          "Finnhub"
+        ],
+        "devise_cotation": "USD",
+        "conversion_pct": 76,
+        "net_margin_exercice_pct": 30.5,
+        "note": {
+          "total": 80,
+          "blocs": {
+            "q": {
+              "pts": 29.8,
+              "max": 35,
+              "dispo": 35,
+              "sur": 35
+            },
+            "c": {
+              "pts": 20.3,
+              "max": 25,
+              "dispo": 25,
+              "sur": 25
+            },
+            "v": {
+              "pts": 17.1,
+              "max": 25,
+              "dispo": 25,
+              "sur": 25
+            },
+            "m": {
+              "pts": 13.3,
+              "max": 15,
+              "dispo": 15,
+              "sur": 15
+            }
+          },
+          "criteres": [
+            {
+              "bloc": "q",
+              "id": "marge",
+              "max": 9,
+              "pts": 9.0,
+              "valeur": 29.8,
+              "phrase": "Sur 100 € de ventes, il reste 29,8 € de bénéfice net (médiane de 16 exercices)",
+              "motif": null
+            },
+            {
+              "bloc": "q",
+              "id": "roe",
+              "max": 9,
+              "pts": 9.0,
+              "valeur": 32.3,
+              "phrase": "Chaque 100 € de capitaux propres rapportent 32,3 € par an",
+              "motif": null
+            },
+            {
+              "bloc": "q",
+              "id": "conversion",
+              "max": 7,
+              "pts": 3.2,
+              "valeur": 76,
+              "phrase": "Sur 100 € de bénéfice comptable, 76 € finissent en cash réel",
+              "motif": null
+            },
+            {
+              "bloc": "q",
+              "id": "bilan",
+              "max": 5,
+              "pts": 3.6,
+              "valeur": 42,
+              "phrase": "Dette à 42 % des capitaux propres",
+              "motif": null
+            },
+            {
+              "bloc": "q",
+              "id": "constance",
+              "max": 5,
+              "pts": 5.0,
+              "valeur": 100,
+              "phrase": "Bénéficiaire 16 années sur les 16 connues",
+              "motif": null
+            },
+            {
+              "bloc": "c",
+              "id": "ca",
+              "max": 7,
+              "pts": 7.0,
+              "valeur": 36.0,
+              "phrase": "Chiffre d'affaires en croissance de 36 % par an sur 15 ans",
+              "motif": null
+            },
+            {
+              "bloc": "c",
+              "id": "bpa",
+              "max": 7,
+              "pts": 7.0,
+              "valeur": 42.5,
+              "phrase": "Bénéfice par action en croissance de 42,5 % par an, dilution comprise sur 11 ans",
+              "motif": null
+            },
+            {
+              "bloc": "c",
+              "id": "regularite",
+              "max": 4,
+              "pts": 3.5,
+              "valeur": 93,
+              "phrase": "Le CA progresse 14 années sur 15",
+              "motif": null
+            },
+            {
+              "bloc": "c",
+              "id": "attendu",
+              "max": 7,
+              "pts": 2.8,
+              "valeur": 16.1,
+              "phrase": "Les analystes attendent 16,1 % de croissance annuelle du bénéfice (estimation, pas une publication)",
+              "motif": null
+            },
+            {
+              "bloc": "v",
+              "id": "histoire",
+              "max": 8,
+              "pts": 7.8,
+              "valeur": 0.73,
+              "phrase": "Payée 24× ses bénéfices, contre 32,9× en médiane sur 10 exercices",
+              "motif": null
+            },
+            {
+              "bloc": "v",
+              "id": "peg",
+              "max": 7,
+              "pts": 6.2,
+              "valeur": 1.23,
+              "phrase": "PER prévisionnel 19,8× pour 16,1 % de croissance retenue (la plus prudente des deux) : PEG 1,23",
+              "motif": null
+            },
+            {
+              "bloc": "v",
+              "id": "rdt_benefices",
+              "max": 5,
+              "pts": 2.1,
+              "valeur": 5.1,
+              "phrase": "100 € investis achètent 5,1 € de bénéfices attendus",
+              "motif": null
+            },
+            {
+              "bloc": "v",
+              "id": "rdt_cash",
+              "max": 5,
+              "pts": 1.0,
+              "valeur": 2.57,
+              "phrase": "L'entreprise génère 2,6 % de sa capitalisation en cash chaque année",
+              "motif": null
+            },
+            {
+              "bloc": "m",
+              "id": "momentum",
+              "max": 6,
+              "pts": 5.0,
+              "valeur": 0.01,
+              "phrase": "+0 % en douze mois (dernier mois écarté) pour 42 % de volatilité annuelle",
+              "motif": null
+            },
+            {
+              "bloc": "m",
+              "id": "sommet",
+              "max": 4,
+              "pts": 3.5,
+              "valeur": -9.5,
+              "phrase": "À 9,5 % sous son plus haut de 52 semaines",
+              "motif": null
+            },
+            {
+              "bloc": "m",
+              "id": "position",
+              "max": 3,
+              "pts": 3.0,
+              "valeur": 0.34,
+              "phrase": "À 0,3σ de sa tendance sur 10 ans",
+              "motif": null
+            },
+            {
+              "bloc": "m",
+              "id": "dynamique",
+              "max": 2,
+              "pts": 1.8,
+              "valeur": 3.52,
+              "phrase": "Moyenne 21 jours en hausse de 3,5 % sur cinq séances",
+              "motif": null
+            }
+          ],
+          "couverture": 100
+        }
+      },
+      "justification": "Score 80/100 — Golden Cross récent (13j), cours proche de sa droite de régression, RSI en zone favorable, croissance CA solide (26% a/a), marges excellentes (31%), consensus analystes très favorable.",
+      "rank": 7,
+      "rank_prev": 4,
+      "rank_delta": -3
     },
     {
       "ticker": "NVDA",
@@ -1863,7 +1863,7 @@
       "sector": "Technologie",
       "score": 80,
       "badge": null,
-      "change": "down",
+      "change": "stable",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "death",
@@ -2121,8 +2121,8 @@
       },
       "justification": "Score 80/100 — prix sous sa droite de régression (-1.6σ), RSI en zone favorable, ⚠ -43.5% sous le top 52w — trend probablement cassée, croissance CA solide (103% a/a), marges excellentes (63%), consensus analystes très favorable.",
       "rank": 8,
-      "rank_prev": 7,
-      "rank_delta": -1
+      "rank_prev": 8,
+      "rank_delta": 0
     },
     {
       "ticker": "2330.TW",
@@ -2182,7 +2182,7 @@
         "fcf_margin_pct": 26.1,
         "mrq": "2026-09-30",
         "forward_pe": 14.3,
-        "trailing_pe": 22.3,
+        "trailing_pe": 22.1,
         "fcf_yield_pct": 1.78,
         "roe_pct": 41.9,
         "debt_eq_pct": 15,
@@ -2216,7 +2216,7 @@
               "sur": 25
             },
             "v": {
-              "pts": 15.0,
+              "pts": 15.1,
               "max": 25,
               "dispo": 25,
               "sur": 25
@@ -2314,9 +2314,9 @@
               "bloc": "v",
               "id": "histoire",
               "max": 8,
-              "pts": 4.4,
-              "valeur": 1.29,
-              "phrase": "Payée 22,3× ses bénéfices, contre 17,3× en médiane sur 7 exercices",
+              "pts": 4.5,
+              "valeur": 1.28,
+              "phrase": "Payée 22,1× ses bénéfices, contre 17,3× en médiane sur 7 exercices",
               "motif": null
             },
             {
@@ -2396,27 +2396,27 @@
       "name": "ASML HOLDING",
       "market": "AMS",
       "sector": "Technologie",
-      "score": 78,
+      "score": 77,
       "badge": "EU",
       "change": "stable",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 30,
-        "cross_spread_pct": -11.05,
-        "cross_slope_mm21_pct": 1.96,
+        "cross_days_ago": 31,
+        "cross_spread_pct": -10.85,
+        "cross_slope_mm21_pct": 2.0,
         "cross_volume_confirmed": true,
         "signal_dynamics_warning": "",
         "val_pts": 1,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -24.6,
+        "drawdown_52w_pct": -24.9,
         "high_52w": 1717.03,
         "fibo": {
           "swing_low": 1006.85,
           "swing_high": 1717.03,
           "rally_pct": 70.5,
-          "retrace_pct": 59.5,
+          "retrace_pct": 60.1,
           "closest_fibo": "zone Fibo 50%",
           "fibo_levels": {
             "23.6": 1549.43,
@@ -2426,22 +2426,22 @@
             "78.6": 1158.83
           }
         },
-        "rsi": 53.8,
-        "mm21": 1247.66,
-        "mm200": 1402.66,
-        "regression_z": 0.72,
+        "rsi": 53.1,
+        "mm21": 1251.18,
+        "mm200": 1403.5,
+        "regression_z": 0.7,
         "regression_signal": "neutre",
         "regression_pente_pct": 20.3,
-        "regression_sigma": 0.3099,
-        "prix_tendance": 1037.03,
-        "decote_pct": -24.8,
+        "regression_sigma": 0.3096,
+        "prix_tendance": 1038.34,
+        "decote_pct": -24.3,
         "regression_window_years": 25,
         "regression_window_reason": "cyclical_25y",
-        "mom_12_1_pct": 27.6,
+        "mom_12_1_pct": 27.8,
         "mom_vol_ann_pct": 36.4,
-        "mom_ratio": 0.67,
-        "pente_mm21_5j_pct": 1.96,
-        "prix": 1294.6,
+        "mom_ratio": 0.68,
+        "pente_mm21_5j_pct": 2.0,
+        "prix": 1290.2,
         "devise": "EUR",
         "nom_complet": "ASML Holding N.V.",
         "rev_growth_pct": 55.2,
@@ -2458,7 +2458,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 1989.33,
-        "target_upside_pct": 53.7,
+        "target_upside_pct": 54.2,
         "target_analysts": 33,
         "confiance": 1.0,
         "sources": [
@@ -2468,7 +2468,7 @@
         "conversion_pct": 115,
         "net_margin_exercice_pct": 29.4,
         "note": {
-          "total": 78,
+          "total": 77,
           "blocs": {
             "q": {
               "pts": 33.5,
@@ -2489,7 +2489,7 @@
               "sur": 25
             },
             "m": {
-              "pts": 12.2,
+              "pts": 12.1,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -2618,7 +2618,7 @@
               "id": "momentum",
               "max": 6,
               "pts": 6.0,
-              "valeur": 0.67,
+              "valeur": 0.68,
               "phrase": "+28 % en douze mois (dernier mois écarté) pour 36 % de volatilité annuelle",
               "motif": null
             },
@@ -2626,9 +2626,9 @@
               "bloc": "m",
               "id": "sommet",
               "max": 4,
-              "pts": 1.8,
-              "valeur": -24.6,
-              "phrase": "À 24,6 % sous son plus haut de 52 semaines",
+              "pts": 1.7,
+              "valeur": -24.9,
+              "phrase": "À 24,9 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -2636,7 +2636,7 @@
               "id": "position",
               "max": 3,
               "pts": 3.0,
-              "valeur": 0.72,
+              "valeur": 0.7,
               "phrase": "À 0,7σ de sa tendance sur 25 ans",
               "motif": null
             },
@@ -2645,7 +2645,7 @@
               "id": "dynamique",
               "max": 2,
               "pts": 1.4,
-              "valeur": 1.96,
+              "valeur": 2.0,
               "phrase": "Moyenne 21 jours en hausse de 2 % sur cinq séances",
               "motif": null
             }
@@ -2653,7 +2653,7 @@
           "couverture": 100
         }
       },
-      "justification": "Score 78/100 — ⚠ Death Cross récent (30j) — signal baissier actif, cours proche de sa droite de régression, RSI en zone favorable, croissance CA solide (55% a/a), marges excellentes (34%), consensus analystes très favorable.",
+      "justification": "Score 77/100 — cours proche de sa droite de régression, RSI en zone favorable, croissance CA solide (55% a/a), marges excellentes (34%), consensus analystes très favorable.",
       "rank": 10,
       "rank_prev": 10,
       "rank_delta": 0
@@ -2670,20 +2670,20 @@
         "vix_value": 17.69,
         "cross_regime": "golden",
         "cross_type": "golden",
-        "cross_days_ago": 16,
-        "cross_spread_pct": 26.35,
-        "cross_slope_mm21_pct": 9.94,
+        "cross_days_ago": 17,
+        "cross_spread_pct": 28.03,
+        "cross_slope_mm21_pct": 9.75,
         "cross_volume_confirmed": true,
         "signal_dynamics_warning": "",
         "val_pts": 0,
         "val_pts_mode": "gc_fresh_inverted",
-        "drawdown_52w_pct": 0.0,
+        "drawdown_52w_pct": -0.5,
         "high_52w": 214.82,
         "fibo": {
           "swing_low": 75.23,
           "swing_high": 214.82,
           "rally_pct": 185.6,
-          "retrace_pct": 0.0,
+          "retrace_pct": 0.8,
           "closest_fibo": "< Fibo 23.6%",
           "fibo_levels": {
             "23.6": 181.88,
@@ -2693,29 +2693,29 @@
             "78.6": 105.1
           }
         },
-        "rsi": 77.7,
-        "mm21": 181.52,
-        "mm200": 143.66,
-        "regression_z": 1.06,
+        "rsi": 76.3,
+        "mm21": 184.76,
+        "mm200": 144.32,
+        "regression_z": 1.04,
         "regression_signal": "au-dessus",
         "regression_pente_pct": 29.9,
-        "regression_sigma": 0.2468,
-        "prix_tendance": 165.21,
-        "decote_pct": -30.0,
+        "regression_sigma": 0.2467,
+        "prix_tendance": 165.34,
+        "decote_pct": -29.2,
         "regression_window_years": 10,
         "regression_window_reason": "tech_10y",
         "mom_12_1_pct": 79.3,
         "mom_vol_ann_pct": 53.1,
         "mom_ratio": 1.1,
-        "pente_mm21_5j_pct": 9.94,
-        "prix": 214.82,
+        "pente_mm21_5j_pct": 9.75,
+        "prix": 213.67,
         "devise": "USD",
         "nom_complet": "Fortinet, Inc.",
         "rev_growth_pct": 20.5,
         "net_margin_pct": 29.0,
         "fcf_margin_pct": 32.7,
         "mrq": "2026-09-30",
-        "forward_pe": 54.8,
+        "forward_pe": 54.7,
         "trailing_pe": 69.8,
         "fcf_yield_pct": 1.42,
         "roe_pct": 153.1,
@@ -2725,7 +2725,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 154.52,
-        "target_upside_pct": -28.1,
+        "target_upside_pct": -27.7,
         "target_analysts": 37,
         "confiance": 1.0,
         "sources": [
@@ -2860,7 +2860,7 @@
               "max": 7,
               "pts": 1.1,
               "valeur": 2.67,
-              "phrase": "PER prévisionnel 54,8× pour 20,5 % de croissance retenue (la plus prudente des deux) : PEG 2,67",
+              "phrase": "PER prévisionnel 54,7× pour 20,5 % de croissance retenue (la plus prudente des deux) : PEG 2,67",
               "motif": null
             },
             {
@@ -2895,8 +2895,8 @@
               "id": "sommet",
               "max": 4,
               "pts": 4.0,
-              "valeur": 0.0,
-              "phrase": "Au plus haut de ses 52 dernières semaines",
+              "valeur": -0.5,
+              "phrase": "À 0,5 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -2904,8 +2904,8 @@
               "id": "position",
               "max": 3,
               "pts": 2.9,
-              "valeur": 1.06,
-              "phrase": "À 1,1σ de sa tendance sur 10 ans",
+              "valeur": 1.04,
+              "phrase": "À 1σ de sa tendance sur 10 ans",
               "motif": null
             },
             {
@@ -2913,15 +2913,15 @@
               "id": "dynamique",
               "max": 2,
               "pts": 2.0,
-              "valeur": 9.94,
-              "phrase": "Moyenne 21 jours en hausse de 9,9 % sur cinq séances",
+              "valeur": 9.75,
+              "phrase": "Moyenne 21 jours en hausse de 9,7 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 77/100 — Golden Cross récent (16j) (volume confirmé), légèrement au-dessus de sa régression (+1.1σ), ⚠ collé au top 52w (+0.0%) malgré le Golden Cross frais — extension à surveiller, croissance CA solide (20% a/a), marges excellentes (29%).",
+      "justification": "Score 77/100 — Golden Cross récent (17j) (volume confirmé), légèrement au-dessus de sa régression (+1.0σ), ⚠ collé au top 52w (-0.5%) malgré le Golden Cross frais — extension à surveiller, croissance CA solide (20% a/a), marges excellentes (29%).",
       "rank": 11,
       "rank_prev": 11,
       "rank_delta": 0
@@ -2938,20 +2938,20 @@
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 44,
-        "cross_spread_pct": -15.09,
-        "cross_slope_mm21_pct": 0.62,
+        "cross_days_ago": 45,
+        "cross_spread_pct": -15.32,
+        "cross_slope_mm21_pct": 0.18,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
-        "val_pts": 1,
+        "val_pts": 0,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -29.8,
+        "drawdown_52w_pct": -30.0,
         "high_52w": 401.81,
         "fibo": {
           "swing_low": 272.95,
           "swing_high": 401.81,
           "rally_pct": 47.2,
-          "retrace_pct": 92.9,
+          "retrace_pct": 93.6,
           "closest_fibo": "rally annulé (> 78.6%)",
           "fibo_levels": {
             "23.6": 371.4,
@@ -2961,22 +2961,22 @@
             "78.6": 300.53
           }
         },
-        "rsi": 47.4,
-        "mm21": 282.92,
-        "mm200": 333.2,
-        "regression_z": -0.17,
+        "rsi": 46.7,
+        "mm21": 282.03,
+        "mm200": 333.05,
+        "regression_z": -0.19,
         "regression_signal": "neutre",
         "regression_pente_pct": 20.1,
         "regression_sigma": 0.1773,
-        "prix_tendance": 290.59,
-        "decote_pct": 2.9,
+        "prix_tendance": 290.84,
+        "decote_pct": 3.3,
         "regression_window_years": 10,
         "regression_window_reason": "tech_10y",
-        "mom_12_1_pct": -11.5,
+        "mom_12_1_pct": -11.9,
         "mom_vol_ann_pct": 34.6,
-        "mom_ratio": -0.36,
-        "pente_mm21_5j_pct": 0.62,
-        "prix": 282.05,
+        "mom_ratio": -0.37,
+        "pente_mm21_5j_pct": 0.18,
+        "prix": 281.25,
         "devise": "USD",
         "nom_complet": "Alphabet Inc.",
         "rev_growth_pct": 24.7,
@@ -2993,7 +2993,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 393.44,
-        "target_upside_pct": 39.5,
+        "target_upside_pct": 39.9,
         "target_analysts": 56,
         "confiance": 1.0,
         "sources": [
@@ -3025,7 +3025,7 @@
               "sur": 25
             },
             "m": {
-              "pts": 9.0,
+              "pts": 8.8,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -3154,7 +3154,7 @@
               "id": "momentum",
               "max": 6,
               "pts": 3.8,
-              "valeur": -0.36,
+              "valeur": -0.37,
               "phrase": "-12 % en douze mois (dernier mois écarté) pour 35 % de volatilité annuelle",
               "motif": null
             },
@@ -3162,9 +3162,9 @@
               "bloc": "m",
               "id": "sommet",
               "max": 4,
-              "pts": 1.2,
-              "valeur": -29.8,
-              "phrase": "À 29,8 % sous son plus haut de 52 semaines",
+              "pts": 1.1,
+              "valeur": -30.0,
+              "phrase": "À 30 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -3172,7 +3172,7 @@
               "id": "position",
               "max": 3,
               "pts": 3.0,
-              "valeur": -0.17,
+              "valeur": -0.19,
               "phrase": "À -0,2σ de sa tendance sur 10 ans",
               "motif": null
             },
@@ -3180,16 +3180,16 @@
               "bloc": "m",
               "id": "dynamique",
               "max": 2,
-              "pts": 1.0,
-              "valeur": 0.62,
-              "phrase": "Moyenne 21 jours en hausse de 0,6 % sur cinq séances",
+              "pts": 0.9,
+              "valeur": 0.18,
+              "phrase": "Moyenne 21 jours en hausse de 0,2 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 77/100 — cours proche de sa droite de régression, RSI en zone favorable, croissance CA solide (25% a/a), marges excellentes (50%), consensus analystes très favorable.",
+      "justification": "Score 77/100 — cours proche de sa droite de régression, RSI en zone favorable, ⚠ -30.0% sous le top 52w — trend probablement cassée, croissance CA solide (25% a/a), marges excellentes (50%), consensus analystes très favorable.",
       "rank": 12,
       "rank_prev": 12,
       "rank_delta": 0
@@ -3206,32 +3206,32 @@
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 294,
-        "cross_spread_pct": -15.21,
-        "cross_slope_mm21_pct": 0.48,
+        "cross_days_ago": 295,
+        "cross_spread_pct": -14.96,
+        "cross_slope_mm21_pct": 0.44,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
         "val_pts": 0,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -58.3,
-        "high_52w": 660.57,
+        "drawdown_52w_pct": -57.9,
+        "high_52w": 653.21,
         "fibo": null,
-        "rsi": 41.7,
-        "mm21": 277.12,
-        "mm200": 326.82,
+        "rsi": 41.2,
+        "mm21": 277.18,
+        "mm200": 325.92,
         "regression_z": -3.29,
         "regression_signal": "survente",
-        "regression_pente_pct": 15.3,
-        "regression_sigma": 0.295,
-        "prix_tendance": 728.61,
+        "regression_pente_pct": 15.2,
+        "regression_sigma": 0.2955,
+        "prix_tendance": 727.7,
         "decote_pct": 62.2,
         "regression_window_years": 10,
         "regression_window_reason": "tech_10y",
-        "mom_12_1_pct": -56.4,
+        "mom_12_1_pct": -56.2,
         "mom_vol_ann_pct": 44.9,
-        "mom_ratio": -1.85,
-        "pente_mm21_5j_pct": 0.48,
-        "prix": 275.7,
+        "mom_ratio": -1.84,
+        "pente_mm21_5j_pct": 0.44,
+        "prix": 274.99,
         "devise": "USD",
         "nom_complet": "Intuit Inc.",
         "rev_growth_pct": 12.1,
@@ -3248,7 +3248,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 355.49,
-        "target_upside_pct": 28.9,
+        "target_upside_pct": 29.3,
         "target_analysts": 32,
         "confiance": 1.0,
         "sources": [
@@ -3364,8 +3364,8 @@
               "id": "attendu",
               "max": 7,
               "pts": 4.1,
-              "valeur": 23.4,
-              "phrase": "Les analystes attendent 23,4 % de croissance annuelle du bénéfice (estimation, pas une publication)",
+              "valeur": 23.6,
+              "phrase": "Les analystes attendent 23,6 % de croissance annuelle du bénéfice (estimation, pas une publication)",
               "motif": null
             },
             {
@@ -3409,7 +3409,7 @@
               "id": "momentum",
               "max": 6,
               "pts": 0.0,
-              "valeur": -1.85,
+              "valeur": -1.84,
               "phrase": "-56 % en douze mois (dernier mois écarté) pour 45 % de volatilité annuelle",
               "motif": null
             },
@@ -3418,8 +3418,8 @@
               "id": "sommet",
               "max": 4,
               "pts": 0.0,
-              "valeur": -58.3,
-              "phrase": "À 58,3 % sous son plus haut de 52 semaines",
+              "valeur": -57.9,
+              "phrase": "À 57,9 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -3436,15 +3436,15 @@
               "id": "dynamique",
               "max": 2,
               "pts": 1.0,
-              "valeur": 0.48,
-              "phrase": "Moyenne 21 jours en hausse de 0,5 % sur cinq séances",
+              "valeur": 0.44,
+              "phrase": "Moyenne 21 jours en hausse de 0,4 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 77/100 — prix sous sa droite de régression (-3.3σ), RSI en zone favorable, ⚠ -58.3% sous le top 52w — trend probablement cassée, croissance CA modérée (12% a/a), marges excellentes (22%), consensus analystes positif.",
+      "justification": "Score 77/100 — prix sous sa droite de régression (-3.3σ), RSI en zone favorable, ⚠ -57.9% sous le top 52w — trend probablement cassée, croissance CA modérée (12% a/a), marges excellentes (22%), consensus analystes positif.",
       "rank": 13,
       "rank_prev": 13,
       "rank_delta": 0
@@ -3461,21 +3461,21 @@
         "vix_value": 17.69,
         "cross_regime": "golden",
         "cross_type": "golden",
-        "cross_days_ago": 5,
-        "cross_spread_pct": 2.8,
-        "cross_slope_mm21_pct": 3.03,
+        "cross_days_ago": 6,
+        "cross_spread_pct": 2.54,
+        "cross_slope_mm21_pct": 2.47,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
         "val_pts": 3,
         "val_pts_mode": "gc_fresh_inverted",
-        "drawdown_52w_pct": -16.6,
+        "drawdown_52w_pct": -17.8,
         "high_52w": 1682.43,
         "fibo": {
           "swing_low": 900.56,
           "swing_high": 1682.43,
           "rally_pct": 86.8,
-          "retrace_pct": 35.6,
-          "closest_fibo": "zone Fibo 23.6%",
+          "retrace_pct": 38.2,
+          "closest_fibo": "zone Fibo 38.2%",
           "fibo_levels": {
             "23.6": 1497.91,
             "38.2": 1383.76,
@@ -3484,22 +3484,22 @@
             "78.6": 1067.88
           }
         },
-        "rsi": 51.6,
-        "mm21": 1395.71,
-        "mm200": 1357.63,
-        "regression_z": 0.03,
+        "rsi": 50.0,
+        "mm21": 1393.79,
+        "mm200": 1359.25,
+        "regression_z": -0.05,
         "regression_signal": "neutre",
         "regression_pente_pct": 28.7,
         "regression_sigma": 0.1899,
-        "prix_tendance": 1395.01,
-        "decote_pct": -0.6,
+        "prix_tendance": 1396.61,
+        "decote_pct": 0.9,
         "regression_window_years": 10,
         "regression_window_reason": "tech_10y",
-        "mom_12_1_pct": 43.2,
+        "mom_12_1_pct": 50.3,
         "mom_vol_ann_pct": 49.2,
-        "mom_ratio": 0.73,
-        "pente_mm21_5j_pct": 3.03,
-        "prix": 1403.98,
+        "mom_ratio": 0.83,
+        "pente_mm21_5j_pct": 2.47,
+        "prix": 1383.47,
         "devise": "USD",
         "nom_complet": "Monolithic Power Systems, Inc.",
         "rev_growth_pct": 63.1,
@@ -3507,7 +3507,7 @@
         "fcf_margin_pct": 23.8,
         "mrq": "2026-09-30",
         "forward_pe": 29.7,
-        "trailing_pe": 76.3,
+        "trailing_pe": 75.8,
         "fcf_yield_pct": 0.98,
         "roe_pct": 24.5,
         "debt_eq_pct": 1,
@@ -3516,7 +3516,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 1831.36,
-        "target_upside_pct": 30.4,
+        "target_upside_pct": 32.4,
         "target_analysts": 14,
         "confiance": 1.0,
         "sources": [
@@ -3542,13 +3542,13 @@
               "sur": 25
             },
             "v": {
-              "pts": 10.1,
+              "pts": 10.2,
               "max": 25,
               "dispo": 25,
               "sur": 25
             },
             "m": {
-              "pts": 13.3,
+              "pts": 13.0,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -3640,9 +3640,9 @@
               "bloc": "v",
               "id": "histoire",
               "max": 8,
-              "pts": 4.3,
-              "valeur": 1.3,
-              "phrase": "Payée 76,3× ses bénéfices, contre 58,7× en médiane sur 13 exercices",
+              "pts": 4.4,
+              "valeur": 1.29,
+              "phrase": "Payée 75,8× ses bénéfices, contre 58,7× en médiane sur 13 exercices",
               "motif": null
             },
             {
@@ -3677,17 +3677,17 @@
               "id": "momentum",
               "max": 6,
               "pts": 6.0,
-              "valeur": 0.73,
-              "phrase": "+43 % en douze mois (dernier mois écarté) pour 49 % de volatilité annuelle",
+              "valeur": 0.83,
+              "phrase": "+50 % en douze mois (dernier mois écarté) pour 49 % de volatilité annuelle",
               "motif": null
             },
             {
               "bloc": "m",
               "id": "sommet",
               "max": 4,
-              "pts": 2.7,
-              "valeur": -16.6,
-              "phrase": "À 16,6 % sous son plus haut de 52 semaines",
+              "pts": 2.5,
+              "valeur": -17.8,
+              "phrase": "À 17,8 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -3695,24 +3695,24 @@
               "id": "position",
               "max": 3,
               "pts": 3.0,
-              "valeur": 0.03,
-              "phrase": "À 0σ de sa tendance sur 10 ans",
+              "valeur": -0.05,
+              "phrase": "À -0,1σ de sa tendance sur 10 ans",
               "motif": null
             },
             {
               "bloc": "m",
               "id": "dynamique",
               "max": 2,
-              "pts": 1.6,
-              "valeur": 3.03,
-              "phrase": "Moyenne 21 jours en hausse de 3 % sur cinq séances",
+              "pts": 1.5,
+              "valeur": 2.47,
+              "phrase": "Moyenne 21 jours en hausse de 2,5 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 77/100 — Golden Cross frais (5j) — fenêtre signal optimale, cours proche de sa droite de régression, RSI en zone favorable, croissance CA solide (63% a/a), marges excellentes (24%).",
+      "justification": "Score 77/100 — Golden Cross frais (6j) — fenêtre signal optimale, cours proche de sa droite de régression, RSI en zone favorable, croissance CA solide (63% a/a), marges excellentes (24%).",
       "rank": 14,
       "rank_prev": 14,
       "rank_delta": 0
@@ -3729,20 +3729,20 @@
         "vix_value": 17.69,
         "cross_regime": "golden",
         "cross_type": "golden",
-        "cross_days_ago": 281,
-        "cross_spread_pct": 6.47,
-        "cross_slope_mm21_pct": -0.79,
+        "cross_days_ago": 282,
+        "cross_spread_pct": 6.29,
+        "cross_slope_mm21_pct": -0.82,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
         "val_pts": 5,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -4.2,
+        "drawdown_52w_pct": -4.3,
         "high_52w": 380.22,
         "fibo": {
           "swing_low": 296.44,
           "swing_high": 380.22,
           "rally_pct": 28.3,
-          "retrace_pct": 19.1,
+          "retrace_pct": 19.7,
           "closest_fibo": "< Fibo 23.6%",
           "fibo_levels": {
             "23.6": 360.45,
@@ -3752,22 +3752,22 @@
             "78.6": 314.37
           }
         },
-        "rsi": 51.6,
-        "mm21": 363.63,
-        "mm200": 341.53,
-        "regression_z": 0.88,
+        "rsi": 50.9,
+        "mm21": 363.21,
+        "mm200": 341.71,
+        "regression_z": 0.87,
         "regression_signal": "neutre",
         "regression_pente_pct": 11.9,
         "regression_sigma": 0.1314,
-        "prix_tendance": 324.27,
-        "decote_pct": -12.3,
+        "prix_tendance": 324.5,
+        "decote_pct": -12.1,
         "regression_window_years": 20,
         "regression_window_reason": "standard_20y",
-        "mom_12_1_pct": 23.7,
+        "mom_12_1_pct": 24.3,
         "mom_vol_ann_pct": 18.4,
-        "mom_ratio": 1.16,
-        "pente_mm21_5j_pct": -0.79,
-        "prix": 364.23,
+        "mom_ratio": 1.18,
+        "pente_mm21_5j_pct": -0.82,
+        "prix": 363.74,
         "devise": "USD",
         "nom_complet": "Chubb Limited",
         "rev_growth_pct": 0.3,
@@ -3782,7 +3782,7 @@
         "price_to_book": 1.9,
         "fonda_source": null,
         "target_mean_price": 378.04,
-        "target_upside_pct": 3.8,
+        "target_upside_pct": 3.9,
         "target_analysts": 23,
         "confiance": 1.0,
         "sources": [
@@ -3808,7 +3808,7 @@
               "sur": 25
             },
             "v": {
-              "pts": 18.3,
+              "pts": 18.2,
               "max": 25,
               "dispo": 25,
               "sur": 25
@@ -3898,16 +3898,16 @@
               "id": "attendu",
               "max": 7,
               "pts": 1.3,
-              "valeur": 7.3,
-              "phrase": "Les analystes attendent 7,3 % de croissance annuelle du bénéfice (estimation, pas une publication)",
+              "valeur": 7.4,
+              "phrase": "Les analystes attendent 7,4 % de croissance annuelle du bénéfice (estimation, pas une publication)",
               "motif": null
             },
             {
               "bloc": "v",
               "id": "histoire",
               "max": 8,
-              "pts": 6.6,
-              "valeur": 0.93,
+              "pts": 6.5,
+              "valeur": 0.94,
               "phrase": "Payée 12,7× ses bénéfices, contre 13,6× en médiane sur 15 exercices",
               "motif": null
             },
@@ -3943,7 +3943,7 @@
               "id": "momentum",
               "max": 6,
               "pts": 6.0,
-              "valeur": 1.16,
+              "valeur": 1.18,
               "phrase": "+24 % en douze mois (dernier mois écarté) pour 18 % de volatilité annuelle",
               "motif": null
             },
@@ -3952,8 +3952,8 @@
               "id": "sommet",
               "max": 4,
               "pts": 4.0,
-              "valeur": -4.2,
-              "phrase": "À 4,2 % sous son plus haut de 52 semaines",
+              "valeur": -4.3,
+              "phrase": "À 4,3 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -3961,7 +3961,7 @@
               "id": "position",
               "max": 3,
               "pts": 3.0,
-              "valeur": 0.88,
+              "valeur": 0.87,
               "phrase": "À 0,9σ de sa tendance sur 20 ans",
               "motif": null
             },
@@ -3970,7 +3970,7 @@
               "id": "dynamique",
               "max": 2,
               "pts": 0.7,
-              "valeur": -0.79,
+              "valeur": -0.82,
               "phrase": "Moyenne 21 jours en baisse de 0,8 % sur cinq séances",
               "motif": null
             }
@@ -3978,7 +3978,7 @@
           "couverture": 100
         }
       },
-      "justification": "Score 75/100 — cours proche de sa droite de régression, RSI en zone favorable, pullback sain -4.2% sous le top 52w (zone d'entrée favorable, < Fibo 23.6%), marges excellentes (18%).",
+      "justification": "Score 75/100 — cours proche de sa droite de régression, RSI en zone favorable, pullback sain -4.3% sous le top 52w (zone d'entrée favorable, < Fibo 23.6%), marges excellentes (18%).",
       "rank": 15,
       "rank_prev": 15,
       "rank_delta": 0
@@ -3995,20 +3995,20 @@
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 40,
-        "cross_spread_pct": -29.19,
-        "cross_slope_mm21_pct": -2.13,
+        "cross_days_ago": 41,
+        "cross_spread_pct": -29.77,
+        "cross_slope_mm21_pct": -2.36,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
         "val_pts": 0,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -59.6,
+        "drawdown_52w_pct": -60.3,
         "high_52w": 721.14,
         "fibo": {
           "swing_low": 255.69,
           "swing_high": 721.14,
           "rally_pct": 182.0,
-          "retrace_pct": 92.4,
+          "retrace_pct": 93.4,
           "closest_fibo": "rally annulé (> 78.6%)",
           "fibo_levels": {
             "23.6": 611.3,
@@ -4018,22 +4018,22 @@
             "78.6": 355.3
           }
         },
-        "rsi": 40.4,
-        "mm21": 312.44,
-        "mm200": 441.22,
-        "regression_z": 1.09,
+        "rsi": 39.2,
+        "mm21": 309.62,
+        "mm200": 440.89,
+        "regression_z": 1.05,
         "regression_signal": "au-dessus",
         "regression_pente_pct": 13.7,
-        "regression_sigma": 0.5473,
-        "prix_tendance": 160.76,
-        "decote_pct": -81.1,
+        "regression_sigma": 0.5472,
+        "prix_tendance": 160.98,
+        "decote_pct": -77.8,
         "regression_window_years": 25,
         "regression_window_reason": "cyclical_25y",
-        "mom_12_1_pct": 17.1,
+        "mom_12_1_pct": 14.1,
         "mom_vol_ann_pct": 51.7,
-        "mom_ratio": 0.3,
-        "pente_mm21_5j_pct": -2.13,
-        "prix": 291.13,
+        "mom_ratio": 0.25,
+        "pente_mm21_5j_pct": -2.36,
+        "prix": 286.24,
         "devise": "USD",
         "nom_complet": "Applied Materials, Inc.",
         "rev_growth_pct": 53.1,
@@ -4041,7 +4041,7 @@
         "fcf_margin_pct": 20.1,
         "mrq": "2026-10-25",
         "forward_pe": 11.5,
-        "trailing_pe": 23.2,
+        "trailing_pe": 22.7,
         "fcf_yield_pct": 2.53,
         "roe_pct": 43.4,
         "debt_eq_pct": 28,
@@ -4050,7 +4050,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 539.69,
-        "target_upside_pct": 85.4,
+        "target_upside_pct": 88.5,
         "target_analysts": 35,
         "confiance": 1.0,
         "sources": [
@@ -4076,13 +4076,13 @@
               "sur": 25
             },
             "v": {
-              "pts": 17.1,
+              "pts": 17.3,
               "max": 25,
               "dispo": 25,
               "sur": 25
             },
             "m": {
-              "pts": 9.2,
+              "pts": 9.0,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -4174,9 +4174,9 @@
               "bloc": "v",
               "id": "histoire",
               "max": 8,
-              "pts": 4.2,
-              "valeur": 1.32,
-              "phrase": "Payée 23,2× ses bénéfices, contre 17,6× en médiane sur 15 exercices",
+              "pts": 4.4,
+              "valeur": 1.29,
+              "phrase": "Payée 22,7× ses bénéfices, contre 17,6× en médiane sur 15 exercices",
               "motif": null
             },
             {
@@ -4210,9 +4210,9 @@
               "bloc": "m",
               "id": "momentum",
               "max": 6,
-              "pts": 6.0,
-              "valeur": 0.3,
-              "phrase": "+17 % en douze mois (dernier mois écarté) pour 52 % de volatilité annuelle",
+              "pts": 5.8,
+              "valeur": 0.25,
+              "phrase": "+14 % en douze mois (dernier mois écarté) pour 52 % de volatilité annuelle",
               "motif": null
             },
             {
@@ -4220,8 +4220,8 @@
               "id": "sommet",
               "max": 4,
               "pts": 0.0,
-              "valeur": -59.6,
-              "phrase": "À 59,6 % sous son plus haut de 52 semaines",
+              "valeur": -60.3,
+              "phrase": "À 60,3 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -4229,7 +4229,7 @@
               "id": "position",
               "max": 3,
               "pts": 2.9,
-              "valeur": 1.09,
+              "valeur": 1.05,
               "phrase": "À 1,1σ de sa tendance sur 25 ans",
               "motif": null
             },
@@ -4238,15 +4238,15 @@
               "id": "dynamique",
               "max": 2,
               "pts": 0.3,
-              "valeur": -2.13,
-              "phrase": "Moyenne 21 jours en baisse de 2,1 % sur cinq séances",
+              "valeur": -2.36,
+              "phrase": "Moyenne 21 jours en baisse de 2,4 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 74/100 — légèrement au-dessus de sa régression (+1.1σ), RSI en zone favorable, ⚠ -59.6% sous le top 52w — trend probablement cassée, croissance CA solide (53% a/a), marges excellentes (29%), consensus analystes très favorable.",
+      "justification": "Score 74/100 — légèrement au-dessus de sa régression (+1.1σ), RSI en zone favorable, ⚠ -60.3% sous le top 52w — trend probablement cassée, croissance CA solide (53% a/a), marges excellentes (29%), consensus analystes très favorable.",
       "rank": 16,
       "rank_prev": 16,
       "rank_delta": 0
@@ -4263,9 +4263,9 @@
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 14,
-        "cross_spread_pct": -5.54,
-        "cross_slope_mm21_pct": -0.52,
+        "cross_days_ago": 15,
+        "cross_spread_pct": -5.58,
+        "cross_slope_mm21_pct": -0.44,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
         "val_pts": 3,
@@ -4276,7 +4276,7 @@
           "swing_low": 253.7,
           "swing_high": 314.05,
           "rally_pct": 23.8,
-          "retrace_pct": 82.5,
+          "retrace_pct": 82.7,
           "closest_fibo": "rally annulé (> 78.6%)",
           "fibo_levels": {
             "23.6": 299.81,
@@ -4286,22 +4286,22 @@
             "78.6": 266.61
           }
         },
-        "rsi": 46.9,
-        "mm21": 262.54,
-        "mm200": 277.95,
+        "rsi": 46.7,
+        "mm21": 262.45,
+        "mm200": 277.97,
         "regression_z": -1.69,
         "regression_signal": "survente",
-        "regression_pente_pct": 14.2,
+        "regression_pente_pct": 14.1,
         "regression_sigma": 0.2859,
-        "prix_tendance": 428.27,
+        "prix_tendance": 428.43,
         "decote_pct": 38.3,
         "regression_window_years": 20,
         "regression_window_reason": "standard_20y",
-        "mom_12_1_pct": -2.3,
+        "mom_12_1_pct": -2.0,
         "mom_vol_ann_pct": 28.0,
-        "mom_ratio": -0.09,
-        "pente_mm21_5j_pct": -0.52,
-        "prix": 264.25,
+        "mom_ratio": -0.07,
+        "pente_mm21_5j_pct": -0.44,
+        "prix": 264.13,
         "devise": "USD",
         "nom_complet": "The Cigna Group",
         "rev_growth_pct": 5.6,
@@ -4318,7 +4318,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 342.24,
-        "target_upside_pct": 29.5,
+        "target_upside_pct": 29.6,
         "target_analysts": 25,
         "confiance": 1.0,
         "sources": [
@@ -4350,7 +4350,7 @@
               "sur": 25
             },
             "m": {
-              "pts": 10.8,
+              "pts": 11.0,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -4478,8 +4478,8 @@
               "bloc": "m",
               "id": "momentum",
               "max": 6,
-              "pts": 4.7,
-              "valeur": -0.09,
+              "pts": 4.8,
+              "valeur": -0.07,
               "phrase": "-2 % en douze mois (dernier mois écarté) pour 28 % de volatilité annuelle",
               "motif": null
             },
@@ -4505,46 +4505,314 @@
               "bloc": "m",
               "id": "dynamique",
               "max": 2,
-              "pts": 0.7,
-              "valeur": -0.52,
-              "phrase": "Moyenne 21 jours en baisse de 0,5 % sur cinq séances",
+              "pts": 0.8,
+              "valeur": -0.44,
+              "phrase": "Moyenne 21 jours en baisse de 0,4 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 74/100 — ⚠ Death Cross récent (14j) — signal baissier actif, prix sous sa droite de régression (-1.7σ), RSI en zone favorable, correction modérée -15.9% sous le top, croissance CA modérée (6% a/a), marges positives.",
+      "justification": "Score 74/100 — ⚠ Death Cross récent (15j) — signal baissier actif, prix sous sa droite de régression (-1.7σ), RSI en zone favorable, correction modérée -15.9% sous le top, croissance CA modérée (6% a/a), marges positives.",
       "rank": 17,
       "rank_prev": 17,
       "rank_delta": 0
+    },
+    {
+      "ticker": "KEYS",
+      "name": "Keysight Technologies ",
+      "market": "NYQ",
+      "sector": "Technologie",
+      "score": 74,
+      "badge": null,
+      "change": "up",
+      "breakdown": {
+        "vix_value": 17.69,
+        "cross_regime": "death",
+        "cross_type": "death",
+        "cross_days_ago": 35,
+        "cross_spread_pct": -6.29,
+        "cross_slope_mm21_pct": 1.67,
+        "cross_volume_confirmed": false,
+        "signal_dynamics_warning": "",
+        "val_pts": 1,
+        "val_pts_mode": "normal",
+        "drawdown_52w_pct": -24.0,
+        "high_52w": 388.03,
+        "fibo": {
+          "swing_low": 203.19,
+          "swing_high": 388.03,
+          "rally_pct": 91.0,
+          "retrace_pct": 50.3,
+          "closest_fibo": "zone Fibo 50%",
+          "fibo_levels": {
+            "23.6": 344.41,
+            "38.2": 317.42,
+            "50.0": 295.61,
+            "61.8": 273.8,
+            "78.6": 242.75
+          }
+        },
+        "rsi": 44.4,
+        "mm21": 305.56,
+        "mm200": 326.06,
+        "regression_z": 0.0,
+        "regression_signal": "neutre",
+        "regression_pente_pct": 18.2,
+        "regression_sigma": 0.2382,
+        "prix_tendance": 294.76,
+        "decote_pct": -0.1,
+        "regression_window_years": 10,
+        "regression_window_reason": "tech_10y",
+        "mom_12_1_pct": 49.0,
+        "mom_vol_ann_pct": 42.0,
+        "mom_ratio": 0.95,
+        "pente_mm21_5j_pct": 1.67,
+        "prix": 295.01,
+        "devise": "USD",
+        "nom_complet": "Keysight Technologies, Inc.",
+        "rev_growth_pct": 40.5,
+        "net_margin_pct": 21.1,
+        "fcf_margin_pct": 23.8,
+        "mrq": "2026-10-31",
+        "forward_pe": 17.1,
+        "trailing_pe": 33.2,
+        "fcf_yield_pct": 2.55,
+        "roe_pct": 23.6,
+        "debt_eq_pct": 40,
+        "price_to_book": 7.21,
+        "fonda_source": [
+          "fcf:comptes"
+        ],
+        "target_mean_price": 382.67,
+        "target_upside_pct": 29.7,
+        "target_analysts": 12,
+        "confiance": 1.0,
+        "sources": [
+          "Yahoo Finance",
+          "Finnhub"
+        ],
+        "devise_cotation": "USD",
+        "conversion_pct": 151,
+        "net_margin_exercice_pct": 21.1,
+        "note": {
+          "total": 74,
+          "blocs": {
+            "q": {
+              "pts": 30.8,
+              "max": 35,
+              "dispo": 35,
+              "sur": 35
+            },
+            "c": {
+              "pts": 17.0,
+              "max": 25,
+              "dispo": 25,
+              "sur": 25
+            },
+            "v": {
+              "pts": 13.9,
+              "max": 25,
+              "dispo": 25,
+              "sur": 25
+            },
+            "m": {
+              "pts": 12.1,
+              "max": 15,
+              "dispo": 15,
+              "sur": 15
+            }
+          },
+          "criteres": [
+            {
+              "bloc": "q",
+              "id": "marge",
+              "max": 9,
+              "pts": 8.7,
+              "valeur": 19.3,
+              "phrase": "Sur 100 € de ventes, il reste 19,3 € de bénéfice net (médiane de 5 exercices)",
+              "motif": null
+            },
+            {
+              "bloc": "q",
+              "id": "roe",
+              "max": 9,
+              "pts": 6.4,
+              "valeur": 23.6,
+              "phrase": "Chaque 100 € de capitaux propres rapportent 23,6 € par an",
+              "motif": null
+            },
+            {
+              "bloc": "q",
+              "id": "conversion",
+              "max": 7,
+              "pts": 7.0,
+              "valeur": 151,
+              "phrase": "Sur 100 € de bénéfice comptable, 120 € finissent en cash réel",
+              "motif": null
+            },
+            {
+              "bloc": "q",
+              "id": "bilan",
+              "max": 5,
+              "pts": 3.7,
+              "valeur": 40,
+              "phrase": "Dette à 40 % des capitaux propres",
+              "motif": null
+            },
+            {
+              "bloc": "q",
+              "id": "constance",
+              "max": 5,
+              "pts": 5.0,
+              "valeur": 100,
+              "phrase": "Bénéficiaire 5 années sur les 5 connues",
+              "motif": null
+            },
+            {
+              "bloc": "c",
+              "id": "ca",
+              "max": 7,
+              "pts": 3.4,
+              "valeur": 7.2,
+              "phrase": "Chiffre d'affaires en croissance de 7,2 % par an sur 13 ans",
+              "motif": null
+            },
+            {
+              "bloc": "c",
+              "id": "bpa",
+              "max": 7,
+              "pts": 4.4,
+              "valeur": 9.3,
+              "phrase": "Bénéfice par action en croissance de 9,3 % par an, dilution comprise sur 13 ans",
+              "motif": null
+            },
+            {
+              "bloc": "c",
+              "id": "regularite",
+              "max": 4,
+              "pts": 2.2,
+              "valeur": 77,
+              "phrase": "Le CA progresse 10 années sur 13",
+              "motif": null
+            },
+            {
+              "bloc": "c",
+              "id": "attendu",
+              "max": 7,
+              "pts": 7.0,
+              "valeur": 40.8,
+              "phrase": "Les analystes attendent 40,8 % de croissance annuelle du bénéfice (estimation, pas une publication)",
+              "motif": null
+            },
+            {
+              "bloc": "v",
+              "id": "histoire",
+              "max": 8,
+              "pts": 5.9,
+              "valeur": 1.05,
+              "phrase": "Payée 33,2× ses bénéfices, contre 31,7× en médiane sur 9 exercices",
+              "motif": null
+            },
+            {
+              "bloc": "v",
+              "id": "peg",
+              "max": 7,
+              "pts": 4.1,
+              "valeur": 1.83,
+              "phrase": "PER prévisionnel 17,1× pour 9,3 % de croissance retenue (la plus prudente des deux) : PEG 1,83",
+              "motif": null
+            },
+            {
+              "bloc": "v",
+              "id": "rdt_benefices",
+              "max": 5,
+              "pts": 2.9,
+              "valeur": 5.9,
+              "phrase": "100 € investis achètent 5,9 € de bénéfices attendus",
+              "motif": null
+            },
+            {
+              "bloc": "v",
+              "id": "rdt_cash",
+              "max": 5,
+              "pts": 1.0,
+              "valeur": 2.55,
+              "phrase": "L'entreprise génère 2,5 % de sa capitalisation en cash chaque année",
+              "motif": null
+            },
+            {
+              "bloc": "m",
+              "id": "momentum",
+              "max": 6,
+              "pts": 6.0,
+              "valeur": 0.95,
+              "phrase": "+49 % en douze mois (dernier mois écarté) pour 42 % de volatilité annuelle",
+              "motif": null
+            },
+            {
+              "bloc": "m",
+              "id": "sommet",
+              "max": 4,
+              "pts": 1.8,
+              "valeur": -24.0,
+              "phrase": "À 24 % sous son plus haut de 52 semaines",
+              "motif": null
+            },
+            {
+              "bloc": "m",
+              "id": "position",
+              "max": 3,
+              "pts": 3.0,
+              "valeur": 0.0,
+              "phrase": "À 0σ de sa tendance sur 10 ans",
+              "motif": null
+            },
+            {
+              "bloc": "m",
+              "id": "dynamique",
+              "max": 2,
+              "pts": 1.3,
+              "valeur": 1.67,
+              "phrase": "Moyenne 21 jours en hausse de 1,7 % sur cinq séances",
+              "motif": null
+            }
+          ],
+          "couverture": 100
+        }
+      },
+      "justification": "Score 74/100 — cours proche de sa droite de régression, RSI en zone favorable, croissance CA solide (40% a/a), marges excellentes (21%), consensus analystes très favorable.",
+      "rank": 18,
+      "rank_prev": 19,
+      "rank_delta": 1
     },
     {
       "ticker": "JPM",
       "name": "JP Morgan Chase & Co.",
       "market": "NYQ",
       "sector": "Finance",
-      "score": 74,
+      "score": 73,
       "badge": null,
-      "change": "stable",
+      "change": "down",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 13,
-        "cross_spread_pct": -4.99,
-        "cross_slope_mm21_pct": -0.68,
+        "cross_days_ago": 14,
+        "cross_spread_pct": -5.3,
+        "cross_slope_mm21_pct": -0.85,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
         "val_pts": 3,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -15.2,
+        "drawdown_52w_pct": -16.0,
         "high_52w": 363.37,
         "fibo": {
           "swing_low": 278.75,
           "swing_high": 363.37,
           "rally_pct": 30.4,
-          "retrace_pct": 65.2,
+          "retrace_pct": 68.6,
           "closest_fibo": "zone Fibo 61.8%",
           "fibo_levels": {
             "23.6": 343.4,
@@ -4554,22 +4822,22 @@
             "78.6": 296.86
           }
         },
-        "rsi": 45.0,
-        "mm21": 308.54,
-        "mm200": 324.74,
-        "regression_z": 1.29,
+        "rsi": 41.9,
+        "mm21": 307.65,
+        "mm200": 324.85,
+        "regression_z": 1.25,
         "regression_signal": "au-dessus",
         "regression_pente_pct": 11.8,
         "regression_sigma": 0.2529,
-        "prix_tendance": 222.56,
-        "decote_pct": -38.5,
+        "prix_tendance": 222.75,
+        "decote_pct": -37.1,
         "regression_window_years": 25,
         "regression_window_reason": "cyclical_25y",
-        "mom_12_1_pct": 2.1,
+        "mom_12_1_pct": -0.6,
         "mom_vol_ann_pct": 25.6,
-        "mom_ratio": 0.08,
-        "pente_mm21_5j_pct": -0.68,
-        "prix": 308.22,
+        "mom_ratio": -0.02,
+        "pente_mm21_5j_pct": -0.85,
+        "prix": 305.29,
         "devise": "USD",
         "nom_complet": "JPMorgan Chase & Co.",
         "rev_growth_pct": 10.2,
@@ -4586,7 +4854,7 @@
           "dette"
         ],
         "target_mean_price": 369.21,
-        "target_upside_pct": 19.8,
+        "target_upside_pct": 20.9,
         "target_analysts": 24,
         "confiance": 1.0,
         "sources": [
@@ -4597,7 +4865,7 @@
         "conversion_pct": null,
         "net_margin_exercice_pct": 31.4,
         "note": {
-          "total": 74,
+          "total": 73,
           "blocs": {
             "q": {
               "pts": 33.8,
@@ -4618,7 +4886,7 @@
               "sur": 25
             },
             "m": {
-              "pts": 11.4,
+              "pts": 10.9,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -4720,8 +4988,8 @@
               "id": "peg",
               "max": 7,
               "pts": 5.8,
-              "valeur": 1.33,
-              "phrase": "PER prévisionnel 11,9× pour 8,9 % de croissance retenue (la plus prudente des deux) : PEG 1,33",
+              "valeur": 1.34,
+              "phrase": "PER prévisionnel 11,9× pour 8,9 % de croissance retenue (la plus prudente des deux) : PEG 1,34",
               "motif": null
             },
             {
@@ -4746,18 +5014,18 @@
               "bloc": "m",
               "id": "momentum",
               "max": 6,
-              "pts": 5.3,
-              "valeur": 0.08,
-              "phrase": "+2 % en douze mois (dernier mois écarté) pour 26 % de volatilité annuelle",
+              "pts": 4.9,
+              "valeur": -0.02,
+              "phrase": "-1 % en douze mois (dernier mois écarté) pour 26 % de volatilité annuelle",
               "motif": null
             },
             {
               "bloc": "m",
               "id": "sommet",
               "max": 4,
-              "pts": 2.8,
-              "valeur": -15.2,
-              "phrase": "À 15,2 % sous son plus haut de 52 semaines",
+              "pts": 2.7,
+              "valeur": -16.0,
+              "phrase": "À 16 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -4765,8 +5033,8 @@
               "id": "position",
               "max": 3,
               "pts": 2.6,
-              "valeur": 1.29,
-              "phrase": "À 1,3σ de sa tendance sur 25 ans",
+              "valeur": 1.25,
+              "phrase": "À 1,2σ de sa tendance sur 25 ans",
               "motif": null
             },
             {
@@ -4774,286 +5042,18 @@
               "id": "dynamique",
               "max": 2,
               "pts": 0.7,
-              "valeur": -0.68,
-              "phrase": "Moyenne 21 jours en baisse de 0,7 % sur cinq séances",
+              "valeur": -0.85,
+              "phrase": "Moyenne 21 jours en baisse de 0,9 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 74/100 — ⚠ Death Cross récent (13j) — signal baissier actif, légèrement au-dessus de sa régression (+1.3σ), RSI en zone favorable, correction modérée -15.2% sous le top (zone Fibo 61.8%), croissance CA modérée (10% a/a), marges excellentes (35%).",
-      "rank": 18,
-      "rank_prev": 18,
-      "rank_delta": 0
-    },
-    {
-      "ticker": "KEYS",
-      "name": "Keysight Technologies ",
-      "market": "NYQ",
-      "sector": "Technologie",
-      "score": 74,
-      "badge": null,
-      "change": "stable",
-      "breakdown": {
-        "vix_value": 17.69,
-        "cross_regime": "death",
-        "cross_type": "death",
-        "cross_days_ago": 34,
-        "cross_spread_pct": -6.2,
-        "cross_slope_mm21_pct": 2.13,
-        "cross_volume_confirmed": false,
-        "signal_dynamics_warning": "",
-        "val_pts": 1,
-        "val_pts_mode": "normal",
-        "drawdown_52w_pct": -22.8,
-        "high_52w": 388.03,
-        "fibo": {
-          "swing_low": 203.19,
-          "swing_high": 388.03,
-          "rally_pct": 91.0,
-          "retrace_pct": 47.8,
-          "closest_fibo": "zone Fibo 38.2%",
-          "fibo_levels": {
-            "23.6": 344.41,
-            "38.2": 317.42,
-            "50.0": 295.61,
-            "61.8": 273.8,
-            "78.6": 242.75
-          }
-        },
-        "rsi": 46.7,
-        "mm21": 305.81,
-        "mm200": 326.02,
-        "regression_z": 0.07,
-        "regression_signal": "neutre",
-        "regression_pente_pct": 18.2,
-        "regression_sigma": 0.2383,
-        "prix_tendance": 294.6,
-        "decote_pct": -1.7,
-        "regression_window_years": 10,
-        "regression_window_reason": "tech_10y",
-        "mom_12_1_pct": 46.4,
-        "mom_vol_ann_pct": 41.9,
-        "mom_ratio": 0.91,
-        "pente_mm21_5j_pct": 2.13,
-        "prix": 299.63,
-        "devise": "USD",
-        "nom_complet": "Keysight Technologies, Inc.",
-        "rev_growth_pct": 40.5,
-        "net_margin_pct": 21.1,
-        "fcf_margin_pct": 23.8,
-        "mrq": "2026-10-31",
-        "forward_pe": 17.1,
-        "trailing_pe": 33.2,
-        "fcf_yield_pct": 2.55,
-        "roe_pct": 23.6,
-        "debt_eq_pct": 40,
-        "price_to_book": 7.21,
-        "fonda_source": [
-          "fcf:comptes"
-        ],
-        "target_mean_price": 382.67,
-        "target_upside_pct": 27.7,
-        "target_analysts": 12,
-        "confiance": 1.0,
-        "sources": [
-          "Yahoo Finance",
-          "Finnhub"
-        ],
-        "devise_cotation": "USD",
-        "conversion_pct": 151,
-        "net_margin_exercice_pct": 21.1,
-        "note": {
-          "total": 74,
-          "blocs": {
-            "q": {
-              "pts": 30.8,
-              "max": 35,
-              "dispo": 35,
-              "sur": 35
-            },
-            "c": {
-              "pts": 17.0,
-              "max": 25,
-              "dispo": 25,
-              "sur": 25
-            },
-            "v": {
-              "pts": 13.9,
-              "max": 25,
-              "dispo": 25,
-              "sur": 25
-            },
-            "m": {
-              "pts": 12.4,
-              "max": 15,
-              "dispo": 15,
-              "sur": 15
-            }
-          },
-          "criteres": [
-            {
-              "bloc": "q",
-              "id": "marge",
-              "max": 9,
-              "pts": 8.7,
-              "valeur": 19.3,
-              "phrase": "Sur 100 € de ventes, il reste 19,3 € de bénéfice net (médiane de 5 exercices)",
-              "motif": null
-            },
-            {
-              "bloc": "q",
-              "id": "roe",
-              "max": 9,
-              "pts": 6.4,
-              "valeur": 23.6,
-              "phrase": "Chaque 100 € de capitaux propres rapportent 23,6 € par an",
-              "motif": null
-            },
-            {
-              "bloc": "q",
-              "id": "conversion",
-              "max": 7,
-              "pts": 7.0,
-              "valeur": 151,
-              "phrase": "Sur 100 € de bénéfice comptable, 120 € finissent en cash réel",
-              "motif": null
-            },
-            {
-              "bloc": "q",
-              "id": "bilan",
-              "max": 5,
-              "pts": 3.7,
-              "valeur": 40,
-              "phrase": "Dette à 40 % des capitaux propres",
-              "motif": null
-            },
-            {
-              "bloc": "q",
-              "id": "constance",
-              "max": 5,
-              "pts": 5.0,
-              "valeur": 100,
-              "phrase": "Bénéficiaire 5 années sur les 5 connues",
-              "motif": null
-            },
-            {
-              "bloc": "c",
-              "id": "ca",
-              "max": 7,
-              "pts": 3.4,
-              "valeur": 7.2,
-              "phrase": "Chiffre d'affaires en croissance de 7,2 % par an sur 13 ans",
-              "motif": null
-            },
-            {
-              "bloc": "c",
-              "id": "bpa",
-              "max": 7,
-              "pts": 4.4,
-              "valeur": 9.3,
-              "phrase": "Bénéfice par action en croissance de 9,3 % par an, dilution comprise sur 13 ans",
-              "motif": null
-            },
-            {
-              "bloc": "c",
-              "id": "regularite",
-              "max": 4,
-              "pts": 2.2,
-              "valeur": 77,
-              "phrase": "Le CA progresse 10 années sur 13",
-              "motif": null
-            },
-            {
-              "bloc": "c",
-              "id": "attendu",
-              "max": 7,
-              "pts": 7.0,
-              "valeur": 40.7,
-              "phrase": "Les analystes attendent 40,7 % de croissance annuelle du bénéfice (estimation, pas une publication)",
-              "motif": null
-            },
-            {
-              "bloc": "v",
-              "id": "histoire",
-              "max": 8,
-              "pts": 5.9,
-              "valeur": 1.05,
-              "phrase": "Payée 33,2× ses bénéfices, contre 31,7× en médiane sur 9 exercices",
-              "motif": null
-            },
-            {
-              "bloc": "v",
-              "id": "peg",
-              "max": 7,
-              "pts": 4.1,
-              "valeur": 1.83,
-              "phrase": "PER prévisionnel 17,1× pour 9,3 % de croissance retenue (la plus prudente des deux) : PEG 1,83",
-              "motif": null
-            },
-            {
-              "bloc": "v",
-              "id": "rdt_benefices",
-              "max": 5,
-              "pts": 2.9,
-              "valeur": 5.9,
-              "phrase": "100 € investis achètent 5,9 € de bénéfices attendus",
-              "motif": null
-            },
-            {
-              "bloc": "v",
-              "id": "rdt_cash",
-              "max": 5,
-              "pts": 1.0,
-              "valeur": 2.55,
-              "phrase": "L'entreprise génère 2,5 % de sa capitalisation en cash chaque année",
-              "motif": null
-            },
-            {
-              "bloc": "m",
-              "id": "momentum",
-              "max": 6,
-              "pts": 6.0,
-              "valeur": 0.91,
-              "phrase": "+46 % en douze mois (dernier mois écarté) pour 42 % de volatilité annuelle",
-              "motif": null
-            },
-            {
-              "bloc": "m",
-              "id": "sommet",
-              "max": 4,
-              "pts": 2.0,
-              "valeur": -22.8,
-              "phrase": "À 22,8 % sous son plus haut de 52 semaines",
-              "motif": null
-            },
-            {
-              "bloc": "m",
-              "id": "position",
-              "max": 3,
-              "pts": 3.0,
-              "valeur": 0.07,
-              "phrase": "À 0,1σ de sa tendance sur 10 ans",
-              "motif": null
-            },
-            {
-              "bloc": "m",
-              "id": "dynamique",
-              "max": 2,
-              "pts": 1.4,
-              "valeur": 2.13,
-              "phrase": "Moyenne 21 jours en hausse de 2,1 % sur cinq séances",
-              "motif": null
-            }
-          ],
-          "couverture": 100
-        }
-      },
-      "justification": "Score 74/100 — cours proche de sa droite de régression, RSI en zone favorable, croissance CA solide (40% a/a), marges excellentes (21%), consensus analystes très favorable.",
+      "justification": "Score 73/100 — ⚠ Death Cross récent (14j) — signal baissier actif, légèrement au-dessus de sa régression (+1.2σ), RSI en zone favorable, correction modérée -16.0% sous le top (zone Fibo 61.8%), croissance CA modérée (10% a/a), marges excellentes (35%).",
       "rank": 19,
-      "rank_prev": 19,
-      "rank_delta": 0
+      "rank_prev": 18,
+      "rank_delta": -1
     },
     {
       "ticker": "LRCX",
@@ -5067,20 +5067,20 @@
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 41,
-        "cross_spread_pct": -32.32,
-        "cross_slope_mm21_pct": -1.91,
+        "cross_days_ago": 42,
+        "cross_spread_pct": -32.85,
+        "cross_slope_mm21_pct": -2.08,
         "cross_volume_confirmed": true,
         "signal_dynamics_warning": "",
         "val_pts": 0,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -59.3,
+        "drawdown_52w_pct": -60.1,
         "high_52w": 432.18,
         "fibo": {
           "swing_low": 170.4,
           "swing_high": 432.18,
           "rally_pct": 153.6,
-          "retrace_pct": 97.9,
+          "retrace_pct": 99.3,
           "closest_fibo": "rally annulé (> 78.6%)",
           "fibo_levels": {
             "23.6": 370.4,
@@ -5090,29 +5090,29 @@
             "78.6": 226.42
           }
         },
-        "rsi": 41.1,
-        "mm21": 187.93,
-        "mm200": 277.67,
-        "regression_z": 1.14,
+        "rsi": 39.6,
+        "mm21": 186.28,
+        "mm200": 277.41,
+        "regression_z": 1.1,
         "regression_signal": "au-dessus",
         "regression_pente_pct": 19.0,
-        "regression_sigma": 0.4928,
-        "prix_tendance": 100.12,
-        "decote_pct": -75.6,
+        "regression_sigma": 0.4927,
+        "prix_tendance": 100.26,
+        "decote_pct": -71.8,
         "regression_window_years": 25,
         "regression_window_reason": "cyclical_25y",
-        "mom_12_1_pct": 14.0,
-        "mom_vol_ann_pct": 56.1,
-        "mom_ratio": 0.23,
-        "pente_mm21_5j_pct": -1.91,
-        "prix": 175.84,
+        "mom_12_1_pct": 11.1,
+        "mom_vol_ann_pct": 56.2,
+        "mom_ratio": 0.19,
+        "pente_mm21_5j_pct": -2.08,
+        "prix": 172.29,
         "devise": "USD",
         "nom_complet": "Lam Research Corporation",
         "rev_growth_pct": 54.4,
         "net_margin_pct": 32.3,
         "fcf_margin_pct": 21.1,
         "mrq": "2026-09-27",
-        "forward_pe": 14.1,
+        "forward_pe": 14.2,
         "trailing_pe": 25.7,
         "fcf_yield_pct": 2.27,
         "roe_pct": 70.1,
@@ -5122,7 +5122,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 327.23,
-        "target_upside_pct": 86.1,
+        "target_upside_pct": 89.9,
         "target_analysts": 30,
         "confiance": 1.0,
         "sources": [
@@ -5154,7 +5154,7 @@
               "sur": 25
             },
             "m": {
-              "pts": 9.0,
+              "pts": 8.8,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -5257,7 +5257,7 @@
               "max": 7,
               "pts": 7.0,
               "valeur": 0.61,
-              "phrase": "PER prévisionnel 14,1× pour 23,1 % de croissance retenue (la plus prudente des deux) : PEG 0,61",
+              "phrase": "PER prévisionnel 14,2× pour 23,1 % de croissance retenue (la plus prudente des deux) : PEG 0,61",
               "motif": null
             },
             {
@@ -5282,9 +5282,9 @@
               "bloc": "m",
               "id": "momentum",
               "max": 6,
-              "pts": 5.8,
-              "valeur": 0.23,
-              "phrase": "+14 % en douze mois (dernier mois écarté) pour 56 % de volatilité annuelle",
+              "pts": 5.6,
+              "valeur": 0.19,
+              "phrase": "+11 % en douze mois (dernier mois écarté) pour 56 % de volatilité annuelle",
               "motif": null
             },
             {
@@ -5292,8 +5292,8 @@
               "id": "sommet",
               "max": 4,
               "pts": 0.0,
-              "valeur": -59.3,
-              "phrase": "À 59,3 % sous son plus haut de 52 semaines",
+              "valeur": -60.1,
+              "phrase": "À 60,1 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -5301,7 +5301,7 @@
               "id": "position",
               "max": 3,
               "pts": 2.8,
-              "valeur": 1.14,
+              "valeur": 1.1,
               "phrase": "À 1,1σ de sa tendance sur 25 ans",
               "motif": null
             },
@@ -5310,15 +5310,15 @@
               "id": "dynamique",
               "max": 2,
               "pts": 0.4,
-              "valeur": -1.91,
-              "phrase": "Moyenne 21 jours en baisse de 1,9 % sur cinq séances",
+              "valeur": -2.08,
+              "phrase": "Moyenne 21 jours en baisse de 2,1 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 73/100 — légèrement au-dessus de sa régression (+1.1σ), RSI en zone favorable, ⚠ -59.3% sous le top 52w — trend probablement cassée, croissance CA solide (54% a/a), marges excellentes (32%), consensus analystes très favorable.",
+      "justification": "Score 73/100 — légèrement au-dessus de sa régression (+1.1σ), RSI en zone favorable, ⚠ -60.1% sous le top 52w — trend probablement cassée, croissance CA solide (54% a/a), marges excellentes (32%), consensus analystes très favorable.",
       "rank": 20,
       "rank_prev": 20,
       "rank_delta": 0
@@ -5647,7 +5647,7 @@
         "fcf_margin_pct": 37.7,
         "mrq": "2026-09-30",
         "forward_pe": 25.3,
-        "trailing_pe": 34.9,
+        "trailing_pe": 35.2,
         "fcf_yield_pct": 2.72,
         "roe_pct": 63.5,
         "debt_eq_pct": 64,
@@ -6131,26 +6131,26 @@
       "sector": "Industrie",
       "score": 72,
       "badge": null,
-      "change": "up",
+      "change": "stable",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "death",
         "cross_type": "death",
-        "cross_days_ago": 46,
-        "cross_spread_pct": -25.51,
-        "cross_slope_mm21_pct": 1.26,
+        "cross_days_ago": 47,
+        "cross_spread_pct": -25.65,
+        "cross_slope_mm21_pct": 0.78,
         "cross_volume_confirmed": true,
         "signal_dynamics_warning": "",
         "val_pts": 0,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -43.1,
+        "drawdown_52w_pct": -44.1,
         "high_52w": 2063.66,
         "fibo": {
           "swing_low": 931.16,
           "swing_high": 2063.66,
           "rally_pct": 121.6,
-          "retrace_pct": 78.5,
-          "closest_fibo": "zone Fibo 61.8%",
+          "retrace_pct": 80.4,
+          "closest_fibo": "rally annulé (> 78.6%)",
           "fibo_levels": {
             "23.6": 1796.39,
             "38.2": 1631.04,
@@ -6159,29 +6159,29 @@
             "78.6": 1173.51
           }
         },
-        "rsi": 49.5,
-        "mm21": 1172.53,
-        "mm200": 1574.1,
-        "regression_z": 1.95,
+        "rsi": 46.9,
+        "mm21": 1169.28,
+        "mm200": 1572.76,
+        "regression_z": 1.91,
         "regression_signal": "au-dessus",
         "regression_pente_pct": 23.3,
-        "regression_sigma": 0.5459,
-        "prix_tendance": 405.41,
-        "decote_pct": -189.7,
+        "regression_sigma": 0.546,
+        "prix_tendance": 406.32,
+        "decote_pct": -183.9,
         "regression_window_years": 20,
         "regression_window_reason": "standard_20y",
-        "mom_12_1_pct": 19.0,
-        "mom_vol_ann_pct": 53.6,
-        "mom_ratio": 0.32,
-        "pente_mm21_5j_pct": 1.26,
-        "prix": 1174.53,
+        "mom_12_1_pct": 18.4,
+        "mom_vol_ann_pct": 53.7,
+        "mom_ratio": 0.31,
+        "pente_mm21_5j_pct": 0.78,
+        "prix": 1153.66,
         "devise": "USD",
         "nom_complet": "Comfort Systems USA, Inc.",
         "rev_growth_pct": 53.7,
         "net_margin_pct": 13.0,
         "fcf_margin_pct": 11.3,
         "mrq": "2026-09-30",
-        "forward_pe": 17.1,
+        "forward_pe": 17.2,
         "trailing_pe": 24.9,
         "fcf_yield_pct": 2.56,
         "roe_pct": 58.6,
@@ -6191,7 +6191,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 1654.62,
-        "target_upside_pct": 40.9,
+        "target_upside_pct": 43.4,
         "target_analysts": 13,
         "confiance": 1.0,
         "sources": [
@@ -6223,7 +6223,7 @@
               "sur": 25
             },
             "m": {
-              "pts": 8.8,
+              "pts": 8.7,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -6326,7 +6326,7 @@
               "max": 7,
               "pts": 5.9,
               "valeur": 1.3,
-              "phrase": "PER prévisionnel 17,1× pour 13,2 % de croissance retenue (la plus prudente des deux) : PEG 1,30",
+              "phrase": "PER prévisionnel 17,2× pour 13,2 % de croissance retenue (la plus prudente des deux) : PEG 1,30",
               "motif": null
             },
             {
@@ -6352,8 +6352,8 @@
               "id": "momentum",
               "max": 6,
               "pts": 6.0,
-              "valeur": 0.32,
-              "phrase": "+19 % en douze mois (dernier mois écarté) pour 54 % de volatilité annuelle",
+              "valeur": 0.31,
+              "phrase": "+18 % en douze mois (dernier mois écarté) pour 54 % de volatilité annuelle",
               "motif": null
             },
             {
@@ -6361,8 +6361,8 @@
               "id": "sommet",
               "max": 4,
               "pts": 0.0,
-              "valeur": -43.1,
-              "phrase": "À 43,1 % sous son plus haut de 52 semaines",
+              "valeur": -44.1,
+              "phrase": "À 44,1 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -6370,7 +6370,7 @@
               "id": "position",
               "max": 3,
               "pts": 1.6,
-              "valeur": 1.95,
+              "valeur": 1.91,
               "phrase": "À 1,9σ de sa tendance sur 20 ans",
               "motif": null
             },
@@ -6378,19 +6378,19 @@
               "bloc": "m",
               "id": "dynamique",
               "max": 2,
-              "pts": 1.2,
-              "valeur": 1.26,
-              "phrase": "Moyenne 21 jours en hausse de 1,3 % sur cinq séances",
+              "pts": 1.1,
+              "valeur": 0.78,
+              "phrase": "Moyenne 21 jours en hausse de 0,8 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 72/100 — légèrement au-dessus de sa régression (+1.9σ), RSI en zone favorable, ⚠ -43.1% sous le top 52w — trend probablement cassée, croissance CA solide (54% a/a), marges positives.",
+      "justification": "Score 72/100 — légèrement au-dessus de sa régression (+1.9σ), RSI en zone favorable, ⚠ -44.1% sous le top 52w — trend probablement cassée, croissance CA solide (54% a/a), marges positives.",
       "rank": 24,
-      "rank_prev": 29,
-      "rank_delta": 5
+      "rank_prev": 24,
+      "rank_delta": 0
     },
     {
       "ticker": "MA",
@@ -6399,25 +6399,25 @@
       "sector": "Finance",
       "score": 72,
       "badge": null,
-      "change": "down",
+      "change": "stable",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "golden",
         "cross_type": "golden",
-        "cross_days_ago": 110,
-        "cross_spread_pct": 18.51,
-        "cross_slope_mm21_pct": 0.92,
+        "cross_days_ago": 111,
+        "cross_spread_pct": 18.36,
+        "cross_slope_mm21_pct": 0.66,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
-        "val_pts": 0,
+        "val_pts": 5,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -1.3,
+        "drawdown_52w_pct": -3.2,
         "high_52w": 685.49,
         "fibo": {
           "swing_low": 470.05,
           "swing_high": 685.49,
           "rally_pct": 45.8,
-          "retrace_pct": 4.2,
+          "retrace_pct": 10.2,
           "closest_fibo": "< Fibo 23.6%",
           "fibo_levels": {
             "23.6": 634.65,
@@ -6427,22 +6427,22 @@
             "78.6": 516.15
           }
         },
-        "rsi": 58.6,
-        "mm21": 666.24,
-        "mm200": 562.19,
-        "regression_z": -1.31,
+        "rsi": 50.7,
+        "mm21": 666.34,
+        "mm200": 562.99,
+        "regression_z": -1.41,
         "regression_signal": "sous tendance",
         "regression_pente_pct": 21.4,
         "regression_sigma": 0.2112,
-        "prix_tendance": 892.79,
-        "decote_pct": 24.2,
+        "prix_tendance": 893.23,
+        "decote_pct": 25.7,
         "regression_window_years": 20,
         "regression_window_reason": "standard_20y",
-        "mom_12_1_pct": 22.6,
-        "mom_vol_ann_pct": 22.3,
-        "mom_ratio": 0.91,
-        "pente_mm21_5j_pct": 0.92,
-        "prix": 676.52,
+        "mom_12_1_pct": 20.9,
+        "mom_vol_ann_pct": 22.4,
+        "mom_ratio": 0.85,
+        "pente_mm21_5j_pct": 0.66,
+        "prix": 663.6,
         "devise": "USD",
         "nom_complet": "Mastercard Incorporated",
         "rev_growth_pct": 14.0,
@@ -6459,7 +6459,7 @@
           "fcf:comptes"
         ],
         "target_mean_price": 734.78,
-        "target_upside_pct": 8.6,
+        "target_upside_pct": 10.7,
         "target_analysts": 40,
         "confiance": 0.9,
         "sources": [
@@ -6491,7 +6491,7 @@
               "sur": 25
             },
             "m": {
-              "pts": 14.1,
+              "pts": 14.0,
               "max": 15,
               "dispo": 15,
               "sur": 15
@@ -6593,8 +6593,8 @@
               "id": "peg",
               "max": 7,
               "pts": 4.8,
-              "valeur": 1.63,
-              "phrase": "PER prévisionnel 28,6× pour 17,6 % de croissance retenue (la plus prudente des deux) : PEG 1,63",
+              "valeur": 1.62,
+              "phrase": "PER prévisionnel 28,6× pour 17,6 % de croissance retenue (la plus prudente des deux) : PEG 1,62",
               "motif": null
             },
             {
@@ -6620,8 +6620,8 @@
               "id": "momentum",
               "max": 6,
               "pts": 6.0,
-              "valeur": 0.91,
-              "phrase": "+23 % en douze mois (dernier mois écarté) pour 22 % de volatilité annuelle",
+              "valeur": 0.85,
+              "phrase": "+21 % en douze mois (dernier mois écarté) pour 22 % de volatilité annuelle",
               "motif": null
             },
             {
@@ -6629,8 +6629,8 @@
               "id": "sommet",
               "max": 4,
               "pts": 4.0,
-              "valeur": -1.3,
-              "phrase": "À 1,3 % sous son plus haut de 52 semaines",
+              "valeur": -3.2,
+              "phrase": "À 3,2 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -6638,27 +6638,27 @@
               "id": "position",
               "max": 3,
               "pts": 3.0,
-              "valeur": -1.31,
-              "phrase": "À -1,3σ de sa tendance sur 20 ans",
+              "valeur": -1.41,
+              "phrase": "À -1,4σ de sa tendance sur 20 ans",
               "motif": null
             },
             {
               "bloc": "m",
               "id": "dynamique",
               "max": 2,
-              "pts": 1.1,
-              "valeur": 0.92,
-              "phrase": "Moyenne 21 jours en hausse de 0,9 % sur cinq séances",
+              "pts": 1.0,
+              "valeur": 0.66,
+              "phrase": "Moyenne 21 jours en hausse de 0,7 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 100
         }
       },
-      "justification": "Score 72/100 — prix sous sa droite de régression (-1.3σ), RSI en zone favorable, ⚠ près du top 52w (-1.3%) — risque de chase, croissance CA modérée (14% a/a), marges excellentes (47%), consensus analystes très favorable.",
+      "justification": "Score 72/100 — prix sous sa droite de régression (-1.4σ), RSI en zone favorable, pullback sain -3.2% sous le top 52w (zone d'entrée favorable, < Fibo 23.6%), croissance CA modérée (14% a/a), marges excellentes (47%), consensus analystes très favorable.",
       "rank": 25,
-      "rank_prev": 24,
-      "rank_delta": -1
+      "rank_prev": 25,
+      "rank_delta": 0
     },
     {
       "ticker": "MSCI",
@@ -6667,25 +6667,25 @@
       "sector": "Finance",
       "score": 72,
       "badge": null,
-      "change": "down",
+      "change": "stable",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "golden",
         "cross_type": "golden",
-        "cross_days_ago": 44,
-        "cross_spread_pct": 10.35,
-        "cross_slope_mm21_pct": 0.63,
+        "cross_days_ago": 45,
+        "cross_spread_pct": 10.28,
+        "cross_slope_mm21_pct": 0.53,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
-        "val_pts": 0,
+        "val_pts": 5,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": -3.0,
+        "drawdown_52w_pct": -3.6,
         "high_52w": 672.18,
         "fibo": {
           "swing_low": 504.59,
           "swing_high": 672.18,
           "rally_pct": 33.2,
-          "retrace_pct": 11.9,
+          "retrace_pct": 14.4,
           "closest_fibo": "< Fibo 23.6%",
           "fibo_levels": {
             "23.6": 632.63,
@@ -6695,22 +6695,22 @@
             "78.6": 540.46
           }
         },
-        "rsi": 56.7,
-        "mm21": 647.58,
-        "mm200": 586.85,
-        "regression_z": -1.11,
+        "rsi": 53.7,
+        "mm21": 647.71,
+        "mm200": 587.32,
+        "regression_z": -1.14,
         "regression_signal": "sous tendance",
         "regression_pente_pct": 22.2,
         "regression_sigma": 0.3108,
-        "prix_tendance": 922.19,
-        "decote_pct": 29.3,
+        "prix_tendance": 922.77,
+        "decote_pct": 29.8,
         "regression_window_years": 19,
         "regression_window_reason": "standard_20y",
-        "mom_12_1_pct": 15.0,
+        "mom_12_1_pct": 16.1,
         "mom_vol_ann_pct": 27.9,
-        "mom_ratio": 0.5,
-        "pente_mm21_5j_pct": 0.63,
-        "prix": 652.18,
+        "mom_ratio": 0.54,
+        "pente_mm21_5j_pct": 0.53,
+        "prix": 648.12,
         "devise": "USD",
         "nom_complet": "MSCI Inc.",
         "rev_growth_pct": 12.4,
@@ -6728,7 +6728,7 @@
           "dette:finnhub"
         ],
         "target_mean_price": 703.06,
-        "target_upside_pct": 7.8,
+        "target_upside_pct": 8.5,
         "target_analysts": 18,
         "confiance": 1.0,
         "sources": [
@@ -6889,8 +6889,8 @@
               "id": "momentum",
               "max": 6,
               "pts": 6.0,
-              "valeur": 0.5,
-              "phrase": "+15 % en douze mois (dernier mois écarté) pour 28 % de volatilité annuelle",
+              "valeur": 0.54,
+              "phrase": "+16 % en douze mois (dernier mois écarté) pour 28 % de volatilité annuelle",
               "motif": null
             },
             {
@@ -6898,8 +6898,8 @@
               "id": "sommet",
               "max": 4,
               "pts": 4.0,
-              "valeur": -3.0,
-              "phrase": "À 3 % sous son plus haut de 52 semaines",
+              "valeur": -3.6,
+              "phrase": "À 3,6 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -6907,7 +6907,7 @@
               "id": "position",
               "max": 3,
               "pts": 3.0,
-              "valeur": -1.11,
+              "valeur": -1.14,
               "phrase": "À -1,1σ de sa tendance sur 19 ans",
               "motif": null
             },
@@ -6916,18 +6916,18 @@
               "id": "dynamique",
               "max": 2,
               "pts": 1.0,
-              "valeur": 0.63,
-              "phrase": "Moyenne 21 jours en hausse de 0,6 % sur cinq séances",
+              "valeur": 0.53,
+              "phrase": "Moyenne 21 jours en hausse de 0,5 % sur cinq séances",
               "motif": null
             }
           ],
           "couverture": 94
         }
       },
-      "justification": "Score 72/100 — Golden Cross confirmé (44j), prix sous sa droite de régression (-1.1σ), RSI en zone favorable, ⚠ près du top 52w (-3.0%) — risque de chase, croissance CA modérée (12% a/a), marges excellentes (40%).",
+      "justification": "Score 72/100 — Golden Cross confirmé (45j), prix sous sa droite de régression (-1.1σ), RSI en zone favorable, pullback sain -3.6% sous le top 52w (zone d'entrée favorable, < Fibo 23.6%), croissance CA modérée (12% a/a), marges excellentes (40%).",
       "rank": 26,
-      "rank_prev": 25,
-      "rank_delta": -1
+      "rank_prev": 26,
+      "rank_delta": 0
     },
     {
       "ticker": "NXPI",
@@ -6936,7 +6936,7 @@
       "sector": "Technologie",
       "score": 72,
       "badge": null,
-      "change": "down",
+      "change": "stable",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "golden",
@@ -7194,8 +7194,8 @@
       },
       "justification": "Score 72/100 — Golden Cross confirmé (34j), cours proche de sa droite de régression, RSI en zone favorable, croissance CA solide (19% a/a), marges excellentes (23%), consensus analystes très favorable.",
       "rank": 27,
-      "rank_prev": 26,
-      "rank_delta": -1
+      "rank_prev": 27,
+      "rank_delta": 0
     },
     {
       "ticker": "TDG",
@@ -7204,7 +7204,7 @@
       "sector": "Industrie",
       "score": 72,
       "badge": null,
-      "change": "down",
+      "change": "stable",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "golden",
@@ -7450,8 +7450,8 @@
       },
       "justification": "Score 72/100 — Golden Cross frais (9j) — fenêtre signal optimale, prix sous sa droite de régression (-2.1σ), RSI en zone favorable, croissance CA solide (23% a/a), marges excellentes (20%), consensus analystes positif.",
       "rank": 28,
-      "rank_prev": 27,
-      "rank_delta": -1
+      "rank_prev": 28,
+      "rank_delta": 0
     },
     {
       "ticker": "CS.PA",
@@ -7460,25 +7460,25 @@
       "sector": "Finance",
       "score": 71,
       "badge": "EU",
-      "change": "down",
+      "change": "stable",
       "breakdown": {
         "vix_value": 17.69,
         "cross_regime": "golden",
         "cross_type": "golden",
-        "cross_days_ago": 181,
-        "cross_spread_pct": 10.29,
-        "cross_slope_mm21_pct": 1.71,
+        "cross_days_ago": 182,
+        "cross_spread_pct": 10.44,
+        "cross_slope_mm21_pct": 1.68,
         "cross_volume_confirmed": false,
         "signal_dynamics_warning": "",
         "val_pts": 0,
         "val_pts_mode": "normal",
-        "drawdown_52w_pct": 0.0,
+        "drawdown_52w_pct": -0.1,
         "high_52w": 49.08,
         "fibo": {
           "swing_low": 35.34,
           "swing_high": 49.08,
           "rally_pct": 38.9,
-          "retrace_pct": 0.0,
+          "retrace_pct": 0.4,
           "closest_fibo": "< Fibo 23.6%",
           "fibo_levels": {
             "23.6": 45.84,
@@ -7488,22 +7488,22 @@
             "78.6": 38.28
           }
         },
-        "rsi": 71.4,
-        "mm21": 47.25,
-        "mm200": 42.84,
-        "regression_z": 1.58,
+        "rsi": 70.5,
+        "mm21": 47.39,
+        "mm200": 42.91,
+        "regression_z": 1.57,
         "regression_signal": "au-dessus",
         "regression_pente_pct": 9.9,
-        "regression_sigma": 0.2419,
-        "prix_tendance": 33.52,
-        "decote_pct": -46.4,
+        "regression_sigma": 0.2417,
+        "prix_tendance": 33.55,
+        "decote_pct": -46.1,
         "regression_window_years": 20,
         "regression_window_reason": "standard_20y",
-        "mom_12_1_pct": 26.9,
+        "mom_12_1_pct": 26.6,
         "mom_vol_ann_pct": 21.5,
-        "mom_ratio": 1.11,
-        "pente_mm21_5j_pct": 1.71,
-        "prix": 49.08,
+        "mom_ratio": 1.1,
+        "pente_mm21_5j_pct": 1.68,
+        "prix": 49.02,
         "devise": "EUR",
         "nom_complet": "AXA SA",
         "rev_growth_pct": 4.5,
@@ -7518,7 +7518,7 @@
         "price_to_book": 2.22,
         "fonda_source": null,
         "target_mean_price": 52.55,
-        "target_upside_pct": 7.1,
+        "target_upside_pct": 7.2,
         "target_analysts": 17,
         "confiance": 1.0,
         "sources": [
@@ -7678,7 +7678,7 @@
               "id": "momentum",
               "max": 6,
               "pts": 6.0,
-              "valeur": 1.11,
+              "valeur": 1.1,
               "phrase": "+27 % en douze mois (dernier mois écarté) pour 22 % de volatilité annuelle",
               "motif": null
             },
@@ -7687,8 +7687,8 @@
               "id": "sommet",
               "max": 4,
               "pts": 4.0,
-              "valeur": 0.0,
-              "phrase": "Au plus haut de ses 52 dernières semaines",
+              "valeur": -0.1,
+              "phrase": "À 0,1 % sous son plus haut de 52 semaines",
               "motif": null
             },
             {
@@ -7696,7 +7696,7 @@
               "id": "position",
               "max": 3,
               "pts": 2.1,
-              "valeur": 1.58,
+              "valeur": 1.57,
               "phrase": "À 1,6σ de sa tendance sur 20 ans",
               "motif": null
             },
@@ -7705,7 +7705,7 @@
               "id": "dynamique",
               "max": 2,
               "pts": 1.3,
-              "valeur": 1.71,
+              "valeur": 1.68,
               "phrase": "Moyenne 21 jours en hausse de 1,7 % sur cinq séances",
               "motif": null
             }
@@ -7713,10 +7713,10 @@
           "couverture": 76
         }
       },
-      "justification": "Score 71/100 — légèrement au-dessus de sa régression (+1.6σ), ⚠ près du top 52w (+0.0%) — risque de chase, marges positives, consensus analystes très favorable.",
+      "justification": "Score 71/100 — légèrement au-dessus de sa régression (+1.6σ), ⚠ près du top 52w (-0.1%) — risque de chase, marges positives, consensus analystes très favorable.",
       "rank": 29,
-      "rank_prev": 28,
-      "rank_delta": -1
+      "rank_prev": 29,
+      "rank_delta": 0
     },
     {
       "ticker": "NTAP",
